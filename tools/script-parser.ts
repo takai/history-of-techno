@@ -47,15 +47,3 @@ export function splitSentences(paragraph: string): string[] {
     .map((sentence) => sentence.trim())
     .filter(Boolean);
 }
-
-/** Script sentences that are production directions or refer to the medium, with the wording used on screen. */
-export const ADAPTED_SENTENCES: Readonly<Record<string, string>> = {
-  'This documentary covers these developments only as far as their divergence from techno.':
-    'This presentation covers these developments only as far as their divergence from techno.',
-  'Avoid declaring a definitive founding year for any particular musical style or identifying the most popular style worldwide without sufficient evidence.':
-    'There is not yet sufficient evidence to declare a definitive founding year for any particular musical style or to identify the most popular style worldwide.',
-};
-
-export function displayedSentence(sentence: string): string {
-  return ADAPTED_SENTENCES[sentence] ?? sentence;
-}

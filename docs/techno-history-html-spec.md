@@ -45,7 +45,7 @@ Treat outstanding verification items in the source as research tasks. Record the
 - Use a consistent, neutral, textbook-like register in both languages. Avoid ornamental language and rely on facts and logical explanations.
 - Treat chart success as evidence of commercial reach, not of musical influence. Show the chart year separately from the original release year, and distinguish chart positions, album sales, and awards.
 - Do not imply a common scale for positions in different countries, years, or charts. Do not confuse national singles charts with dance or physical-only charts.
-- Distinguish techno from French House, Breakbeat Hardcore, Eurodance, Big Beat, Trance, and IDM.
+- Distinguish techno from French House, Breakbeat Hardcore, Eurodance, Big Beat, Trance, and IDM. Do this through genre labels and concrete musical or historical description. Do not add sentences whose only point is that a work or genre is not techno, or that two genres are distinct.
 - Preserve the original spelling of artist names, track titles, and label names.
 
 ## 3. Chapter structure

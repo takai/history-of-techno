@@ -123,6 +123,11 @@ describe('renderSlide', () => {
     for (const slide of contents[locale].presentation.slides) expect(renderSlide(slide, contents[locale]).textContent, slide.id).not.toMatch(annotations);
   });
 
+  it.each(['ja', 'en'] as const)('describes genres without taxonomic disclaimers (%s)', (locale) => {
+    const disclaimers = /in the narrow sense|not identical to|(two|related|overlapping|themselves) (are|is|but|,)?.{0,12}distinct|not completely separate|not all of their work|related development, rather|not exclusive to techno|狭義|別のジャンルである|別の流れである|別個の|同じものではない|完全に分離|テクノに属するわけではない/i;
+    for (const slide of contents[locale].presentation.slides) expect(renderSlide(slide, contents[locale]).textContent, slide.id).not.toMatch(disclaimers);
+  });
+
   it('cites a page that is no longer online without a link', () => {
     const el = render(byId('references-chapters-5-6'));
     expect(el.textContent).toContain('Launch of Melodic House');

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { displayedSentence, parseScript, splitSentences } from '../../tools/script-parser.ts';
+import { parseScript, splitSentences } from '../../tools/script-parser.ts';
 import { buildMapping } from '../../tools/mapping.ts';
 import { validate } from '../../src/content.ts';
 import { slideYears } from '../../src/timeline.ts';
@@ -24,13 +24,13 @@ describe('source script coverage', () => {
     it(`shows every sentence of ${section.id} on a slide mapped to that section`, () => {
       const mapped = slides.filter((s) => 'scriptRefs' in s && s.scriptRefs.includes(section.id));
       const text = mapped.map(narrationOf).join(' ');
-      const missing = section.paragraphs.flatMap(splitSentences).map(displayedSentence).filter((x) => !text.includes(x));
+      const missing = section.paragraphs.flatMap(splitSentences).filter((x) => !text.includes(x));
       expect(missing).toEqual([]);
     });
   }
 
   it('does not add narration that is absent from the script', () => {
-    const known = new Set(sections.flatMap((s) => s.paragraphs).flatMap(splitSentences).map(displayedSentence));
+    const known = new Set(sections.flatMap((s) => s.paragraphs).flatMap(splitSentences));
     const added = slides.flatMap((s) => ('narration' in s ? s.narration : [])).flatMap(splitSentences).filter((x) => !known.has(x));
     expect(added).toEqual([]);
   });

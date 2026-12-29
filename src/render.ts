@@ -203,7 +203,7 @@ function milestonesSlide(slide: MilestonesSlide, context: RenderContext): HTMLEl
     h('h1', {}, slide.heading),
     h('p', { class: 'caption' }, m.milestonesCaption),
     h('div', { class: 'milestone-groups' }, h('div', {}, first), h('div', {}, ...rest,
-      h('section', { class: 'notes' }, h('h2', {}, m.awardsAndSales), h('p', { class: 'note' }, m.notChartResults),
+      h('section', { class: 'notes' }, h('h2', {}, m.awardsAndSales),
         h('dl', {}, ...slide.others.map((item) => h('div', {}, h('dt', {}, m.award(item.kind, item.year)),
           h('dd', {}, ...inline(item.text), ' ', h('a', { href: `#${item.slideId}`, 'aria-label': m.goToSlideLabel(slideName(item.slideId)) }, m.goToSlide)))))),
       sourceList(slide.sourceIds, context))));

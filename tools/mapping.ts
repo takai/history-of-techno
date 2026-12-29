@@ -1,16 +1,15 @@
 import type { Presentation } from '../src/types.ts';
-import { ADAPTED_SENTENCES, displayedSentence, parseScript, splitSentences } from './script-parser.ts';
+import { parseScript, splitSentences } from './script-parser.ts';
 
 /** Lists, for each narration paragraph in the script, the slides that show it. */
 export function buildMapping(script: string, { slides }: Presentation): string {
   const rows = parseScript(script).flatMap(({ id, title, paragraphs }) =>
     paragraphs.map((paragraph, i) => {
-      const sentences = splitSentences(paragraph).map(displayedSentence);
+      const sentences = splitSentences(paragraph);
       const shown = slides.filter((slide) => 'narration' in slide && sentences.some((x) => slide.narration.join(' ').includes(x)));
       const covered = sentences.filter((x) => shown.some((slide) => 'narration' in slide && slide.narration.join(' ').includes(x))).length;
       return `| ${id} | ${title} | ${i + 1} | ${covered} / ${sentences.length} | ${shown.map((s) => `\`${s.id}\``).join(', ')} |`;
     }));
-  const adapted = Object.entries(ADAPTED_SENTENCES).map(([from, to]) => `- Script: "${from}"\n  Slide: "${to}"`);
   const examples = slides.flatMap((s) => (s.type === 'track' && s.exampleId ? [`| ${s.exampleId} | ${s.track.artist}, ${s.track.title} | \`${s.id}\` | ${s.scriptRefs.join(', ')} |`] : []));
   return `# Script-to-slide mapping
 
@@ -31,11 +30,5 @@ The script numbers these main tracks C01 to C15. Their slides have descriptive I
 ${examples.join('\n')}
 
 Their chart results are collected on \`commercial-milestones\`.
-
-## Adapted sentences
-
-These sentences refer to the video or instruct its producers, so the slides reword them. All other narration is verbatim.
-
-${adapted.join('\n')}
 `;
 }

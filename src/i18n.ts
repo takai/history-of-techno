@@ -127,9 +127,8 @@ const en = {
   timelineCaption: 'Years indicate approximate periods in which recognizable bodies of work emerged, not exact dates of origin. The order of the rows does not indicate descent.',
 
   milestoneColumns: ['Peak year', 'Work', 'First released', 'Peak'],
-  milestonesCaption: 'A chart position shows commercial reach in one country at one time. Positions in different countries, years, or charts do not share a scale, and they do not measure musical influence. Many of these works belong to genres related to techno.',
+  milestonesCaption: 'A chart position shows commercial reach in one country at one time. Positions in different countries, years, or charts do not share a scale, and they do not measure musical influence.',
   awardsAndSales: 'Awards and album sales',
-  notChartResults: 'These are not chart results.',
   award: (kind: string, year: number) => `${kind}, ${year}`,
 };
 
@@ -198,9 +197,8 @@ const ja: Messages = {
   timelineCaption: '年は様式が成立した正確な日付ではなく、まとまった作品群が現れたおおよその時期を示す。行の順序は系譜を示さない。',
 
   milestoneColumns: ['最高位の年', '作品', '初出', '最高位'],
-  milestonesCaption: 'チャートの順位は、ある国のある時点における商業的な広がりを示す。国、年、チャートが異なる順位は同じ尺度では比較できず、音楽的な影響力を測るものでもない。ここに挙げた作品の多くは、テクノに関連するジャンルに属する。',
+  milestonesCaption: 'チャートの順位は、ある国のある時点における商業的な広がりを示す。国、年、チャートが異なる順位は同じ尺度では比較できず、音楽的な影響力を測るものでもない。',
   awardsAndSales: '受賞とアルバム売上',
-  notChartResults: 'これらはチャート成績ではない。',
   award: (kind, year) => `${kind}、${year}年`,
 };
 
