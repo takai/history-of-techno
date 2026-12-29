@@ -2,6 +2,8 @@
 
 An HTML presentation that explains the emergence and development of techno, from 1980s Detroit to the 2020s. It is a static site written in TypeScript. There is no backend, and there are no runtime dependencies. It opens in Japanese; English is available from the 文A button.
 
+Published at <https://takai.github.io/history-of-techno/>. Each push to `main` runs the tests and then deploys the site (`.github/workflows/pages.yml`).
+
 ## Running it
 
 [mise](https://mise.jdx.dev/) manages the tools, including Node.js. The versions are in `mise.toml`.
