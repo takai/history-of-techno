@@ -3,10 +3,10 @@ import { createApp } from '../../src/app.ts';
 import { loadPresentation } from '../../src/content.ts';
 import { renderSlide, type RenderContext } from '../../src/render.ts';
 import type { Slide } from '../../src/types.ts';
-import { geoFixture, presentation, sourceFile } from './fixtures.ts';
+import { contents, geoFixture, japanese, presentation, sourceFile } from './fixtures.ts';
 
 const { slides } = presentation;
-const ctx: RenderContext = { presentation, sources: sourceFile.sources, geo: geoFixture };
+const ctx: RenderContext = contents.en;
 const byId = (id: string) => slides.find((s) => s.id === id)!;
 const render = (slide: Slide) => renderSlide(slide, ctx);
 const plain = (text: string) => text.replaceAll('*', '');
@@ -187,18 +187,23 @@ describe('createApp', () => {
 describe('loadPresentation', () => {
   const respond = (body: unknown, ok = true) => ({ ok, status: ok ? 200 : 404, json: async () => body }) as Response;
   const fetcher = (files: Record<string, Response>) => vi.fn(async (url: string) => files[url.split('/').pop()!]!);
-  const good = { 'slides.json': respond(presentation), 'sources.json': respond(sourceFile), 'geo.json': respond(geoFixture) };
+  const good = { 'slides.json': respond(presentation), 'sources.json': respond(sourceFile), 'geo.json': respond(geoFixture), 'ja.json': respond(japanese) };
 
   it('returns validated content', async () => {
-    expect((await loadPresentation(fetcher(good))).presentation.slides).toHaveLength(slides.length);
+    const loaded = await loadPresentation(fetcher(good));
+    expect(loaded.en.presentation.slides).toHaveLength(slides.length);
+    expect(loaded.ja.presentation.slides[0]!.heading).toBe('テクノの世界史');
   });
   it('continues without the map file', async () => {
-    expect((await loadPresentation(fetcher({ ...good, 'geo.json': respond(null, false) }))).geo).toBeNull();
+    expect((await loadPresentation(fetcher({ ...good, 'geo.json': respond(null, false) }))).ja.geo).toBeNull();
   });
   it('fails clearly on missing or invalid content', async () => {
     await expect(loadPresentation(fetcher({ ...good, 'slides.json': respond(null, false) }))).rejects.toThrow(/slides\.json/);
     const bad = structuredClone(presentation);
     bad.slides[1]!.chapter = 42;
     await expect(loadPresentation(fetcher({ ...good, 'slides.json': respond(bad) }))).rejects.toThrow(/unknown chapter/i);
+    await expect(loadPresentation(fetcher({ ...good, 'ja.json': respond(null, false) }))).rejects.toThrow(/ja\.json/);
+    const unsafe = { slides: { 'lfo-lfo': { track: { youtubeUrl: 'javascript:alert(1)' } } } };
+    await expect(loadPresentation(fetcher({ ...good, 'ja.json': respond(unsafe) }))).rejects.toThrow(/invalid track link/);
   });
 });

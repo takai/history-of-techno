@@ -41,7 +41,8 @@ Treat outstanding verification items in the source as research tasks. Mark them 
 - Distinguish the emergence of a genre, the adoption of its name, and the period of its popularity.
 - Do not indiscriminately classify House, Trance, Gabber, Jungle, Drum and Bass, and IDM as subgenres of techno.
 - Avoid definitive statements about recent developments whose historical significance has not yet been established.
-- Use a consistent, neutral, textbook-like register in English. Avoid ornamental language and rely on facts and logical explanations.
+- Present all text in Japanese by default, with English as an optional second language. A button with the “文A” translation icon switches between them without leaving the slide, and the choice is remembered. Both languages state the same facts.
+- Use a consistent, neutral, textbook-like register in both languages. Avoid ornamental language and rely on facts and logical explanations.
 - Treat chart success as evidence of commercial reach, not of musical influence. Show the chart year separately from the original release year, and distinguish chart positions, album sales, and awards.
 - Do not imply a common scale for positions in different countries, years, or charts. Do not confuse national singles charts with dance or physical-only charts.
 - Distinguish techno from French House, Breakbeat Hardcore, Eurodance, Big Beat, Trance, and IDM.
@@ -179,7 +180,7 @@ Use the left side for illustrations or track access and the right side for relea
 - Black to charcoal backgrounds, white to light-gray text, restrained accent colors.
 - Avoid excessive decoration, neon effects, and gradients. Aim for the visual character of a music documentary or record liner notes.
 - Display the year, city, artist, and track title prominently according to their information hierarchy.
-- Use a comfortable font size and line spacing for the English text, and maintain a readable line length for longer passages.
+- Use a comfortable font size and line spacing for the Japanese and English text, and maintain a readable line length for longer passages.
 - On desktop, use a layout suitable for a 16:9 presentation without allowing a fixed aspect ratio to clip text.
 - On mobile, switch to a single-column layout and allow vertical scrolling so that the full text remains readable.
 - Prefer illustrations with confirmed usage rights or supplied by the user. If they are unavailable, substitute neutral typography or year-and-city graphics. Do not use unrelated images.

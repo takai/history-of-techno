@@ -1,7 +1,8 @@
+import { localize, type Locale, type Translation } from './i18n.ts';
 import type { Figure, GeoData, Presentation, Source, SourceFile } from './types.ts';
 import { isHttpUrl, isImageUrl, isYouTubeUrl } from './url.ts';
 
-export interface Content { presentation: Presentation; sources: Source[]; geo: GeoData | null }
+export interface Content { locale: Locale; presentation: Presentation; sources: Source[]; geo: GeoData | null }
 
 /** Returns a description of every broken reference or unsafe URL in the content files. */
 export function validate(presentation: Presentation, sourceFile: SourceFile): string[] {
@@ -69,14 +70,19 @@ async function fetchJson<T>(fetcher: Fetcher, name: string): Promise<T> {
   return (await response.json()) as T;
 }
 
-export async function loadPresentation(fetcher: Fetcher = (url) => fetch(url)): Promise<Content> {
-  const [presentation, sourceFile, geo] = await Promise.all([
+export async function loadPresentation(fetcher: Fetcher = (url) => fetch(url)): Promise<Record<Locale, Content>> {
+  const [presentation, sourceFile, japanese, geo] = await Promise.all([
     fetchJson<Presentation>(fetcher, 'slides.json'),
     fetchJson<SourceFile>(fetcher, 'sources.json'),
+    fetchJson<Translation>(fetcher, 'ja.json'),
     // Maps are supplementary: the presentation must work without them.
     fetchJson<GeoData>(fetcher, 'geo.json').catch(() => null),
   ]);
+  const en: Content = { locale: 'en', presentation, sources: sourceFile.sources, geo };
   const errors = validate(presentation, sourceFile);
   if (errors.length > 0) throw new Error(`The presentation data is invalid: ${errors.join('; ')}`);
-  return { presentation, sources: sourceFile.sources, geo };
+  const ja = localize(en, japanese, 'ja');
+  const translationErrors = validate(ja.presentation, { ...sourceFile, sources: ja.sources });
+  if (translationErrors.length > 0) throw new Error(`The Japanese translation is invalid: ${translationErrors.join('; ')}`);
+  return { ja, en };
 }

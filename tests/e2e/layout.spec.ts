@@ -1,13 +1,15 @@
 import { expect, test } from './fixtures.ts';
 
-test('every slide fits its viewport without clipping, overflow or overlapping text', async ({ page }) => {
-  await page.goto('/');
+for (const lang of ['ja', 'en']) test(`every slide fits its viewport without clipping, overflow or overlapping text (${lang})`, async ({ page }) => {
+  await page.goto(`/?lang=${lang}`);
   await expect(page.locator('h1')).toBeVisible();
   const problems = await page.evaluate(async () => {
     const found: string[] = [];
-    const next = [...document.querySelectorAll<HTMLButtonElement>('.buttons button')].find((b) => b.textContent === 'Next')!;
+    const next = document.querySelector<HTMLButtonElement>('.buttons .next')!;
     const stage = document.querySelector<HTMLElement>('.stage')!;
     const more = document.querySelector<HTMLElement>('.more')!;
+    const lineCount = (el: Element) => { const range = document.createRange(); range.selectNodeContents(el); return new Set([...range.getClientRects()].map((r) => Math.round(r.top))).size; };
+    for (const control of document.querySelectorAll('.topbar .name, .topbar .count, .topbar .chapter-label, .controls button:not([hidden])')) if (lineCount(control) > 1) found.push(`"${control.textContent}" wraps`);
     for (;;) {
       const id = location.hash || '#title';
       await new Promise((done) => requestAnimationFrame(done));
@@ -16,18 +18,19 @@ test('every slide fits its viewport without clipping, overflow or overlapping te
       if (stage.clientWidth < innerWidth - 20) found.push(`${id}: the slide area is only ${stage.clientWidth}px wide`);
 
       const texts: { el: Element; r: DOMRect }[] = [];
-      const walker = document.createTreeWalker(stage, NodeFilter.SHOW_TEXT);
+      const walker = document.createTreeWalker(document.querySelector('#app')!, NodeFilter.SHOW_TEXT);
       while (walker.nextNode()) {
         const node = walker.currentNode;
         const el = node.parentElement!;
-        if (!node.textContent!.trim() || getComputedStyle(el).display === 'none') continue;
+        if (!node.textContent!.trim() || getComputedStyle(el).display === 'none' || el.closest('.visually-hidden, dialog:not([open])')) continue;
+        const inFrame = !stage.contains(el);
         const range = document.createRange();
         range.selectNodeContents(node);
         for (const r of range.getClientRects()) {
           if (r.width < 1) continue;
           if (r.left < -0.5 || r.right > innerWidth + 0.5) found.push(`${id}: text outside the screen "${node.textContent!.slice(0, 40)}"`);
           if (parseFloat(getComputedStyle(el).fontSize) < 12 && !el.closest('svg')) found.push(`${id}: text under 12px "${node.textContent!.slice(0, 40)}"`);
-          texts.push({ el, r });
+          if (!inFrame) texts.push({ el, r });
         }
       }
       for (let i = 0; i < texts.length; i++) for (let j = i + 1; j < texts.length; j++) {
@@ -61,7 +64,7 @@ test('every slide fits its viewport without clipping, overflow or overlapping te
 });
 
 test('long text can be read to the end with "Continue reading"', async ({ page }) => {
-  await page.goto('/#goldie-inner-city-life');
+  await page.goto('/?lang=en#goldie-inner-city-life');
   const more = page.getByRole('button', { name: 'Continue reading' });
   await expect(page.locator('h1')).toBeVisible();
   for (let i = 0; i < 12 && (await more.isVisible()); i++) {
@@ -78,8 +81,8 @@ test('long text can be read to the end with "Continue reading"', async ({ page }
 
 test('does not animate scrolling when reduced motion is requested', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' });
-  await page.goto('/#references-chapters-2-3');
-  await page.goto('/#timeline-of-styles');
+  await page.goto('/?lang=en#references-chapters-2-3');
+  await page.goto('/?lang=en#timeline-of-styles');
   await expect(page.locator('h1')).toHaveText('Timeline of style formation');
   const moved = await page.evaluate(() => {
     document.querySelector<HTMLElement>('.more')!.click();
@@ -89,14 +92,14 @@ test('does not animate scrolling when reduced motion is requested', async ({ pag
 });
 
 test('offers "Continue reading" when content grows after it is shown', async ({ page }) => {
-  await page.goto('/#what-is-techno');
+  await page.goto('/?lang=en#what-is-techno');
   await expect(page.locator('h1')).toBeVisible();
   await page.evaluate(() => { document.querySelector<HTMLElement>('.slide')!.style.paddingBottom = '2000px'; });
   await expect(page.getByRole('button', { name: 'Continue reading' })).toBeVisible();
 });
 
 test('comfortable line length and text size', async ({ page }) => {
-  await page.goto('/#goldie-inner-city-life');
+  await page.goto('/?lang=en#goldie-inner-city-life');
   const { size, width } = await page.locator('.narration p').first().evaluate((el) => ({ size: parseFloat(getComputedStyle(el).fontSize), width: el.clientWidth }));
   expect(size).toBeGreaterThanOrEqual(16);
   expect(width / size).toBeLessThan(42);

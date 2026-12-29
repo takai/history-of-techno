@@ -1,10 +1,17 @@
-import { h } from './dom.ts';
+import { h, svg } from './dom.ts';
+import { MESSAGES, type Locale } from './i18n.ts';
 import { clampIndex, indexFromHash, keyTarget, ownsKeyboard, swipeStep } from './navigation.ts';
 import { renderSlide, type RenderContext } from './render.ts';
 import { axisPercent, decadeTargets, slideYears } from './timeline.ts';
+import type { Slide } from './types.ts';
+
+/** The 文A translation symbol, drawn as strokes so that it does not depend on a font. */
+const translationIcon = () => svg('svg', { viewBox: '0 0 24 24', 'aria-hidden': 'true' },
+  svg('path', { d: 'M7.5 2v3M2 5h11M10.5 5C9.6 9.4 6.6 13 2.5 15M4.5 5c.9 4.2 3.4 7.4 7 9.3M12 22l5-12 5 12M13.7 18h6.6' }));
 
 /** Builds the presentation inside `root` and returns a function that removes its listeners. */
-export function createApp(root: HTMLElement, context: RenderContext): () => void {
+export function createApp(root: HTMLElement, context: RenderContext, onSwitchLanguage: (locale: Locale) => void = () => {}): () => void {
+  const m = MESSAGES[context.locale];
   const { slides, chapters } = context.presentation;
   const listeners = new AbortController();
   const { signal } = listeners;
@@ -19,45 +26,50 @@ export function createApp(root: HTMLElement, context: RenderContext): () => void
   };
 
   const position = h('p', { class: 'position', 'aria-live': 'polite' });
-  const progress = h('div', { class: 'progress', role: 'progressbar', 'aria-label': 'Slide progress', 'aria-valuemin': 1, 'aria-valuemax': slides.length }, h('span'));
+  const progress = h('div', { class: 'progress', role: 'progressbar', 'aria-label': m.slideProgress, 'aria-valuemin': 1, 'aria-valuemax': slides.length }, h('span'));
   const stage = h('main', { class: 'stage' });
-  const more = button('Continue reading', () => {
+  const more = button(m.more, () => {
     const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     stage.scrollBy({ top: stage.clientHeight * 0.8, behavior: reduced ? 'auto' : 'smooth' });
   }, 'more');
-  const previous = button('Previous', () => go(index - 1));
-  const next = button('Next', () => go(index + 1), 'next');
-  const fullscreen = button('Full screen', () => void toggleFullscreen(), 'fullscreen');
+  const previous = button(m.previous, () => go(index - 1));
+  const next = button(m.next, () => go(index + 1), 'next');
+  const fullscreen = button(m.fullscreen, () => void toggleFullscreen(), 'fullscreen');
   const marker = h('span', { class: 'marker', hidden: true });
   const decades = decadeTargets(slides).map(({ decade, index: target }) => {
-    const element = button(`${decade}s`, () => go(target), 'decade');
-    element.setAttribute('aria-label', `${decade}s: go to the first slide for this period`);
+    const element = button(m.decade(decade), () => go(target), 'decade');
+    element.setAttribute('aria-label', m.decadeLabel(decade));
     element.style.left = `${axisPercent(decade)}%`;
     element.style.width = `${axisPercent(decade + 10) - axisPercent(decade)}%`;
     return element;
   });
+  const { switchTo } = m;
+  const language = h('button', { type: 'button', class: 'language', 'aria-label': switchTo.label }, translationIcon(), h('span', { lang: switchTo.locale }, switchTo.name));
+  language.addEventListener('click', () => onSwitchLanguage(switchTo.locale));
+  const slideName = (slide: Slide) => (slide.type === 'track' ? m.workEntry(slide.track.artist, slide.track.title) : slide.heading);
   const contents = h('dialog', { class: 'contents', 'aria-labelledby': 'contents-heading' });
   const contentsButtons: HTMLButtonElement[] = [];
 
   contents.append(
-    h('header', {}, h('h2', { id: 'contents-heading' }, 'Table of contents'), button('Close', () => contents.close())),
+    h('header', {}, h('h2', { id: 'contents-heading' }, m.contentsHeading), button(m.close, () => contents.close())),
     ...chapters.map((chapter) => h('section', {},
-      h('h3', {}, chapter.label, h('span', {}, [chapter.title, chapter.period].filter(Boolean).join(', '))),
+      h('h3', {}, chapter.label, h('span', {}, m.list([chapter.title, chapter.period].filter(Boolean)))),
       h('ol', {}, ...slides.flatMap((slide, i) => {
         if (slide.chapter !== chapter.id) return [];
-        const name = slide.type === 'track' ? `${slide.track.artist}, ${slide.track.title}` : slide.type === 'chapter' ? 'Chapter introduction' : slide.heading;
+        const name = slide.type === 'chapter' ? m.chapterIntroduction : slideName(slide);
         const item = button(name, () => { contents.close(); go(i); });
         contentsButtons[i] = item;
         return [h('li', {}, item)];
       })))));
 
   root.replaceChildren(
-    h('header', { class: 'topbar' }, h('p', { class: 'name' }, 'The History of Techno'), position), progress, stage, more,
+    h('header', { class: 'topbar' }, h('p', { class: 'name' }, m.name), position, language), progress, stage, more,
     h('footer', { class: 'controls' },
-      h('nav', { class: 'history-axis', 'aria-label': 'Historical timeline' }, ...decades, marker),
-      h('nav', { class: 'buttons', 'aria-label': 'Slides' }, button('Contents', openContents), previous, next, fullscreen)),
+      h('nav', { class: 'history-axis', 'aria-label': m.historyAxis }, ...decades, marker),
+      h('nav', { class: 'buttons', 'aria-label': m.slideControls }, button(m.contents, openContents), previous, next, fullscreen)),
     contents);
   fullscreen.hidden = !document.fullscreenEnabled;
+  if (document.fullscreenElement) fullscreen.textContent = m.exitFullscreen;
 
   function openContents() {
     contents.showModal();
@@ -91,7 +103,7 @@ export function createApp(root: HTMLElement, context: RenderContext): () => void
     stage.scrollTop = 0;
 
     position.replaceChildren(h('span', { class: 'chapter-label' }, chapter.label), ' ', h('span', { class: 'count' }, `${index + 1} / ${slides.length}`),
-      h('span', { class: 'visually-hidden' }, ` ${slide.type === 'track' ? `${slide.track.artist}, ${slide.track.title}` : slide.heading}`));
+      h('span', { class: 'visually-hidden' }, ` ${slideName(slide)}`));
     progress.setAttribute('aria-valuenow', String(index + 1));
     (progress.firstElementChild as HTMLElement).style.width = `${((index + 1) / slides.length) * 100}%`;
     const focused = document.activeElement;
@@ -107,7 +119,7 @@ export function createApp(root: HTMLElement, context: RenderContext): () => void
       marker.style.left = `${axisPercent(years[0])}%`;
       marker.style.width = `${axisPercent(years[1]) - axisPercent(years[0])}%`;
     }
-    document.title = index === 0 ? 'The History of Techno' : `${slide.type === 'track' ? slide.track.title : slide.heading} | The History of Techno`;
+    document.title = index === 0 ? m.name : `${slide.type === 'track' ? slide.track.title : slide.heading} | ${m.name}`;
 
     if (focusWasInSlide) {
       const heading = stage.querySelector('h1')!;
@@ -126,7 +138,10 @@ export function createApp(root: HTMLElement, context: RenderContext): () => void
     show(bounded);
   }
 
-  window.addEventListener('hashchange', () => show(indexFromHash(window.location.hash, slides)), { signal });
+  const followAddress = () => show(indexFromHash(window.location.hash, slides));
+  window.addEventListener('hashchange', followAddress, { signal });
+  // Going back past a language switch changes the query too, and browsers then send no hashchange.
+  window.addEventListener('popstate', followAddress, { signal });
   window.addEventListener('resize', updateMore, { signal });
   stage.addEventListener('scroll', updateMore, { passive: true });
   document.addEventListener('keydown', (event) => {
@@ -137,7 +152,7 @@ export function createApp(root: HTMLElement, context: RenderContext): () => void
     go(target);
   }, { signal });
   document.addEventListener('fullscreenchange', () => {
-    fullscreen.textContent = document.fullscreenElement ? 'Exit full screen' : 'Full screen';
+    fullscreen.textContent = document.fullscreenElement ? m.exitFullscreen : m.fullscreen;
   }, { signal });
 
   let touch: { x: number; y: number } | null = null;

@@ -1,4 +1,5 @@
 import { h, svg } from './dom.ts';
+import type { Messages } from './i18n.ts';
 import type { GeoData, MapFigure, Place } from './types.ts';
 
 interface Point { lat: number; lon: number }
@@ -47,24 +48,26 @@ const LABEL_OFFSET = {
 } as const;
 
 const LABEL_CHARACTER_WIDTH = 10.5;
+const LABEL_FULL_WIDTH = 16.5;
+const labelWidth = (name: string) => [...name].reduce((sum, c) => sum + (c >= '\u3000' ? LABEL_FULL_WIDTH : LABEL_CHARACTER_WIDTH), 0);
 
 /** Moves a side label to the other side of its marker when it would leave the map. */
 function labelSide({ anchor, name }: Place, x: number, width: number): Place['anchor'] {
-  const reach = 11 + name.length * LABEL_CHARACTER_WIDTH;
+  const reach = 11 + labelWidth(name);
   if (anchor === 'end' && x < reach) return 'start';
   if (anchor === 'start' && x + reach > width) return 'end';
   return anchor;
 }
 
-export function renderMap(figure: MapFigure, places: Record<string, Place>, geo: GeoData | null, { locator = false } = {}): HTMLElement {
+export function renderMap(figure: MapFigure, places: Record<string, Place>, geo: GeoData | null, messages: Messages, { locator = false } = {}): HTMLElement {
   const shown = figure.places.map((id) => places[id]!);
-  const names = shown.map((place) => place.name).join(', ');
+  const names = messages.list(shown.map((place) => place.name));
   if (!geo) return h('p', { class: 'map-fallback' }, names);
 
   const width = 480;
   const height = 320;
   const view = fitView(shown, width, height, locator ? 20 : MIN_DEGREES);
-  const map = svg('svg', { viewBox: `0 0 ${width} ${height}`, role: 'img', 'aria-label': `Map: ${names}` },
+  const map = svg('svg', { viewBox: `0 0 ${width} ${height}`, role: 'img', 'aria-label': messages.map(names) },
     svg('path', { class: 'land', d: ringsPath(geo.land, view) }),
     svg('path', { class: 'lake', d: ringsPath(geo.lakes, view) }));
 

@@ -1,6 +1,6 @@
 # The History of Techno
 
-An HTML presentation that explains the emergence and development of techno, from 1980s Detroit to the 2020s. It is a static site written in TypeScript. There is no backend, and there are no runtime dependencies.
+An HTML presentation that explains the emergence and development of techno, from 1980s Detroit to the 2020s. It is a static site written in TypeScript. There is no backend, and there are no runtime dependencies. It opens in Japanese; English is available from the 文A button.
 
 ## Running it
 
@@ -26,6 +26,7 @@ Navigate with the on-screen buttons, Left / Right, PageUp / PageDown, Home / End
 | `docs/script-mapping.md` | Generated map from script paragraphs, and from examples C01–C15, to slides |
 | `docs/commercial-expansion-verification.md` | What was checked for each claim about examples C01–C15 |
 | `public/data/slides.json` | Chapters, map places, the style timeline, and all slides |
+| `public/data/ja.json` | Japanese text for the entries in both files |
 | `public/data/sources.json` | References and their verification status |
 | `public/data/geo.json` | Coastlines and lakes from Natural Earth (public domain) |
 | `src/types.ts` | The data model for these files |
@@ -35,6 +36,16 @@ The slides follow the script's order: prologue, six chapters, epilogue. The chap
 ### Editing slides
 
 Edit `public/data/slides.json`. Paragraphs are plain text; `*asterisks*` mark italic titles, and HTML is never interpreted. If you change the narration, change the script as well, then run `npm run mapping` and `npm test`. The app and the tests both reject broken references and unsafe URLs.
+
+### Languages
+
+`slides.json` and `sources.json` hold the facts and the English text. `public/data/ja.json` replaces only text, by entry ID and in the same shape, so years, links, and chart results exist once. `terms` translates place and chart names, which recur throughout. Text without a translation appears in English. Interface wording is in `src/i18n.ts`.
+
+If you change or add English text, update `ja.json` as well. `npm test` fails if a text has no Japanese entry, or if a translated paragraph differs from the English one in its years or quoted titles.
+
+The language comes from `?lang=ja` or `?lang=en` in the address, then from the reader's last choice, which is kept in the browser, and is otherwise Japanese. The browser's own language setting is not used.
+
+`docs/techno-history-video-script.ja.md` is the original Japanese script, with 36 tracks in their original order. The Japanese text reuses its wording where possible, but the file has not been updated to match the presentation.
 
 ### Keeping the chronology
 
