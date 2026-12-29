@@ -17,7 +17,7 @@ export type Figure = MapFigure | FactsFigure;
 export interface Style {
   id: string;
   name: string;
-  /** Wording from the script. `from` and `to` only position the bar. */
+  /** Displayed wording. `from` and `to` only position the bar. */
   period: string;
   from: number;
   to: number;
@@ -34,7 +34,7 @@ export interface ChapterSlide extends SlideBase {
   type: 'chapter'; period: string; years: [number, number]; regions: string[]; figure: Figure;
 }
 export interface HistorySlide extends SlideBase {
-  type: 'history'; year?: number; place?: string; narration: string[]; scriptRefs: string[]; sourceIds: string[]; figure?: Figure;
+  type: 'history'; year?: number; place?: string; narration: string[]; sourceIds: string[]; figure?: Figure;
 }
 
 export interface TrackLink { youtubeUrl: string | null; linkNote?: string }
@@ -66,15 +66,12 @@ export interface TrackSlide extends SlideBase {
   type: 'track';
   year: number;
   trackNumber?: number;
-  /** Number in the script's commercial expansion, `C01` to `C15`. */
-  exampleId?: string;
   comparison?: boolean;
   location: { city: string | null; country: string; placeId: string };
   track: Track;
   chart?: ChartResult;
   narration: string[];
   listeningNotes: string[];
-  scriptRefs: string[];
   sourceIds: string[];
 }
 
@@ -82,17 +79,17 @@ interface ComparisonNote { role: string; characteristic: string }
 export interface TrackReference extends ComparisonNote { slideId: string }
 export interface ComparisonWork extends ComparisonNote, TrackLink { artist: string; title: string; year: number; comparison: true }
 export interface ComparisonSlide extends SlideBase {
-  type: 'comparison'; year?: number; items: (TrackReference | ComparisonWork)[]; narration: string[]; scriptRefs: string[]; sourceIds: string[];
+  type: 'comparison'; year?: number; items: (TrackReference | ComparisonWork)[]; narration: string[]; sourceIds: string[];
 }
 export interface TimelineSlide extends SlideBase {
   type: 'timeline'; styles: string[];
   /** Charted track slides marked on the same axis, below the styles. */
   chartPeaks?: string[];
-  figure?: Figure; scriptRefs: string[]; sourceIds: string[];
+  figure?: Figure; sourceIds: string[];
 }
 /** Lists the chart result of every charted track; `others` holds commercial facts that are not chart results. */
 export interface MilestonesSlide extends SlideBase {
-  type: 'milestones'; others: { year: number; kind: string; text: string; slideId: string }[]; scriptRefs: string[]; sourceIds: string[];
+  type: 'milestones'; others: { year: number; kind: string; text: string; slideId: string }[]; sourceIds: string[];
 }
 export interface ReferencesSlide extends SlideBase { type: 'references'; groups: { heading: string; sourceIds: string[] }[] }
 

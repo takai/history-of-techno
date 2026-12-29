@@ -49,7 +49,7 @@ describe('Japanese translation', () => {
 
   it('covers every text, entry by entry', () => {
     // Text that is identical in both languages by design: identifiers, names, and data formatted elsewhere.
-    const shared = new Set(['id', 'type', 'kind', 'slideId', 'sourceIds', 'scriptRefs', 'styles', 'chartPeaks', 'exampleId', 'places', 'connections', 'placeId', 'youtubeUrl', 'artwork', 'releaseDate', 'genre', 'artist', 'title', 'label', 'example', 'relation', 'url', 'name']);
+    const shared = new Set(['id', 'type', 'kind', 'slideId', 'sourceIds', 'styles', 'chartPeaks', 'places', 'connections', 'placeId', 'youtubeUrl', 'artwork', 'releaseDate', 'genre', 'artist', 'title', 'label', 'example', 'relation', 'url', 'name']);
     const viaTerms = new Set(['regions', 'location', 'country']);
     const missing: string[] = [];
     const walk = (base: unknown, patch: any, path: string) => {

@@ -10,18 +10,12 @@ The intended audience is music listeners who have never studied techno systemati
 
 ## 2. Input
 
-Use `techno-history-video-script.en.md` in the same directory as the authoritative content source.
+The presentation data in `public/data/` is the authoritative content source:
 
-The script contains:
-
-- Opening, six main chapters, and closing
-- 51 main tracks and four comparison tracks. They are numbered in the order of their original release. The additional numbers C01–C15 mark the examples of commercial circulation.
-- Full narration
-- Visual directions and listening notes
-- A timeline of the emergence of subgenres
-- References and sources
-
-If this file cannot be found, ask the user to provide it rather than inventing content and proceeding with the implementation.
+- `slides.json`: prologue, six main chapters, and epilogue, with the full narration, listening notes, and style timelines
+- 51 main tracks and four comparison tracks, with the main tracks numbered in the order of their original release
+- `ja.json`: the Japanese text
+- `sources.json`: references and sources
 
 ### 2.1 Content handling
 
@@ -29,7 +23,7 @@ Do not replace the narration with captions or short introductions. **Include the
 
 Long paragraphs may be divided across multiple slides, provided that their historical content is preserved. Explanations common to several tracks may appear on comparison slides or adjacent explanatory slides. Do not present production directions or outstanding verification items as historical facts in the main text.
 
-Treat outstanding verification items in the source as research tasks. Record them in `docs/research-status.md`; never show verification status, warnings, or editorial notes in the presentation. Omit a nonessential detail that cannot be supported, and do not present an unsupported claim as fact. Reliable secondary sources are acceptable. Specify the relevant edition whenever it is necessary to distinguish an original release, reissue, or remix.
+Never show verification status, warnings, or editorial notes in the presentation. Omit a nonessential detail that cannot be supported, and do not present an unsupported claim as fact. Reliable secondary sources are acceptable. Specify the relevant edition whenever it is necessary to distinguish an original release, reissue, or remix.
 
 ### 2.2 Editorial principles
 
@@ -112,7 +106,7 @@ As a rule, present each track on its own slide. Display:
 - Full explanatory text corresponding to the narration
 - Listening notes, where supported by sources
 - Links to references
-- National chart result, where the script gives one, in secondary type below the release details
+- National chart result, where there is one, in secondary type below the release details
 
 Do not confuse the location of a record label with the artist's base. Display both when necessary.
 
@@ -142,7 +136,7 @@ Keep the timeline of style formation separate from commercial milestones. The mi
 
 ### 5.7 References
 
-Organize references and sources from the script by chapter. Link to online sources. For books, include author, title, and publication year. Do not display verification status.
+Organize references and sources by chapter. Link to online sources. For books, include author, title, and publication year. Do not display verification status.
 
 ## 6. Screen specifications
 
@@ -161,7 +155,7 @@ Use the following information hierarchy as a starting point.
  │  Record artwork     │   Basic Channel · 1993
  │  or neutral visual  │
  │                     │   In 1993, releases by Basic Channel...
- └─────────────────────┘   (Full explanation from the script)
+ └─────────────────────┘   (Full explanation)
  [Open track on YouTube]   ...
 
                           Listen for: repetition and spatial effects
@@ -240,11 +234,12 @@ The application must run on a static HTTP server and use relative paths suitable
 ├── assets/
 │   └── images/
 ├── tests/
-├── techno-history-video-script.en.md
+├── docs/
+│   └── techno-history-html-spec.md
 └── README.md
 ```
 
-Separate the source script from presentation data. Do not hard-code large amounts of presentation content into HTML or JavaScript. Make it straightforward to add or update content.
+Do not hard-code large amounts of presentation content into HTML or JavaScript. Make it straightforward to add or update content.
 
 ### 9.3 Data model
 
@@ -295,18 +290,15 @@ Charted tracks have an optional `chart` object. `year` is the year of the peak. 
 }
 ```
 
-This JSON illustrates the structure. The actual narration must preserve the full relevant passage from the source script. Record each source's ID, name, URL, and type in sources.json.
+This JSON illustrates the structure. The actual narration must be complete. Record each source's ID, name, URL, and type in sources.json.
 
 Validate that displayed URLs use permitted HTTP(S) schemes. Use safe attributes when opening external links in new tabs. Do not interpret arbitrary content as HTML or executable scripts when inserting it into the DOM.
 
-## 10. Content conversion and verification
-
-Before implementing, read the script and identify its chapters, sections, narration, tracks, comparison tracks, illustration directions, and sources.
+## 10. Content verification
 
 Verify the following:
 
 - All 51 main tracks and four comparison tracks are present. Works that are only mentioned in the narration do not count.
-- Every narration paragraph, from the prologue to the epilogue, is represented on one or more slides.
 - Dividing the text across slides preserves its historical context.
 - Explanations associated with individual tracks are not incorrectly assigned to other tracks.
 - Chapters 3 to 5 explain interactions between Jungle / Drum and Bass and IDM through Innerzone Orchestra's Bug in the Bassbin, Goldie, AFX, and Squarepusher. Do not incorrectly label Drum and Bass itself a subgenre of techno.
@@ -314,7 +306,7 @@ Verify the following:
 - Production notes are not mixed into factual historical explanations.
 - Unverified release information and URLs are not fabricated.
 
-Generate a mapping between each section of the script and its corresponding slide IDs. Make it possible to verify that all narration in the script has been included. Use as many slides as readable, complete narration needs.
+Use as many slides as readable, complete narration needs.
 
 ## 11. Testing and acceptance criteria
 
@@ -349,11 +341,10 @@ Include the following in README:
 
 - Startup instructions, for example using a local static HTTP server
 - How to edit slide data
-- Chapter structure and how the narration has been incorporated
+- Chapter structure
 - How to replace official track-page links and illustrations
 - How to verify sources and usage rights
 - How to run tests
-- Where the open research questions are recorded
 
 The final deliverable must be a complete, runnable HTML presentation. Do not stop after implementing a few sample screens. Populate every chapter and track, and verify the presentation as a whole.
 

@@ -22,21 +22,18 @@ Navigate with the on-screen buttons, Left / Right, PageUp / PageDown, Home / End
 
 | Path | Contents |
 |---|---|
-| `docs/techno-history-video-script.en.md` | Source script |
-| `docs/script-mapping.md` | Generated map from script paragraphs, and from examples C01–C15, to slides |
-| `docs/commercial-expansion-verification.md` | What was checked for each claim about examples C01–C15 |
-| `docs/research-status.md` | Internal record of link checks, resolved points, and open questions |
+| `docs/techno-history-html-spec.md` | Specification |
 | `public/data/slides.json` | Chapters, map places, the style timeline, and all slides |
 | `public/data/ja.json` | Japanese text for `slides.json` |
 | `public/data/sources.json` | References |
 | `public/data/geo.json` | Coastlines and lakes from Natural Earth (public domain) |
 | `src/types.ts` | The data model for these files |
 
-The slides follow the script's order: prologue, six chapters, epilogue. The chapters are one chronological narrative of 51 main tracks, ordered by original release, plus four comparison tracks. The script numbers the main tracks 01–51; the additional numbers C01–C15 mark the examples of commercial circulation. The narration is verbatim apart from two sentences addressed to the video's producers, which are listed in the mapping. Where two tracks share a passage in the script, it is divided between their slides.
+The slides run from a prologue through six chapters to an epilogue. The chapters are one chronological narrative of 51 main tracks, ordered by original release, plus four comparison tracks.
 
 ### Editing slides
 
-Edit `public/data/slides.json`. Paragraphs are plain text; `*asterisks*` mark italic titles, and HTML is never interpreted. If you change the narration, change the script as well, then run `npm run mapping` and `npm test`. The app and the tests both reject broken references and unsafe URLs.
+Edit `public/data/slides.json`. Paragraphs are plain text; `*asterisks*` mark italic titles, and HTML is never interpreted. Then run `npm test`. The app and the tests both reject broken references and unsafe URLs.
 
 ### Languages
 
@@ -46,11 +43,9 @@ If you change or add English text, update `ja.json` as well. `npm test` fails if
 
 The language comes from `?lang=ja` or `?lang=en` in the address, then from the reader's last choice, which is kept in the browser, and is otherwise Japanese. The browser's own language setting is not used.
 
-`docs/techno-history-video-script.ja.md` is the original Japanese script, with 36 tracks in their original order. The Japanese text reuses its wording where possible, but the file has not been updated to match the presentation.
-
 ### Keeping the chronology
 
-`npm test` fails if a main track's release year is earlier than that of a track before it, if a dated slide goes back in time, or if a slide falls outside its chapter's period. Set `track.releaseDate` (`YYYY-MM` or `YYYY-MM-DD`) only if the date is documented; it orders tracks within a year and appears on the slide as month and year. `docs/commercial-expansion-verification.md` lists where the dates come from. If you insert a main track, renumber `trackNumber` and the script headings.
+`npm test` fails if a main track's release year is earlier than that of a track before it, if a dated slide goes back in time, or if a slide falls outside its chapter's period. Set `track.releaseDate` (`YYYY-MM` or `YYYY-MM-DD`) only if the date is documented; it orders tracks within a year and appears on the slide as month and year. If you insert a main track, renumber `trackNumber`.
 
 ### Track links
 
@@ -70,7 +65,7 @@ Track slides without a player show a locator map in place of record artwork. To 
 
 `sources.json` holds citations only. A source with a `null` URL is cited without a link.
 
-The presentation shows no verification status, warnings, or editorial notes, and the tests check this in both languages. Record research findings and open questions in `docs/research-status.md`. If a nonessential detail cannot be supported, leave it out.
+The presentation shows no verification status, warnings, or editorial notes, and the tests check this in both languages. If a nonessential detail cannot be supported, leave it out.
 
 No audio files are included; music plays only through YouTube's player. You are responsible for confirming usage rights before publishing audio, artwork, or photographs.
 
@@ -80,11 +75,7 @@ If mise is not activated in your shell, prefix commands with `mise exec --`, for
 
 ```sh
 npx playwright install chromium   # once
-npm test                          # unit tests and script coverage
+npm test                          # unit tests
 npm run test:coverage
 npm run test:e2e                  # navigation and layout at 1920×1080, 1280×720, and 390×844
 ```
-
-## Open research questions
-
-See `docs/research-status.md`.

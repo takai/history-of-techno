@@ -7,7 +7,7 @@ export default defineConfig({
     include: ['tests/unit/**/*.test.ts'],
     environment: 'happy-dom',
     coverage: {
-      include: ['src/**/*.ts', 'tools/script-parser.ts'],
+      include: ['src/**/*.ts'],
       exclude: ['src/main.ts', 'src/types.ts'],
       thresholds: { lines: 80, functions: 80, statements: 80, branches: 80 },
     },

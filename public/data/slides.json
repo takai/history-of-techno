@@ -444,9 +444,6 @@
         "By the late 1980s, it had spread to Europe. During the 1990s, it became intertwined with musical cultures in many regions. Styles such as Minimal Techno and Dub Techno emerged, while related genres including Trance, Hardcore, and IDM also developed.",
         "We will trace this history from its beginnings to the present through cities, dates, and musical works."
       ],
-      "scriptRefs": [
-        "opening"
-      ],
       "sourceIds": [
         "dhs-atkins",
         "snm-techno"
@@ -498,9 +495,6 @@
       "narration": [
         "Detroit was one of the principal automobile manufacturing cities of twentieth-century America. It was also a center of Black popular music, with Motown Records playing a central role. After the Second World War, suburbanization and changes in the city's industrial structure advanced. Techno was created by African American musicians in the Detroit area. They drew on both the region's Black musical culture and electronic music arriving from abroad."
       ],
-      "scriptRefs": [
-        "1-1"
-      ],
       "sourceIds": [
         "bentley-detroit",
         "sicko"
@@ -516,9 +510,6 @@
         "From the late 1970s to the early 1980s, radio DJ The Electrifying Mojo introduced listeners to funk, disco, rock, electronic music, and other styles. His selections included the funk of Parliament and Funkadelic, Kraftwerk from Germany, European synth-pop, and Japan's Yellow Magic Orchestra.",
         "Juan Atkins, Derrick May, and Kevin Saunderson met in Belleville, a suburb of Detroit. Within this musical environment, they began making music and performing as DJs. They later became known as the Belleville Three."
       ],
-      "scriptRefs": [
-        "1-1"
-      ],
       "sourceIds": [
         "bentley-detroit",
         "dhs-atkins",
@@ -531,9 +522,6 @@
       "chapter": 1,
       "heading": "Influences on Detroit Techno",
       "year": 1977,
-      "scriptRefs": [
-        "1-1"
-      ],
       "items": [
         {
           "artist": "Parliament",
@@ -589,9 +577,6 @@
       "narration": [
         "In the early 1980s, Japanese electronic instruments were becoming widely available. Roland released the TR-808 in 1980, the TB-303 in 1981, and the TR-909 in 1983. Drum patterns and basslines could be programmed into machines, making it possible to construct tracks without a large group of performers. These instruments were widely used not only in techno but also in electro, house, and other genres."
       ],
-      "scriptRefs": [
-        "1-2"
-      ],
       "sourceIds": [
         "roland-1980s",
         "roland-tr909"
@@ -629,9 +614,6 @@
         "country": "United States",
         "placeId": "detroit"
       },
-      "scriptRefs": [
-        "1-2"
-      ],
       "track": {
         "artist": "Cybotron",
         "title": "Clear",
@@ -667,9 +649,6 @@
         "country": "United States",
         "placeId": "detroit"
       },
-      "scriptRefs": [
-        "1-3"
-      ],
       "track": {
         "artist": "Model 500",
         "title": "No UFO's",
@@ -703,9 +682,6 @@
         "country": "United States",
         "placeId": "chicago"
       },
-      "scriptRefs": [
-        "1-4"
-      ],
       "track": {
         "artist": "Phuture",
         "title": "Acid Tracks",
@@ -739,9 +715,6 @@
         "country": "United States",
         "placeId": "detroit"
       },
-      "scriptRefs": [
-        "1-5"
-      ],
       "track": {
         "artist": "Rhythim Is Rhythim",
         "title": "Strings of Life",
@@ -775,9 +748,6 @@
         "country": "United States",
         "placeId": "detroit"
       },
-      "scriptRefs": [
-        "1-5"
-      ],
       "track": {
         "artist": "Inner City",
         "title": "Big Fun",
@@ -820,9 +790,6 @@
       "place": "Detroit and the United Kingdom",
       "narration": [
         "Also in 1988, British music industry figure Neil Rushton released *Techno! The New Dance Sound of Detroit*, a compilation of Detroit recordings, through 10 Records. This helped establish international recognition of the Detroit sound under the name techno. Atkins had already used the word on Cybotron's 1984 recording \"Techno City.\""
-      ],
-      "scriptRefs": [
-        "1-5"
       ],
       "sourceIds": [
         "rbma-detroit-uk",
@@ -882,9 +849,6 @@
         "By the late 1980s, Chicago House and Detroit Techno were being played at clubs and large dance parties in the United Kingdom. Manchester's Haçienda, London clubs, and outdoor raves became places where this music spread. The international club culture that had developed in Ibiza also contributed to the emergence of Acid House culture in Britain.",
         "British producers combined imported music with their own sound system culture, hip-hop, and reggae's use of bass frequencies."
       ],
-      "scriptRefs": [
-        "2-1"
-      ],
       "sourceIds": [
         "rbma-detroit-uk",
         "reynolds"
@@ -911,9 +875,6 @@
         "country": "United Kingdom",
         "placeId": "sheffield"
       },
-      "scriptRefs": [
-        "2-1"
-      ],
       "track": {
         "artist": "Forgemasters",
         "title": "Track With No Name",
@@ -948,9 +909,6 @@
       "narration": [
         "In November 1989, the Berlin Wall was opened. The Love Parade, which became an important institution in techno culture, had also begun that year. During German reunification in 1990, clubs and spaces for cultural activity were established in disused buildings and other locations across Berlin."
       ],
-      "scriptRefs": [
-        "2-2"
-      ],
       "sourceIds": [
         "goethe-timeline",
         "snm-techno"
@@ -976,15 +934,11 @@
       "chapter": 2,
       "heading": "Acid House, early British electronic dance music",
       "year": 1989,
-      "exampleId": "C01",
       "location": {
         "city": "Manchester",
         "country": "United Kingdom",
         "placeId": "manchester"
       },
-      "scriptRefs": [
-        "2-3"
-      ],
       "track": {
         "artist": "808 State",
         "title": "Pacific State",
@@ -1025,15 +979,11 @@
       "chapter": 2,
       "heading": "Early British rave and techno",
       "year": 1989,
-      "exampleId": "C02",
       "location": {
         "city": null,
         "country": "United Kingdom",
         "placeId": "uk"
       },
-      "scriptRefs": [
-        "2-3"
-      ],
       "track": {
         "artist": "Orbital",
         "title": "Chime",
@@ -1079,9 +1029,6 @@
         "country": "United Kingdom",
         "placeId": "leeds"
       },
-      "scriptRefs": [
-        "2-4"
-      ],
       "track": {
         "artist": "LFO",
         "title": "LFO",
@@ -1118,9 +1065,6 @@
         "country": "United States",
         "placeId": "new-york"
       },
-      "scriptRefs": [
-        "2-4"
-      ],
       "track": {
         "artist": "Joey Beltram",
         "title": "Energy Flash",
@@ -1155,9 +1099,6 @@
         "country": "Germany",
         "placeId": "frankfurt"
       },
-      "scriptRefs": [
-        "2-4"
-      ],
       "track": {
         "artist": "Mescalinum United",
         "title": "We Have Arrived",
@@ -1189,9 +1130,6 @@
       "narration": [
         "As techno spread through Europe, a new generation of artists began working in Detroit. Carl Craig, Kenny Larkin, and Stacey Pullen released their own distinctive recordings. Robert Hood and others joined Underground Resistance, centered on Mike Banks and Jeff Mills. Independent production and distribution without reliance on the established music industry were also important features of this scene.",
         "In Windsor, Canada, across the river from Detroit, Richie Hawtin and John Acquaviva established Plus 8 in 1990."
-      ],
-      "scriptRefs": [
-        "2-5"
       ],
       "sourceIds": [
         "dhs-demf",
@@ -1241,9 +1179,6 @@
         "country": "United States",
         "placeId": "detroit"
       },
-      "scriptRefs": [
-        "3-1"
-      ],
       "track": {
         "artist": "Underground Resistance",
         "title": "Entering Quadrant Five",
@@ -1296,10 +1231,7 @@
       "narration": [
         "Tresor opened in Berlin in 1991 and, like the Love Parade, became an important institution in techno culture. In addition to operating a club, Tresor ran a record label that introduced Detroit artists to European audiences. Exchanges between American producers and German DJs and labels continued in subsequent years."
       ],
-      "chapter": 3,
-      "scriptRefs": [
-        "3-1"
-      ]
+      "chapter": 3
     },
     {
       "id": "x-101-sonic-destroyer",
@@ -1313,9 +1245,6 @@
         "country": "United States",
         "placeId": "detroit"
       },
-      "scriptRefs": [
-        "3-1"
-      ],
       "track": {
         "artist": "X-101",
         "title": "Sonic Destroyer",
@@ -1344,15 +1273,11 @@
       "chapter": 3,
       "heading": "Rave, Techno and House crossover",
       "year": 1991,
-      "exampleId": "C03",
       "location": {
         "city": "New York",
         "country": "United States",
         "placeId": "new-york"
       },
-      "scriptRefs": [
-        "3-2"
-      ],
       "track": {
         "artist": "Moby",
         "title": "Go",
@@ -1393,15 +1318,11 @@
       "chapter": 3,
       "heading": "Breakbeat Hardcore and British rave",
       "year": 1991,
-      "exampleId": "C04",
       "location": {
         "city": "Essex",
         "country": "United Kingdom",
         "placeId": "essex"
       },
-      "scriptRefs": [
-        "3-2"
-      ],
       "track": {
         "artist": "The Prodigy",
         "title": "Charly",
@@ -1439,15 +1360,11 @@
       "chapter": 3,
       "heading": "Commercial Techno and early Eurodance crossover",
       "year": 1991,
-      "exampleId": "C05",
       "location": {
         "city": null,
         "country": "Germany",
         "placeId": "germany"
       },
-      "scriptRefs": [
-        "3-2"
-      ],
       "track": {
         "artist": "U96",
         "title": "Das Boot",
@@ -1492,9 +1409,6 @@
         "country": "Germany",
         "placeId": "germany"
       },
-      "scriptRefs": [
-        "3-3"
-      ],
       "track": {
         "artist": "Hardfloor",
         "title": "Acperience 1",
@@ -1525,10 +1439,6 @@
       "type": "comparison",
       "chapter": 3,
       "heading": "Acid House and Acid Techno",
-      "scriptRefs": [
-        "1-4",
-        "3-3"
-      ],
       "items": [
         {
           "slideId": "phuture-acid-tracks",
@@ -1561,9 +1471,6 @@
         "country": "Germany",
         "placeId": "frankfurt"
       },
-      "scriptRefs": [
-        "3-3"
-      ],
       "track": {
         "artist": "Jam & Spoon",
         "title": "Stella",
@@ -1598,9 +1505,6 @@
         "country": "Netherlands",
         "placeId": "rotterdam"
       },
-      "scriptRefs": [
-        "3-4"
-      ],
       "track": {
         "artist": "Rotterdam Termination Source",
         "title": "Poing",
@@ -1634,9 +1538,6 @@
         "country": "United States",
         "placeId": "detroit"
       },
-      "scriptRefs": [
-        "3-5"
-      ],
       "track": {
         "artist": "Innerzone Orchestra",
         "title": "Bug in the Bassbin",
@@ -1672,9 +1573,6 @@
         "country": "United Kingdom",
         "placeId": "uk"
       },
-      "scriptRefs": [
-        "3-5"
-      ],
       "track": {
         "artist": "Aphex Twin",
         "title": "Xtal",
@@ -1737,15 +1635,11 @@
       "chapter": 4,
       "heading": "Eurodance, related commercial dance music",
       "year": 1993,
-      "exampleId": "C06",
       "location": {
         "city": null,
         "country": "Belgium and Netherlands",
         "placeId": "belgium"
       },
-      "scriptRefs": [
-        "4-1"
-      ],
       "track": {
         "artist": "2 Unlimited",
         "title": "No Limit",
@@ -1789,9 +1683,6 @@
         "country": "Germany",
         "placeId": "germany"
       },
-      "scriptRefs": [
-        "4-1"
-      ],
       "track": {
         "artist": "Energy 52",
         "title": "Café del Mar",
@@ -1825,9 +1716,6 @@
         "country": "United States",
         "placeId": "detroit"
       },
-      "scriptRefs": [
-        "4-2"
-      ],
       "track": {
         "artist": "Galaxy 2 Galaxy",
         "title": "Hi-Tech Jazz",
@@ -1860,9 +1748,6 @@
         "country": "Germany",
         "placeId": "berlin"
       },
-      "scriptRefs": [
-        "4-2"
-      ],
       "track": {
         "artist": "Basic Channel",
         "title": "Phylyps Trak",
@@ -1897,9 +1782,6 @@
         "country": "Canada",
         "placeId": "windsor"
       },
-      "scriptRefs": [
-        "4-2"
-      ],
       "track": {
         "artist": "Plastikman",
         "title": "Spastik",
@@ -1935,9 +1817,6 @@
         "country": "United Kingdom",
         "placeId": "uk"
       },
-      "scriptRefs": [
-        "4-3"
-      ],
       "track": {
         "artist": "Autechre",
         "title": "Bike",
@@ -1964,14 +1843,6 @@
       "type": "timeline",
       "chapter": 4,
       "heading": "Concurrent developments, 1988–1993",
-      "scriptRefs": [
-        "2-3",
-        "2-4",
-        "3-2",
-        "3-3",
-        "3-4",
-        "4-1"
-      ],
       "styles": [
         "bleep",
         "hardcore",
@@ -2018,9 +1889,6 @@
         "country": "United States",
         "placeId": "detroit"
       },
-      "scriptRefs": [
-        "4-4"
-      ],
       "track": {
         "artist": "Robert Hood",
         "title": "One Touch",
@@ -2052,11 +1920,6 @@
       "type": "comparison",
       "chapter": 4,
       "heading": "Detroit Techno and Minimal Techno",
-      "scriptRefs": [
-        "1-5",
-        "4-2",
-        "4-4"
-      ],
       "items": [
         {
           "slideId": "rhythim-is-rhythim-strings-of-life",
@@ -2094,9 +1957,6 @@
         "country": "United Kingdom",
         "placeId": "birmingham"
       },
-      "scriptRefs": [
-        "4-4"
-      ],
       "track": {
         "artist": "Surgeon",
         "title": "Magneze",
@@ -2131,9 +1991,6 @@
         "country": "United Kingdom",
         "placeId": "uk"
       },
-      "scriptRefs": [
-        "4-5"
-      ],
       "track": {
         "artist": "Goldie",
         "title": "Inner City Life",
@@ -2161,15 +2018,11 @@
       "chapter": 4,
       "heading": "Acid and Breakbeat crossover",
       "year": 1995,
-      "exampleId": "C10",
       "location": {
         "city": "Philadelphia",
         "country": "United States",
         "placeId": "philadelphia"
       },
-      "scriptRefs": [
-        "4-6"
-      ],
       "track": {
         "artist": "Josh Wink",
         "title": "Higher State of Consciousness",
@@ -2210,15 +2063,11 @@
       "chapter": 4,
       "heading": "Techno and progressive electronic dance music",
       "year": 1995,
-      "exampleId": "C11",
       "location": {
         "city": null,
         "country": "United Kingdom",
         "placeId": "uk"
       },
-      "scriptRefs": [
-        "4-6"
-      ],
       "track": {
         "artist": "Underworld",
         "title": "Born Slippy .NUXX",
@@ -2258,15 +2107,11 @@
       "chapter": 4,
       "heading": "House and Techno crossover",
       "year": 1995,
-      "exampleId": "C08",
       "location": {
         "city": "Paris",
         "country": "France",
         "placeId": "paris"
       },
-      "scriptRefs": [
-        "4-6"
-      ],
       "track": {
         "artist": "Daft Punk",
         "title": "Da Funk",
@@ -2319,9 +2164,6 @@
         "country": "United Kingdom",
         "placeId": "uk"
       },
-      "scriptRefs": [
-        "4-7"
-      ],
       "track": {
         "artist": "AFX",
         "title": "Hangable Auto Bulb",
@@ -2357,9 +2199,6 @@
         "country": "Japan",
         "placeId": "tokyo"
       },
-      "scriptRefs": [
-        "4-8"
-      ],
       "track": {
         "artist": "Ken Ishii",
         "title": "Extra",
@@ -2417,15 +2256,11 @@
       "chapter": 5,
       "heading": "Electronic Rock and Big Beat crossover",
       "year": 1996,
-      "exampleId": "C12",
       "location": {
         "city": null,
         "country": "United Kingdom",
         "placeId": "uk"
       },
-      "scriptRefs": [
-        "5-1"
-      ],
       "track": {
         "artist": "The Prodigy",
         "title": "Firestarter",
@@ -2469,9 +2304,6 @@
         "country": "United Kingdom",
         "placeId": "uk"
       },
-      "scriptRefs": [
-        "5-1"
-      ],
       "track": {
         "artist": "Squarepusher",
         "title": "Theme from Ernest Borgnine",
@@ -2501,11 +2333,6 @@
       "type": "comparison",
       "chapter": 5,
       "heading": "Ambient Techno, Jungle / Drum and Bass, and Drill 'n' Bass",
-      "scriptRefs": [
-        "3-5",
-        "4-5",
-        "5-1"
-      ],
       "items": [
         {
           "slideId": "aphex-twin-xtal",
@@ -2549,9 +2376,6 @@
         "country": "Sweden",
         "placeId": "sweden"
       },
-      "scriptRefs": [
-        "5-2"
-      ],
       "track": {
         "artist": "Adam Beyer",
         "title": "Compressed (A1)",
@@ -2585,9 +2409,6 @@
         "country": "Japan",
         "placeId": "japan"
       },
-      "scriptRefs": [
-        "5-3"
-      ],
       "track": {
         "artist": "Denki Groove",
         "title": "Shangri-La",
@@ -2617,15 +2438,11 @@
       "chapter": 5,
       "heading": "French House",
       "year": 1997,
-      "exampleId": "C09",
       "location": {
         "city": "Paris",
         "country": "France",
         "placeId": "paris"
       },
-      "scriptRefs": [
-        "5-3"
-      ],
       "track": {
         "artist": "Daft Punk",
         "title": "Around the World",
@@ -2673,9 +2490,6 @@
         "country": "France",
         "placeId": "paris"
       },
-      "scriptRefs": [
-        "5-3"
-      ],
       "track": {
         "artist": "Laurent Garnier",
         "title": "Crispy Bacon",
@@ -2708,9 +2522,6 @@
         "country": "United States",
         "placeId": "detroit"
       },
-      "scriptRefs": [
-        "5-3"
-      ],
       "track": {
         "artist": "Jeff Mills",
         "title": "The Bells",
@@ -2746,10 +2557,7 @@
       "narration": [
         "In 1997, the Bristol group Roni Size / Reprazent won the Mercury Music Prize for the album New Forms. The recognition of a Drum and Bass album by a mainstream British music award demonstrates the expanding public recognition of the scene."
       ],
-      "chapter": 5,
-      "scriptRefs": [
-        "5-3"
-      ]
+      "chapter": 5
     },
     {
       "id": "aphex-twin-windowlicker",
@@ -2757,15 +2565,11 @@
       "chapter": 5,
       "heading": "Experimental electronic music and IDM",
       "year": 1999,
-      "exampleId": "C07",
       "location": {
         "city": null,
         "country": "United Kingdom",
         "placeId": "uk"
       },
-      "scriptRefs": [
-        "5-4"
-      ],
       "track": {
         "artist": "Aphex Twin",
         "title": "Windowlicker",
@@ -2805,15 +2609,11 @@
       "chapter": 5,
       "heading": "Big Beat and electronic club music crossover",
       "year": 1999,
-      "exampleId": "C13",
       "location": {
         "city": null,
         "country": "United Kingdom",
         "placeId": "uk"
       },
-      "scriptRefs": [
-        "5-4"
-      ],
       "track": {
         "artist": "The Chemical Brothers",
         "title": "Hey Boy Hey Girl",
@@ -2851,15 +2651,11 @@
       "chapter": 5,
       "heading": "Electro and Techno crossover",
       "year": 1999,
-      "exampleId": "C14",
       "location": {
         "city": "Munich",
         "country": "Germany",
         "placeId": "munich"
       },
-      "scriptRefs": [
-        "5-4"
-      ],
       "track": {
         "artist": "Zombie Nation",
         "title": "Kernkraft 400",
@@ -2907,10 +2703,7 @@
         "During the second half of the 1990s, trance and related melodic dance music also reached the general singles charts. Robert Miles's “Children” reached number two in Britain in 1996. Darude's “Sandstorm,” originally released in 1999, reached number three there in 2000. These records illustrate the commercial development of trance and related styles as an independent branch of electronic dance music.",
         "Daft Punk continued into the pop market with “One More Time,” which reached number two in Britain in 2000."
       ],
-      "chapter": 5,
-      "scriptRefs": [
-        "5-4"
-      ]
+      "chapter": 5
     },
     {
       "id": "chris-liebing-american-madness",
@@ -2924,9 +2717,6 @@
         "country": "Germany",
         "placeId": "germany"
       },
-      "scriptRefs": [
-        "5-5"
-      ],
       "track": {
         "artist": "Chris Liebing, André Walter",
         "title": "American Madness",
@@ -2961,9 +2751,6 @@
         "country": "Germany",
         "placeId": "germany"
       },
-      "scriptRefs": [
-        "5-6"
-      ],
       "track": {
         "artist": "Ricardo Villalobos",
         "title": "Dexter",
@@ -2996,9 +2783,6 @@
       "place": "International",
       "narration": [
         "Production and distribution were also becoming increasingly digital. Computer-based environments for audio editing, sequencing, and mixing became widespread, as did DJ performance and music distribution using digital files. They were widely adopted in electronic dance music, where repetition and the manipulation of short sounds were common."
-      ],
-      "scriptRefs": [
-        "5-6"
       ],
       "sourceIds": [
         "rbma-berlin-minimal",
@@ -3055,10 +2839,7 @@
       "narration": [
         "In Berlin, Ostgut opened in 1998 and Berghain opened in 2004. Through the activities of these clubs and the associated label Ostgut Ton, Berlin again became an international center of techno. Its scene was not confined to one particular genre: Minimal, House, experimental music, and other styles were also played during this period."
       ],
-      "chapter": 6,
-      "scriptRefs": [
-        "6-1"
-      ]
+      "chapter": 6
     },
     {
       "id": "paul-and-fritz-kalkbrenner-sky-and-sand",
@@ -3066,15 +2847,11 @@
       "chapter": 6,
       "heading": "Melodic electronic dance music, House and Techno crossover",
       "year": 2008,
-      "exampleId": "C15",
       "location": {
         "city": "Berlin",
         "country": "Germany",
         "placeId": "berlin"
       },
-      "scriptRefs": [
-        "6-1"
-      ],
       "track": {
         "artist": "Paul & Fritz Kalkbrenner",
         "title": "Sky and Sand",
@@ -3125,9 +2902,6 @@
         "country": "Germany",
         "placeId": "berlin"
       },
-      "scriptRefs": [
-        "6-1"
-      ],
       "track": {
         "artist": "Ben Klock",
         "title": "Subzero",
@@ -3161,9 +2935,6 @@
         "country": "United Kingdom",
         "placeId": "uk"
       },
-      "scriptRefs": [
-        "6-2"
-      ],
       "track": {
         "artist": "Blawan",
         "title": "Bohla",
@@ -3203,9 +2974,6 @@
         "country": "Germany",
         "placeId": "germany"
       },
-      "scriptRefs": [
-        "6-3"
-      ],
       "track": {
         "artist": "Stephan Bodzin",
         "title": "Singularity",
@@ -3239,9 +3007,6 @@
       "narration": [
         "In 2020, the COVID-19 pandemic led to the closure or cancellation of clubs and events in many regions. Online DJ streams were also held."
       ],
-      "scriptRefs": [
-        "6-4"
-      ],
       "sourceIds": [
         "conversation-streaming"
       ]
@@ -3258,9 +3023,6 @@
         "country": "Germany",
         "placeId": "germany"
       },
-      "scriptRefs": [
-        "6-4"
-      ],
       "track": {
         "artist": "Klangkuenstler",
         "title": "Untergang",
@@ -3286,11 +3048,6 @@
       "type": "comparison",
       "chapter": 6,
       "heading": "Hard-edged techno in the 1990s and the 2020s",
-      "scriptRefs": [
-        "4-7",
-        "5-2",
-        "6-4"
-      ],
       "items": [
         {
           "slideId": "surgeon-magneze",
@@ -3338,10 +3095,7 @@
       "narration": [
         "In 2024, Berlin's techno culture was added to Germany's national inventory of intangible cultural heritage. This is distinct from inscription on UNESCO's international Representative List, but it illustrates institutional recognition of the social significance of a culture encompassing clubs, raves, and festivals."
       ],
-      "chapter": 6,
-      "scriptRefs": [
-        "6-5"
-      ]
+      "chapter": 6
     },
     {
       "type": "history",
@@ -3353,9 +3107,6 @@
         "In the 1990s, British rave culture, German club culture, and the work of a new generation of Detroit producers contributed to the development of Acid, Minimal, Dub, and other styles. Trance and Hardcore formed their own scenes, while exchanges involving Ambient, IDM, and Jungle in the United Kingdom led to new forms of electronic music.",
         "From the late 1980s onward, recordings from techno and related dance music scenes also entered national singles charts. In the 1990s, European rave music, French House and British electronic acts reached audiences through commercial recordings and cinema. These developments occurred alongside the continued activity of independent labels and underground clubs.",
         "From the 2000s onward, techno continued to develop within digital production and distribution environments. The history of techno is the process by which electronic dance music that emerged in a particular city developed into many distinct styles through interaction with cultures in other regions."
-      ],
-      "scriptRefs": [
-        "closing"
       ],
       "sourceIds": [
         "snm-techno",
@@ -3381,9 +3132,6 @@
       "type": "timeline",
       "chapter": 7,
       "heading": "Timeline of style formation",
-      "scriptRefs": [
-        "timeline"
-      ],
       "styles": [
         "detroit",
         "acid-house",
@@ -3417,17 +3165,6 @@
       "type": "milestones",
       "chapter": 7,
       "heading": "Commercial milestones",
-      "scriptRefs": [
-        "1-5",
-        "2-3",
-        "3-2",
-        "4-1",
-        "4-6",
-        "5-1",
-        "5-3",
-        "5-4",
-        "6-1"
-      ],
       "others": [
         {
           "year": 1997,

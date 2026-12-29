@@ -1,42 +1,17 @@
 import { describe, expect, it } from 'vitest';
-import { parseScript, splitSentences } from '../../tools/script-parser.ts';
-import { buildMapping } from '../../tools/mapping.ts';
 import { validate } from '../../src/content.ts';
 import { slideYears } from '../../src/timeline.ts';
 import { isYouTubeUrl } from '../../src/url.ts';
 import type { ComparisonSlide, TrackSlide } from '../../src/types.ts';
-import { mapping, presentation, script, sourceFile } from './fixtures.ts';
+import { presentation, sourceFile } from './fixtures.ts';
 
 const { slides } = presentation;
 const tracks = slides.filter((s): s is TrackSlide => s.type === 'track');
 const comparisons = slides.filter((s): s is ComparisonSlide => s.type === 'comparison');
-const narrationOf = (s: (typeof slides)[number]) => ('narration' in s ? s.narration.join(' ') : '');
 
-describe('source script coverage', () => {
-  const sections = parseScript(script);
-
-  it('finds the opening, closing and all numbered sections', () => {
-    expect(sections).toHaveLength(36);
-    expect(sections.every((s) => s.paragraphs.length > 0)).toBe(true);
-  });
-
-  for (const section of parseScript(script)) {
-    it(`shows every sentence of ${section.id} on a slide mapped to that section`, () => {
-      const mapped = slides.filter((s) => 'scriptRefs' in s && s.scriptRefs.includes(section.id));
-      const text = mapped.map(narrationOf).join(' ');
-      const missing = section.paragraphs.flatMap(splitSentences).filter((x) => !text.includes(x));
-      expect(missing).toEqual([]);
-    });
-  }
-
-  it('does not add narration that is absent from the script', () => {
-    const known = new Set(sections.flatMap((s) => s.paragraphs).flatMap(splitSentences));
-    const added = slides.flatMap((s) => ('narration' in s ? s.narration : [])).flatMap(splitSentences).filter((x) => !known.has(x));
-    expect(added).toEqual([]);
-  });
-
-  it('has an up-to-date mapping document (run `npm run mapping`)', () => {
-    expect(mapping).toBe(buildMapping(script, presentation));
+describe('narration', () => {
+  it('explains every track', () => {
+    for (const t of tracks) expect(t.narration.join(''), t.id).not.toBe('');
   });
 
   it('shows no production directions', () => {
@@ -46,26 +21,18 @@ describe('source script coverage', () => {
 
 describe('works', () => {
   const main = tracks.filter((t) => !t.comparison);
-  const headings = [...script.matchAll(/^\*\*Track (\d+)(?: \((C\d+)\))? \| (\d{4}) — (.+)\*\*$/gm)]
-    .map(([, number, example, year, name]) => `${Number(number)} ${example ?? '-'} ${year} ${name}`);
-
-  it('matches the 51 main tracks in the script, in order', () => {
-    expect(headings).toHaveLength(51);
-    expect(main.map((t) => `${t.trackNumber} ${t.exampleId ?? '-'} ${t.year} ${t.track.artist} — ${t.track.title}`)).toEqual(headings);
-  });
-
-  it('numbers the tracks by position and keeps the examples C01 to C15', () => {
+  it('has 51 main tracks, numbered by position', () => {
+    expect(main).toHaveLength(51);
     expect(main.map((t) => t.trackNumber)).toEqual(main.map((_, i) => i + 1));
-    expect(main.flatMap((t) => t.exampleId ?? []).sort()).toEqual(Array.from({ length: 15 }, (_, i) => `C${String(i + 1).padStart(2, '0')}`));
   });
 
-  it('gives each added example a chart result, a listed source and its original release year', () => {
-    for (const t of main.filter((x) => x.exampleId)) {
-      expect(t.chart, t.id).toBeDefined();
+  it('gives 16 tracks a chart result, never earlier than the original release', () => {
+    const charted = main.filter((t) => t.chart);
+    expect(charted).toHaveLength(16);
+    for (const t of charted) {
       expect(t.track.releaseYear, t.id).toBe(t.year);
       expect(t.chart!.year, t.id).toBeGreaterThanOrEqual(t.year);
     }
-    expect(main.filter((t) => t.chart && !t.exampleId).map((t) => t.id)).toEqual(['inner-city-big-fun']);
   });
 
   it('includes the four comparison tracks', () => {
@@ -127,11 +94,6 @@ describe('chronology', () => {
       }
     }
   });
-
-  it('orders the sections of the script like the slides', () => {
-    const order = [...new Set(slides.flatMap((s) => (s.type === 'track' || s.type === 'history' ? s.scriptRefs : [])))];
-    expect(order).toEqual(parseScript(script).map((s) => s.id));
-  });
 });
 
 describe('timelines', () => {
@@ -152,12 +114,6 @@ describe('sources', () => {
   it('publishes citations only, without research status', () => {
     expect(Object.keys(sourceFile)).toEqual(['sources']);
     expect([...new Set(sourceFile.sources.flatMap((s) => Object.keys(s)))].sort()).toEqual(['id', 'name', 'type', 'url']);
-  });
-
-  it('carries every URL listed in the script', () => {
-    const urls = new Set(sourceFile.sources.map((s) => s.url));
-    const listed = [...script.matchAll(/\]\((https?:\/\/[^)]+)\)/g)].map((m) => m[1]!);
-    expect(listed.filter((u) => !urls.has(u))).toEqual([]);
   });
 
   it('lists every source on a references slide', () => {
