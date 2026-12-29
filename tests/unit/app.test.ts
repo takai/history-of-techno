@@ -201,7 +201,7 @@ describe('loadPresentation', () => {
   it('returns validated content', async () => {
     const loaded = await loadPresentation(fetcher(good));
     expect(loaded.en.presentation.slides).toHaveLength(slides.length);
-    expect(loaded.ja.presentation.slides[0]!.heading).toBe('テクノの世界史');
+    expect(loaded.ja.presentation.slides[0]!.heading).toBe('テクノの軌跡');
   });
   it('continues without the map file', async () => {
     expect((await loadPresentation(fetcher({ ...good, 'geo.json': respond(null, false) }))).ja.geo).toBeNull();

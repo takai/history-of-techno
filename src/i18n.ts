@@ -136,7 +136,7 @@ const en = {
 export type Messages = typeof en;
 
 const ja: Messages = {
-  name: 'テクノの世界史',
+  name: 'テクノの軌跡',
   description: '1980年代のデトロイトから2020年代まで、テクノの歴史を場所、年代、作品を通してたどるスライド。',
   loadFailed: 'プレゼンテーションを読み込めませんでした。データファイルがあることを確認し、ページを再読み込みしてください。',
   switchTo: { locale: 'en', name: 'English', label: 'English（英語で表示）' },

@@ -143,8 +143,8 @@ describe('language switcher', () => {
 
   it('starts in Japanese', () => {
     expect(document.documentElement.lang).toBe('ja');
-    expect(document.title).toBe('テクノの世界史');
-    expect(root.querySelector('h1')!.textContent).toBe('テクノの世界史');
+    expect(document.title).toBe('テクノの軌跡');
+    expect(root.querySelector('h1')!.textContent).toBe('テクノの軌跡');
     expect(document.querySelector('meta[name="description"]')!.getAttribute('content')).toMatch(JAPANESE);
   });
 

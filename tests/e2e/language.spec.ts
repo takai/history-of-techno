@@ -4,8 +4,8 @@ test('opens in Japanese whatever the browser language is', async ({ browser }) =
   const page = await (await browser.newContext({ locale: 'en-US' })).newPage();
   await page.goto('/');
   await expect(page.locator('html')).toHaveAttribute('lang', 'ja');
-  await expect(page.locator('h1')).toHaveText('テクノの世界史');
-  await expect(page).toHaveTitle('テクノの世界史');
+  await expect(page.locator('h1')).toHaveText('テクノの軌跡');
+  await expect(page).toHaveTitle('テクノの軌跡');
   await page.close();
 });
 
