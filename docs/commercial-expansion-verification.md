@@ -1,5 +1,7 @@
 # Verification of the commercial expansion
 
+Internal documentation; none of these statuses appear in the presentation. See also `docs/research-status.md`.
+
 Checked on 2026-12-29. Source IDs refer to `public/data/sources.json`. Each kind of claim has its own status; a confirmed chart result does not confirm the rest of a row.
 
 - **Confirmed**: read on the cited page, or in the metadata of the linked upload by the artist, label, or distributor.
@@ -14,17 +16,17 @@ Checked on 2026-12-29. Source IDs refer to `public/data/sources.json`. Each kind
 | C02 Chime | Confirmed: No. 17, March 1990 (S04) | Confirmed: Oh Zone, December 1989; FFRR, March 1990 (S04b) | Confirmed: 12-inch version of the 1990 edition |
 | C03 Go | Confirmed: No. 10, 1991 (S05) | Confirmed: UK edition on Outer Rhythm (S05). Secondary: Instinct as the original label | Confirmed: Woodtick Mix, 1991. Secondary: this is the single version |
 | C04 Charly | Confirmed: No. 3, 1991 (S06) | Confirmed: XL Recordings, August 1991 (label upload) | Confirmed: official video |
-| C05 Das Boot | Secondary: 13 weeks at No. 1, 1992. S07 refused automated checks | Secondary: Polydor, December 1991 | Confirmed: artist and licensor. The upload is a 2015 digital edition |
+| C05 Das Boot | Secondary, several sources: 13 weeks at No. 1, 1992. S07 refused automated checks | Secondary: Polydor, December 1991 | Confirmed: artist and licensor. The upload is a 2015 digital edition |
 | C06 No Limit | Confirmed: No. 1, February 1993 (S08) | Confirmed: Byte (upload). Secondary: January 1993 | Confirmed: official video |
 | C07 Windowlicker | Confirmed: No. 16, 1999 (S12) | Confirmed: Warp, March 1999 (S12, upload) | Confirmed: 1999 single |
-| C08 Da Funk | Confirmed: No. 7, 1997 (S15) | Confirmed: Soma, May 1995 (S14). Open: Virgin as the label of the 1997 reissue | Confirmed: official video, Homework version |
+| C08 Da Funk | Confirmed: No. 7, 1997 (S15) | Confirmed: Soma, May 1995 (S14). Secondary: Virgin as the label of the 1997 reissue | Confirmed: official video, Homework version |
 | C09 Around the World | Confirmed: No. 5, 1997 (S15) | Secondary: Virgin, April 1997 | Confirmed: official audio |
 | C10 Higher State of Consciousness | Confirmed: No. 8, October 1995 (S17), for the whole single | Confirmed: Strictly Rhythm, 1995 (S17, upload). S17b refused automated checks | Confirmed: "Tweekin Acid Funk" mix |
 | C11 Born Slippy .NUXX | Confirmed: No. 2, July 1996 (S18) | Secondary: Junior Boy's Own, May 1995, as a B-side | Confirmed: .NUXX recording |
 | C12 Firestarter | Confirmed: No. 1, March 1996 (S19) | Secondary: XL Recordings, March 1996 | Confirmed: official video |
 | C13 Hey Boy Hey Girl | Confirmed: No. 3, June 1999 (S20) | Secondary: Virgin, May 1999 (MusicBrainz) | Confirmed: official video |
 | C14 Kernkraft 400 | Confirmed: No. 2, 2000 (S21) | Confirmed: International Deejay Gigolo, 1999 (S21b). A secondary source credits the October 1999 single to Drehscheibe | Confirmed: 1999 album version. Open: the mix behind the chart position |
-| C15 Sky and Sand | Confirmed: 129 weeks (S23). Secondary: peak No. 29. Open: year of the peak. S22 refused automated checks | Confirmed: soundtrack on BPitch Control, 2008 (S23b). Secondary: single, February 2009 | Confirmed: official video |
+| C15 Sky and Sand | Confirmed: 129 weeks (S23). Secondary: peak No. 29, November 2011 (S22b). S22 refused automated checks | Confirmed: soundtrack on BPitch Control, 2008 (S23b). Secondary: single, February 2009 | Confirmed: official video |
 
 ## Release dates used for the order
 
@@ -52,8 +54,7 @@ Tracks of the same year are ordered by these dates. All other tracks are known o
 | Around the World | April 1997 | Secondary |
 | Windowlicker | March 1999 | Confirmed: distributor metadata |
 | Hey Boy Hey Girl | May 1999 | Secondary (MusicBrainz) |
-
-Open: some listings date The Final Frontier to 1992 instead of 1991.
+| Bohla | March 2011 | Confirmed: label upload; FACT |
 
 ## Other claims
 
