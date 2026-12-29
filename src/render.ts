@@ -3,7 +3,7 @@ import { h, inline } from './dom.ts';
 import { renderMap } from './map.ts';
 import { embedUrl } from './url.ts';
 import type {
-  ChapterSlide, ComparisonSlide, ComparisonWork, Figure, HistorySlide, ReferencesSlide, Slide, Style, TimelineSlide, TitleSlide, TrackLink, TrackSlide,
+  ChapterSlide, ChartResult, ComparisonSlide, ComparisonWork, Figure, HistorySlide, MilestonesSlide, ReferencesSlide, Slide, Style, TimelineSlide, TitleSlide, TrackLink, TrackSlide,
 } from './types.ts';
 
 export type RenderContext = Content;
@@ -97,6 +97,16 @@ function trackVisual(slide: TrackSlide, context: RenderContext): HTMLElement | n
   return image;
 }
 
+type ChartedSlide = TrackSlide & { chart: ChartResult };
+const isCharted = (slide: Slide): slide is ChartedSlide => slide.type === 'track' && slide.chart !== undefined;
+const weeks = ({ weeksOnChart, weeksAtNumberOne }: ChartResult) =>
+  [weeksAtNumberOne && `${weeksAtNumberOne} weeks at No. 1`, weeksOnChart && `${weeksOnChart} weeks on the chart`].filter(Boolean).join(', ');
+
+function chartLine(chart: ChartResult): HTMLElement {
+  const result = [`No. ${chart.peak}`, chart.name, chart.country, chart.year, weeks(chart)].filter(Boolean).join(', ');
+  return h('p', { class: 'chart note' }, [`Chart result: ${result}.`, chart.note].filter(Boolean).join(' '));
+}
+
 function trackSlide(slide: TrackSlide, context: RenderContext): HTMLElement {
   const { track, location } = slide;
   const place = [location.city, location.country].filter(Boolean).join(', ');
@@ -108,7 +118,8 @@ function trackSlide(slide: TrackSlide, context: RenderContext): HTMLElement {
         h('p', { class: 'release' }, h('span', { class: 'year' }, String(slide.year)), h('span', { class: 'place-name' }, place)),
         h('h1', {}, h('span', { class: 'artist' }, track.artist), ' ', h('span', { class: 'track-title' }, track.title)),
         h('p', { class: 'label' }, label, track.edition && h('span', { class: 'note' }, track.edition)),
-        h('p', { class: 'genre' }, slide.comparison && 'Comparison track: ', slide.heading)),
+        h('p', { class: 'genre' }, slide.comparison && 'Comparison track: ', slide.heading),
+        slide.chart && chartLine(slide.chart)),
       narration(slide.narration),
       ...[notes('Listen for', slide.listeningNotes), notes('Unverified', slide.unverified, 'unverified')].filter((x) => x !== null),
       sourceList(slide.sourceIds, context),
@@ -141,8 +152,10 @@ function comparisonSlide(slide: ComparisonSlide, context: RenderContext): HTMLEl
 
 function timelineSlide(slide: TimelineSlide, context: RenderContext): HTMLElement {
   const styles = slide.styles.map((id) => context.presentation.styles.find((style) => style.id === id)!);
-  const start = Math.floor(Math.min(...styles.map((s) => s.from)) / 5) * 5;
-  const end = Math.ceil(Math.max(...styles.map((s) => s.to)) / 5) * 5;
+  const peaks = (slide.chartPeaks ?? []).map((id) => context.presentation.slides.find((s) => s.id === id)!).filter(isCharted);
+  const peakYears = peaks.flatMap(({ chart }) => chart.year ?? []);
+  const start = Math.floor(Math.min(...styles.map((s) => s.from), ...peakYears) / 5) * 5;
+  const end = Math.ceil(Math.max(...styles.map((s) => s.to), ...peakYears) / 5) * 5;
   const percent = (year: number) => ((year - start) / (end - start)) * 100;
   const step = end - start > 15 ? 10 : 5;
   const ticks: number[] = [];
@@ -160,11 +173,48 @@ function timelineSlide(slide: TimelineSlide, context: RenderContext): HTMLElemen
         h('th', { scope: 'row' }, style.name, relation && h('span', { class: 'note' }, relation)),
         h('td', { class: 'period' }, style.period), h('td', { class: 'axis', 'aria-hidden': 'true' }, h('span', { class: 'track' }, bar(style))),
         h('td', { class: 'regions' }, style.regions), h('td', { class: 'example' }, h('a', { href: `#${style.slideId}` }, style.example)));
-    })));
+    })),
+    peaks.length > 0 && h('tbody', { class: 'peaks' },
+      h('tr', {}, h('th', { scope: 'rowgroup', colspan: 5 }, 'National chart peaks', h('span', { class: 'note' }, 'Commercial results, not style formation'))),
+      ...peaks.map(({ id, chart, location, track }) => h('tr', {},
+        h('th', { scope: 'row' }, track.artist),
+        h('td', { class: 'period' }, [`No. ${chart.peak}`, chart.year].filter(Boolean).join(', '), h('span', { class: 'note' }, `${chart.name}, ${chart.country}`)),
+        h('td', { class: 'axis', 'aria-hidden': 'true' }, h('span', { class: 'track' }, chart.year !== undefined && h('span', { class: 'peak', style: `left:${percent(chart.year)}%` }))),
+        h('td', { class: 'regions' }, location.city ?? location.country),
+        h('td', { class: 'example' }, h('a', { href: `#${id}` }, track.title))))));
   return h('article', { class: `slide timeline-slide${slide.figure ? ' with-figure' : ''}` },
     h('h1', {}, slide.heading),
     h('p', { class: 'caption' }, 'Years indicate approximate periods in which recognizable bodies of work emerged, not exact dates of invention. The order of the rows does not indicate descent.'),
     ...renderFigure(slide.figure, context), table, sourceList(slide.sourceIds, context));
+}
+
+function milestonesSlide(slide: MilestonesSlide, context: RenderContext): HTMLElement {
+  const charts = new Map<string, ChartedSlide[]>();
+  for (const entry of context.presentation.slides.filter(isCharted)) {
+    const name = `${entry.chart.name}, ${entry.chart.country}`;
+    charts.set(name, [...(charts.get(name) ?? []), entry]);
+  }
+  const table = ([name, entries]: [string, ChartedSlide[]]) => h('table', { class: 'milestones' },
+    h('caption', {}, name),
+    h('thead', {}, h('tr', {}, ...['Peak year', 'Work', 'First released', 'Peak'].map((label) => h('th', { scope: 'col' }, label)))),
+    h('tbody', {}, ...entries.sort((a, b) => (a.chart.year ?? Infinity) - (b.chart.year ?? Infinity)).map(({ id, chart, track, heading }) => h('tr', {},
+      h('td', {}, chart.year ? String(chart.year) : 'Year not confirmed'),
+      h('th', { scope: 'row' }, h('a', { href: `#${id}`, 'aria-label': `${track.title} by ${track.artist}` }, track.title), h('span', { class: 'note' }, `${track.artist}. ${heading}`)),
+      h('td', {}, String(track.releaseYear)),
+      h('td', {}, `No. ${chart.peak}`, weeks(chart) && h('span', { class: 'note' }, weeks(chart)))))));
+  const trackName = (id: string) => {
+    const { track } = context.presentation.slides.find((s): s is TrackSlide => s.id === id && s.type === 'track')!;
+    return `${track.title} by ${track.artist}`;
+  };
+  const [first, ...rest] = [...charts].map(table);
+  return h('article', { class: 'slide milestones-slide' },
+    h('h1', {}, slide.heading),
+    h('p', { class: 'caption' }, 'A chart position shows commercial reach in one country at one time. Positions in different countries, years, or charts do not share a scale, and they do not measure musical influence. Many of these works belong to genres related to techno.'),
+    h('div', { class: 'milestone-groups' }, h('div', {}, first), h('div', {}, ...rest,
+      h('section', { class: 'notes' }, h('h2', {}, 'Awards and album sales'), h('p', { class: 'note' }, 'These are not chart results.'),
+        h('dl', {}, ...slide.others.map((item) => h('div', {}, h('dt', {}, `${item.kind}, ${item.year}`),
+          h('dd', {}, ...inline(item.text), ' ', h('a', { href: `#${item.slideId}`, 'aria-label': `Go to slide: ${trackName(item.slideId)}` }, 'Go to slide')))))),
+      sourceList(slide.sourceIds, context))));
 }
 
 function referencesSlide(slide: ReferencesSlide, context: RenderContext): HTMLElement {
@@ -189,6 +239,7 @@ export function renderSlide(slide: Slide, context: RenderContext): HTMLElement {
     case 'track': return trackSlide(slide, context);
     case 'comparison': return comparisonSlide(slide, context);
     case 'timeline': return timelineSlide(slide, context);
+    case 'milestones': return milestonesSlide(slide, context);
     case 'references': return referencesSlide(slide, context);
     case 'verification': return verificationSlide(slide, context);
   }

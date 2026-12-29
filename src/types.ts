@@ -48,13 +48,28 @@ export interface Track extends TrackLink {
   edition?: string;
   artwork: string | null;
 }
+/** One result on one national chart. It records commercial reach and is not comparable across charts or years. */
+export interface ChartResult {
+  country: string;
+  name: string;
+  peak: number;
+  /** Year of the peak, which may differ from the release year. Omitted if unconfirmed. */
+  year?: number;
+  weeksOnChart?: number;
+  weeksAtNumberOne?: number;
+  note?: string;
+  sourceIds: string[];
+}
 export interface TrackSlide extends SlideBase {
   type: 'track';
   year: number;
   trackNumber?: number;
+  /** Number in the script's commercial expansion, `C01` to `C15`. */
+  exampleId?: string;
   comparison?: boolean;
   location: { city: string | null; country: string; placeId: string };
   track: Track;
+  chart?: ChartResult;
   narration: string[];
   listeningNotes: string[];
   unverified: string[];
@@ -69,14 +84,21 @@ export interface ComparisonSlide extends SlideBase {
   type: 'comparison'; year?: number; items: (TrackReference | ComparisonWork)[]; narration: string[]; scriptRefs: string[]; sourceIds: string[];
 }
 export interface TimelineSlide extends SlideBase {
-  type: 'timeline'; styles: string[]; figure?: Figure; scriptRefs: string[]; sourceIds: string[];
+  type: 'timeline'; styles: string[];
+  /** Charted track slides marked on the same axis, below the styles. */
+  chartPeaks?: string[];
+  figure?: Figure; scriptRefs: string[]; sourceIds: string[];
+}
+/** Lists the chart result of every charted track; `others` holds commercial facts that are not chart results. */
+export interface MilestonesSlide extends SlideBase {
+  type: 'milestones'; others: { year: number; kind: string; text: string; slideId: string }[]; scriptRefs: string[]; sourceIds: string[];
 }
 export interface ReferencesSlide extends SlideBase { type: 'references'; groups: { heading: string; sourceIds: string[] }[] }
 /** Lists every `unverified` note in the presentation; it has no content of its own. */
 export interface VerificationSlide extends SlideBase { type: 'verification' }
 
 export type Slide =
-  | TitleSlide | ChapterSlide | HistorySlide | TrackSlide | ComparisonSlide | TimelineSlide | ReferencesSlide | VerificationSlide;
+  | TitleSlide | ChapterSlide | HistorySlide | TrackSlide | ComparisonSlide | TimelineSlide | MilestonesSlide | ReferencesSlide | VerificationSlide;
 
 export interface Presentation { chapters: Chapter[]; places: Record<string, Place>; styles: Style[]; slides: Slide[] }
 

@@ -76,6 +76,38 @@ describe('renderSlide', () => {
     expect(el.querySelector('.sleeve')).not.toBeNull();
   });
 
+  it('shows the chart result apart from the release year, and only where there is one', () => {
+    const el = render(byId('daft-punk-da-funk'));
+    expect(el.querySelector('.year')!.textContent).toBe('1995');
+    expect(el.querySelector('.chart')!.textContent).toBe('Chart result: No. 7, Official Singles Chart, United Kingdom, 1997. Listed as Da Funk / Musique.');
+    expect(render(byId('u96-das-boot')).querySelector('.chart')!.textContent).toContain('1992, 13 weeks at No. 1');
+    expect(render(byId('paul-and-fritz-kalkbrenner-sky-and-sand')).querySelector('.chart')!.textContent).toContain('No. 29, National singles chart, Germany, 129 weeks on the chart');
+    expect(render(byId('lfo-lfo')).querySelector('.chart')).toBeNull();
+  });
+
+  it('separates chart results by national chart and from awards and sales', () => {
+    const el = render(byId('commercial-milestones'));
+    const charted = slides.filter((s) => s.type === 'track' && s.chart);
+    const tables = [...el.querySelectorAll('table')];
+    expect(tables.map((t) => t.caption!.textContent)).toEqual(['Official Singles Chart, United Kingdom', 'National singles chart, Germany']);
+    expect(el.querySelectorAll('tbody tr')).toHaveLength(charted.length);
+    expect(tables[0]!.querySelector('tbody tr')!.textContent).toContain('Big Fun');
+    expect(tables[1]!.textContent).toContain('Year not confirmed');
+    expect(tables.map((t) => t.textContent).join()).not.toMatch(/Mercury|million/);
+    expect(el.textContent).toContain('Mercury Music Prize');
+    expect(el.textContent).toContain('two million copies');
+    const names = [...el.querySelectorAll('.notes dl a')].map((a) => a.getAttribute('aria-label'));
+    expect(names).toEqual(['Go to slide: Inner City Life by Goldie', 'Go to slide: Around the World by Daft Punk']);
+  });
+
+  it('marks chart peaks on the timeline without presenting them as styles', () => {
+    const el = render(byId('styles-1988-1994'));
+    expect(el.querySelectorAll('.peak')).toHaveLength(4);
+    expect(el.textContent).toContain('not style formation');
+    expect(el.querySelector('a[href="#moby-go"]')).not.toBeNull();
+    expect(render(byId('timeline-of-styles')).querySelector('.peak')).toBeNull();
+  });
+
   it('works without map data', () => {
     const el = renderSlide(byId('chapter-1'), { ...ctx, geo: null });
     expect(el.textContent).toContain('Belleville');

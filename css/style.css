@@ -113,6 +113,7 @@ button:disabled { color: var(--muted); border-style: dashed; cursor: not-allowed
 .artist, .track-title { display: block; }
 .artist { font-weight: 400; }
 .label .note { display: block; }
+.chart { margin-top: 0.4rem; }
 .genre { color: var(--muted); }
 .artwork { width: 100%; }
 .sleeve + .track-access, .artwork + .track-access { margin-top: 1rem; }
@@ -141,6 +142,19 @@ button:disabled { color: var(--muted); border-style: dashed; cursor: not-allowed
 .with-figure { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); column-gap: clamp(1.5rem, 3vw, 3.5rem); align-content: start; }
 .with-figure > h1, .with-figure > .caption, .with-figure > .sources { grid-column: 1 / -1; }
 .with-figure > .map { margin-top: 1.4rem; }
+
+.peak { position: absolute; top: 0.25em; width: 0.6em; height: 0.85em; margin-left: -0.3em; background: var(--accent); }
+.styles .peaks th[scope='rowgroup'] { padding-top: 1.2rem; }
+.styles td .note { display: block; font-size: 0.78rem; }
+.milestone-groups { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2rem clamp(2rem, 4vw, 4rem); margin-top: 1.4rem; }
+.milestones { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: 0.85rem; line-height: 1.35; }
+.milestones caption { padding-bottom: 0.4rem; text-align: left; font-size: 1rem; font-weight: 700; }
+.milestones th, .milestones td { padding: 0.45rem 0.8rem 0.45rem 0; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); font-variant-numeric: tabular-nums; }
+.milestones thead th { color: var(--muted); font-weight: 400; }
+.milestones th:first-child { width: 20%; }
+.milestones th:nth-child(2) { width: 42%; }
+.milestones .note { display: block; font-weight: 400; font-size: 0.78rem; }
+.milestones-slide .notes dt { margin-top: 0.7rem; font-weight: 700; }
 
 /* References */
 .reference-groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr)); gap: 2rem clamp(2rem, 4vw, 4rem); margin-top: 1.5rem; }
@@ -179,6 +193,10 @@ button:disabled { color: var(--muted); border-style: dashed; cursor: not-allowed
   .buttons button:nth-child(2) { margin-left: 0; }
   .decade { padding-left: 0.3rem; font-size: 0.75rem; }
 
+  .milestone-groups { grid-template-columns: minmax(0, 1fr); }
+  .milestones th, .milestones td { padding-right: 0.5rem; }
+  .milestones th:first-child { width: 23%; }
+  .milestones th:nth-child(2) { width: 36%; }
   .styles, .styles tbody { display: block; }
   .styles thead { display: none; }
   .styles tr { display: grid; gap: 0.2rem; padding: 0.8rem 0; border-bottom: 1px solid var(--line); }

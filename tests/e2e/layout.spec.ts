@@ -41,6 +41,10 @@ test('every slide fits its viewport without clipping, overflow or overlapping te
       for (const label of stage.querySelectorAll('svg text')) {
         const r = label.getBoundingClientRect(), box = label.closest('svg')!.getBoundingClientRect();
         if (r.left < box.left || r.right > box.right || r.top < box.top || r.bottom > box.bottom) found.push(`${id}: map label "${label.textContent}" is cut off`);
+        for (const marker of label.closest('svg')!.querySelectorAll('circle')) {
+          const m = marker.getBoundingClientRect(), x = (m.left + m.right) / 2, y = (m.top + m.bottom) / 2;
+          if (x > r.left && x < r.right && y > r.top && y < r.bottom) found.push(`${id}: map label "${label.textContent}" covers a marker`);
+        }
       }
       for (const player of stage.querySelectorAll('iframe')) {
         // YouTube requires players of at least 200 by 200 pixels.

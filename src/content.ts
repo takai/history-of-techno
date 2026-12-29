@@ -10,7 +10,9 @@ export function validate(presentation: Presentation, sourceFile: SourceFile): st
   const chapterIds = new Set(chapters.map((c) => c.id));
   const sourceIds = new Set(sourceFile.sources.map((s) => s.id));
   const styleIds = new Set(styles.map((s) => s.id));
-  const trackIds = new Set(slides.filter((s) => s.type === 'track').map((s) => s.id));
+  const tracks = slides.filter((s) => s.type === 'track');
+  const trackIds = new Set(tracks.map((s) => s.id));
+  const chartedIds = new Set(tracks.filter((s) => s.chart).map((s) => s.id));
   const seen = new Set<string>();
 
   const check = (ok: boolean, message: string) => { if (!ok) errors.push(message); };
@@ -35,6 +37,11 @@ export function validate(presentation: Presentation, sourceFile: SourceFile): st
       checkPlace(slide.id, slide.location.placeId);
       checkLink(slide.id, slide.track.youtubeUrl);
       check(slide.track.artwork === null || isImageUrl(slide.track.artwork), `${slide.id}: invalid artwork URL "${slide.track.artwork}"`);
+      if (slide.chart) {
+        check(Number.isInteger(slide.chart.peak) && slide.chart.peak > 0, `${slide.id}: invalid chart position ${slide.chart.peak}`);
+        check((slide.chart.year ?? slide.year) >= slide.year, `${slide.id}: the chart year precedes the release`);
+        slide.chart.sourceIds.forEach((id) => check(slide.sourceIds.includes(id), `${slide.id}: chart source "${id}" is not listed on the slide`));
+      }
     } else if (slide.type === 'comparison') {
       for (const item of slide.items) {
         if ('slideId' in item) checkTrack(slide.id, item.slideId);
@@ -42,6 +49,9 @@ export function validate(presentation: Presentation, sourceFile: SourceFile): st
       }
     } else if (slide.type === 'timeline') {
       slide.styles.forEach((id) => check(styleIds.has(id), `${slide.id}: unknown style "${id}"`));
+      slide.chartPeaks?.forEach((id) => check(chartedIds.has(id), `${slide.id}: no chart result for "${id}"`));
+    } else if (slide.type === 'milestones') {
+      slide.others.forEach((item) => checkTrack(slide.id, item.slideId));
     } else if (slide.type === 'references') {
       slide.groups.forEach((group) => checkSources(slide.id, group.sourceIds));
     }

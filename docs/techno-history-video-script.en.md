@@ -9,6 +9,7 @@ Documentary structure and narration script
 - Identify dates, places, people, labels, and works. Describe historical facts and musical characteristics, limiting causal relationships with social conditions to those supported by available sources.
 - Focus on the principal styles of techno while explaining exchanges with House, Trance, Jungle, Drum and Bass, IDM, and related genres. Do not classify them all as techno subgenres.
 - Historical uses of genre names do not always correspond to present-day classifications. As a rule, avoid declaring any single track to be the first of its kind.
+- Trace the commercial circulation of techno and related dance music. Chart results show commercial reach, not musical influence. Show the original release year separately from the chart year, and do not compare positions across countries, years, or charts.
 - Track titles identify editorial cues for comparing musical developments. Use the original release year as the default. Confirm the selected edition, usage rights, and credits before publishing the documentary.
 
 ### Overall structure
@@ -17,15 +18,15 @@ Documentary structure and narration script
 |---|---|---|---:|
 | Opening | — | Definition and geography of techno | 1 min |
 | 1 | 1980–1988 | The emergence of techno in Detroit | 7 min |
-| 2 | 1988–1994 | The spread to Europe and rave culture | 8 min |
+| 2 | 1988–1994 | The spread to Europe, rave culture, and its first chart hits | 15 min |
 | 3 | 1989–1997 | Detroit's second generation, Berlin, Minimal and Dub Techno | 9 min |
-| 4 | 1992–2000 | Ambient, IDM, Jungle, and Japan | 9 min |
-| 5 | 1995–2010 | International expansion, Hard Techno, and 2000s Minimal | 10 min |
+| 4 | 1992–2000 | Ambient, IDM, Jungle, their wider recognition, and Japan | 10 min |
+| 5 | 1995–2010 | International expansion, French House and the crossover of club music, Hard Techno, and 2000s Minimal | 20 min |
 | 6 | 2010–2024 | Contemporary techno and globalization | 6 min |
-| Closing | — | Historical summary | 1 min |
-| | | Total | Approx. 51 min |
+| Closing | — | Historical summary | 2 min |
+| | | Total | Approx. 70 min |
 
-36 main tracks and four comparison tracks illustrating musical influences. Runtimes are editorial estimates. Adjust them according to narration speed, authorized listening excerpts, and the time required to display illustrations. Some date ranges overlap so that simultaneous developments in different regions can be explained in a coherent sequence.
+51 main tracks and four comparison tracks illustrating musical influences. Tracks 01–36 are the original selection; C01–C15 cover commercial circulation. Runtimes are editorial estimates; additions are counted at 130 narrated words per minute plus about 40 seconds per track. Adjust them according to narration speed, authorized listening excerpts, and the time required to display illustrations. Some date ranges overlap so that simultaneous developments in different regions can be explained in a coherent sequence.
 
 ### Standard screen layout
 
@@ -124,7 +125,7 @@ Detroit / 10 Records (UK edition) / The intersection of Detroit Techno and House
 
 **Narration**
 
-Kevin Saunderson formed Inner City with singer Paris Grey. They released "Big Fun" and "Good Life," achieving success on the UK charts. Techno recordings incorporating vocals began reaching audiences beyond clubs.
+Kevin Saunderson formed Inner City with singer Paris Grey. Their 1988 singles “Big Fun” and “Good Life” reached numbers eight and four respectively on the UK singles chart, with “Good Life” reaching its peak in January 1989. Techno recordings incorporating vocals began reaching audiences beyond clubs.
 
 In 1988, British music industry figure Neil Rushton released *Techno! The New Dance Sound of Detroit*, a compilation of Detroit recordings, through 10 Records. This helped establish international recognition of the Detroit sound under the name techno. Atkins had already used the word on Cybotron's 1984 recording "Techno City."
 
@@ -155,6 +156,46 @@ Unique 3 and other artists were active in Yorkshire. Warp Records, founded in Sh
 
 **Listening notes:** The distinct structural role played by the bass beneath repeated, simple electronic sounds.
 
+#### The first wave of rave chart hits
+
+**Track C01 | 1989 — 808 State — Pacific State**
+Manchester, United Kingdom / ZTT (UK hit single edition) / Acid House, early British electronic dance music
+Commercial evidence: UK singles chart No. 10 (1989). [S03]
+
+**Narration**
+
+Manchester became an important center of British electronic dance music in the late 1980s. 808 State incorporated the sounds of house and techno into recordings with melodic and atmospheric elements. Their single “Pacific State” reached the UK top ten in 1989. British producers were developing their own repertoire rather than relying exclusively on imported American records.
+
+**Listening notes:** Listen for the combination of repeated electronic rhythms, an atmospheric arrangement and saxophone timbres.
+
+**Track C02 | 1989 — Orbital — Chime**
+United Kingdom / Oh Zone (1989 original); FFRR (1990 UK chart edition) / Early British rave and techno
+Commercial evidence: UK singles chart No. 17 (1990). [S04]
+
+**Narration**
+
+Brothers Phil and Paul Hartnoll released “Chime” in 1989 as Orbital. The recording reached the British singles chart the following year. Its repeated electronic patterns and extended arrangement show how music developed for dance floors could also circulate as a commercial single.
+
+**Track C03 | 1991 — Moby — Go**
+New York, United States / Instinct (original release context; verify the selected 1991 hit edition) / Rave, Techno and House crossover
+Commercial evidence: UK singles chart No. 10 (1991). [S05]
+
+**Narration**
+
+The transatlantic circulation of dance music continued into the 1990s. New York producer Moby achieved a British top-ten hit in 1991 with a version of “Go.” The recording combined electronic dance rhythms with melodic material associated with the television series Twin Peaks. Its reception provides another example of American club production reaching the British singles market.
+
+**Editorial verification:** The chart hit is the 1991 reworked version, not the earlier form of the track. Confirm the edition and label before displaying them.
+
+**Track C04 | 1991 — The Prodigy — Charly**
+Essex, United Kingdom / XL Recordings / Breakbeat Hardcore and British rave
+Commercial evidence: UK singles chart No. 3 (1991). [S06]
+
+**Narration**
+
+In Britain, early rave music also incorporated rapid breakbeats, sampled voices and electronic riffs. The Prodigy's “Charly” reached number three in 1991. Recordings of this kind demonstrate that the British rave scene encompassed several rhythmic and stylistic approaches. Breakbeat Hardcore subsequently contributed to the development of Jungle, rather than simply constituting another form of four-on-the-floor techno.
+
+**Visuals:** Extend the existing UK timeline with chart peaks for 808 State, Orbital, Moby and The Prodigy, while retaining the Yorkshire Bleep account.
+
 ### 2-2. Belgium and the development of Hardcore
 
 **Track 07 | 1990 — Joey Beltram — Energy Flash**
@@ -178,6 +219,24 @@ In the early 1990s, a hardcore scene known as Gabber formed in Rotterdam in the 
 
 Hardcore subsequently developed its own music scene and event industry. Although it shares certain characteristics with contemporary Hard Techno, the two should not be treated as the same genre.
 
+#### Rave sounds in continental European pop
+
+**Track C05 | 1991 — U96 — Das Boot**
+Germany / Polydor (verify initial edition) / Commercial Techno and early Eurodance crossover
+Commercial evidence: German singles chart No. 1 for 13 weeks (1992). [S07]
+
+**Narration**
+
+In Germany, the project U96 released “Das Boot” in 1991, adapting the musical theme of the film of the same name into an electronic dance recording. It remained at number one on the German singles chart for thirteen weeks in 1992. This was a commercial use of sounds associated with the developing rave and techno scene.
+
+**Track C06 | 1993 — 2 Unlimited — No Limit**
+Belgium / Netherlands / Byte (original release context; verify selected edition) / Eurodance, related commercial dance music
+Commercial evidence: UK singles chart No. 1 (1993). [S08]
+
+**Narration**
+
+Belgian producers and Dutch performers working as 2 Unlimited combined electronic dance rhythms with rap, vocal refrains and short synthesizer patterns. “No Limit” reached number one in Britain in 1993. Alongside the independent Hardcore and Techno scenes, a commercial European dance-pop market had developed. Eurodance shared techniques and audiences with rave music but was not identical to Detroit Techno.
+
 ### 2-3. Frankfurt: Acid and Trance
 
 **Track 10 | 1992 — Hardfloor — Acperience 1**
@@ -200,6 +259,10 @@ Germany / Eye Q / Trance
 In the early 1990s, Trance also emerged, with Germany as a major center. In Frankfurt, Sven Väth and his collaborators established Eye Q and Harthouse. Recordings by Jam & Spoon, Dance 2 Trance, and Energy 52 incorporated extended melodic lines, harmonies, and gradually layered arrangements over the regular rhythms shared by techno and house.
 
 Trance became an international genre during the second half of the 1990s. Goa Trance and related styles also emerged from the international party culture centered on Goa, India. This documentary covers these developments only as far as their divergence from techno.
+
+During the second half of the 1990s, trance and related melodic dance music also reached the general singles charts. Robert Miles's “Children” reached number two in Britain in 1996. Darude's “Sandstorm,” originally released in 1999, reached number three there in 2000. These records illustrate the commercial development of trance and related styles as an independent branch of electronic dance music.
+
+**Sources:** S09–S10
 
 **Visuals:** Show the contemporaneous emergence of Bleep, Acid, Hardcore, and Trance in different locations on a world map and timeline. Do not depict them as a single family tree.
 
@@ -328,6 +391,10 @@ Unlike the evenly spaced kick drums commonly used in techno, Jungle centered on 
 
 The labels Jungle and Drum and Bass overlap. Their relationship should not be described as a simple change of name or a one-directional split.
 
+In 1997, the Bristol group Roni Size / Reprazent won the Mercury Music Prize for the album New Forms. The recognition of a Drum and Bass album by a mainstream British music award demonstrates the expanding public recognition of the scene.
+
+**Sources:** S11
+
 ### 4-3. The intersection with Drill 'n' Bass
 
 **Track 24 | 1995 — AFX — Hangable Auto Bulb**
@@ -345,6 +412,16 @@ In 1996, Tom Jenkinson released *Feed Me Weird Things* under the name Squarepush
 Such music is sometimes described as Drill 'n' Bass. The development of Jungle and Drum and Bass themselves must be distinguished from the application of their production techniques by IDM artists.
 
 **Listening notes:** The original breakbeats are cut into fine fragments, with rhythms changing over very short intervals.
+
+**Track C07 | 1999 — Aphex Twin — Windowlicker**
+United Kingdom / Warp / Experimental electronic music and IDM
+Commercial evidence: UK singles chart No. 16 (1999). [S12]
+
+**Narration**
+
+Experimental electronic music also reached the general singles market. Aphex Twin's 1999 single “Windowlicker” reached number sixteen in Britain. Its shifting rhythms, processed voices and detailed electronic production show that a recording associated with IDM could attract a wider audience without adopting the standard arrangement of a commercial dance single.
+
+**Listening notes:** The contrast between recurring rhythmic patterns and rapidly changing electronic textures.
 
 ### 4-4. The Japanese techno scene
 
@@ -367,7 +444,7 @@ Denki Groove incorporated club music techniques into Japanese popular music. "Sh
 ---
 
 # Chapter 5. Hard Techno and the Minimal movement of the 2000s
-## 1995–2010 | United Kingdom, Sweden, Germany
+## 1995–2010 | United Kingdom, France, Sweden, Germany, United States
 
 ### 5-1. International expansion in the second half of the 1990s
 
@@ -377,6 +454,86 @@ France, Paris area / F Communications / European Techno
 **Narration**
 
 By the mid-1990s, techno production centers had expanded further. In France, Laurent Garnier and Éric Morand established F Communications, introducing electronic music from both France and abroad. Garnier's 1997 recording "Crispy Bacon" illustrates how independent labels and producers were active across Europe. Internationally touring DJs who played records from different regions also played an important role in the circulation of music.
+
+### 5-1a. France: Techno, House and the French Touch
+
+**Track C08 | 1995 — Daft Punk — Da Funk**
+Paris, France / Soma (original release); Virgin (1997 international release) / House and Techno crossover
+Commercial evidence: UK singles chart No. 7 (1997, Da Funk / Musique). [S13–S15]
+
+**Narration**
+
+Alongside the French techno scene represented by Laurent Garnier, French producers developed a form of house music that drew on American house, Detroit Techno, disco and funk. In Paris, Thomas Bangalter and Guy-Manuel de Homem-Christo formed Daft Punk. Their recording “Da Funk” was released in 1995 through the Scottish label Soma and later became a British top-ten single.
+
+The recording's prominent electronic bass sounds and repeated instrumental patterns connect it to the club music of the period. Daft Punk's early work illustrates the close relationship between techno and house, even though the duo became primarily associated with French House.
+
+**Track C09 | 1997 — Daft Punk — Around the World**
+Paris, France / Virgin / French House
+Commercial evidence: UK singles chart No. 5 (1997). [S13, S15]
+
+**Narration**
+
+Daft Punk released their debut album Homework in 1997. It reached album charts in fourteen countries and sold more than two million copies internationally within four years, according to the duo's official discography. “Around the World” reached number five in Britain.
+
+The album brought house and techno production techniques to an international album-buying audience. French House, often associated with the term French Touch, also developed through producers and groups including Motorbass, Stardust and Cassius. Its use of disco and funk elements distinguished many of these recordings from the more rhythm-centered styles of techno discussed elsewhere in this presentation.
+
+Daft Punk continued into the pop market with “One More Time,” which reached number two in Britain in 2000. The history of French House should be understood as a related development, rather than as a later stage of Detroit Techno itself.
+
+**Sources:** S16
+
+**Listening notes:** Compare the repeated electronic bass and percussion of Da Funk with the disco-oriented bass, vocal repetition and layered arrangement of Around the World.
+
+### 5-1b. The international crossover of club music
+
+**Track C10 | 1995 — Josh Wink — Higher State of Consciousness**
+Philadelphia, United States / Strictly Rhythm (original release) / Acid and Breakbeat crossover
+Commercial evidence: UK singles chart No. 8 (1995). [S17]
+
+**Narration**
+
+American producers continued to contribute to the international dance market. Josh Wink's “Higher State of Consciousness” combined the changing timbres associated with Acid House and Acid Techno with breakbeat rhythms. The single reached number eight in Britain in 1995. Acid techniques, already established in underground clubs, were now also present in commercially successful recordings.
+
+**Editorial verification:** Use the original acid-oriented mix, commonly identified as the Tweekin' Acid Funk mix; confirm the full mix title and edition from release metadata. Do not attribute the overall single chart position to an individual mix.
+
+**Track C11 | 1995 — Underworld — Born Slippy .NUXX**
+United Kingdom / Junior Boy's Own / Techno and progressive electronic dance music
+Commercial evidence: UK singles chart No. 2 (1996). [S18]
+
+**Narration**
+
+Underworld combined electronic dance production with vocal performance. “Born Slippy .NUXX,” originally released in 1995, was used in the 1996 film Trainspotting and reached number two in Britain that year. Cinema and soundtrack releases became another means through which club music reached audiences beyond dance venues.
+
+**Editorial verification:** Select the .NUXX recording, not the different instrumental track titled Born Slippy. Show 1995 as the original release year and 1996 as the hit year.
+
+**Track C12 | 1996 — The Prodigy — Firestarter**
+United Kingdom / XL Recordings / Electronic Rock and Big Beat crossover
+Commercial evidence: UK singles chart No. 1 (1996). [S19]
+
+**Narration**
+
+By the second half of the 1990s, The Prodigy had moved from the early Breakbeat Hardcore sound heard in “Charly” toward recordings incorporating rock-oriented vocals and distorted electronic sounds. “Firestarter” reached number one in Britain in 1996. This development demonstrates how British rave artists expanded into the mainstream rock and pop markets.
+
+**Track C13 | 1999 — The Chemical Brothers — Hey Boy Hey Girl**
+United Kingdom / Virgin / Big Beat and electronic club music crossover
+Commercial evidence: UK singles chart No. 3 (1999). [S20]
+
+**Narration**
+
+The Chemical Brothers developed within the British club scene of the 1990s, combining electronic dance production with elements of hip-hop, psychedelic music and rock. Their 1999 single “Hey Boy Hey Girl” reached number three in Britain. Its electronic rhythms and repeated synthesizer patterns illustrate the exchange between techno, house and the British electronic music associated with Big Beat.
+
+These artists are included to explain the wider cultural and commercial circulation of club music. Their entire repertoires should not be classified as techno.
+
+### 5-1c. From clubs to mass audience settings
+
+**Track C14 | 1999 — Zombie Nation — Kernkraft 400**
+Munich, Germany / International Deejay Gigolo Records (original release) / Electro and Techno crossover
+Commercial evidence: UK singles chart No. 2 (2000). [S21]
+
+**Narration**
+
+At the end of the 1990s, electronic club recordings from Germany continued to circulate internationally. Zombie Nation's “Kernkraft 400” was released in 1999 and reached number two in Britain in 2000. Its recognizable repeated synthesizer motif also became associated with spectator sports, demonstrating a further context in which club music could circulate outside dance venues.
+
+**Editorial verification:** Distinguish the original 1999 release from later hit mixes and verify the actual selected edition.
 
 ### 5-2. Hard-edged techno in the second half of the 1990s
 
@@ -426,6 +583,18 @@ Berlin / Ostgut Ton / Hypnotic and Club Techno
 In Berlin, Ostgut opened in 1998 and Berghain opened in 2004. Ostgut Ton, the record label associated with the club, released works by Ben Klock, Marcel Dettmann, Len Faki, and others.
 
 Through these activities, Berlin again became an international center of techno. Its scene was not confined to one particular genre: Minimal, House, experimental music, and other styles were also played during this period.
+
+**Track C15 | 2008 — Paul & Fritz Kalkbrenner — Sky and Sand**
+Berlin, Germany / BPitch Control (Berlin Calling soundtrack) / Melodic electronic dance music, House and Techno crossover
+Commercial evidence: 129 weeks on the German national singles chart, peak No. 29. [S22–S23]
+
+**Narration**
+
+Berlin's electronic music culture also reached the film and popular music markets. Paul Kalkbrenner starred in the film Berlin Calling, released in 2008, and produced its soundtrack. The song “Sky and Sand,” featuring his brother Fritz Kalkbrenner, appeared on the soundtrack and subsequently spent 129 weeks on the German singles chart.
+
+This long chart presence represents a different form of commercial success from reaching number one. The club-oriented recordings associated with Berlin and the melodic, vocal-oriented music that reached wider audiences coexisted during the same period.
+
+**Editorial verification:** Show the 2008 soundtrack appearance separately from the later single and chart run. Verify the credited artist and label for the selected edition.
 
 ---
 
@@ -481,6 +650,8 @@ Techno emerged in 1980s Detroit under the influence of funk and electronic pop. 
 
 In the 1990s, British rave culture, German club culture, and the work of a new generation of Detroit producers contributed to the development of Acid, Minimal, Dub, and other styles. Trance and Hardcore formed their own scenes, while exchanges involving Ambient, IDM, and Jungle in the United Kingdom led to new forms of electronic music.
 
+From the late 1980s onward, recordings from techno and related dance music scenes also entered national singles charts. In the 1990s, European rave music, French House and British electronic acts reached audiences through commercial recordings and cinema. These developments occurred alongside the continued activity of independent labels and underground clubs. Commercial popularity and the evolution of musical styles were overlapping, but distinct, historical processes.
+
 From the 2000s onward, techno continued to develop within digital production and distribution environments. Its history is the history of electronic dance music that emerged in a particular city and developed into many distinct styles through interaction with cultures in other regions.
 
 **Visuals:** Detroit 1985 → World 2024. Display track, source, and rights credits.
@@ -506,6 +677,7 @@ Years indicate approximate periods in which recognizable bodies of work emerged,
 | Dub Techno | Approx. 1993 | Berlin | Phylyps Trak |
 | Jungle / Drum and Bass (related) | Early to mid-1990s | United Kingdom | Inner City Life |
 | Drill 'n' Bass (intersection) | Mid-1990s | United Kingdom | Theme from Ernest Borgnine |
+| French House (related) | Mid- to late 1990s | France | Around the World |
 | Hard / Industrial Techno | Mid-1990s to 2000s | United Kingdom, Germany, Sweden, etc. | Magneze |
 | Schranz | Late 1990s to early 2000s | Germany | Supplemented through narration and the regional timeline |
 | Minimal / Microhouse (related) | Late 1990s to 2000s | Various European regions | Easy Lee |
@@ -566,6 +738,36 @@ These books are recommended reference materials; their inclusion does not mean t
 - Red Bull Music Academy, [An Oral History of Berlin Minimal Techno](https://daily.redbullmusicacademy.com/2018/09/berlin-minimal-techno-oral-history/)
 - Beatport, [Launch of Melodic House & Techno category, 2018](https://about.beatport.com/wp-content/uploads/sites/2/2020/12/Beatport-Launches-New-Melodic-House-Techno-Genre-Category.pdf)
 - UNESCO, [Techno-Walk in Berlin](https://ich.unesco.org/en/activities/techno-walk-in-berlin-00560) (addition to Germany's national inventory)
+
+## Commercial expansion
+
+UK chart links refer to the national singles chart, not to the physical or dance charts.
+
+| ID | Reference |
+|---|---|
+| S01 | Official Charts — [Inner City, Big Fun](https://www.officialcharts.com/songs/inner-city-big-fun/) |
+| S02 | Official Charts — [Inner City, Good Life](https://www.officialcharts.com/songs/inner-city-good-life/) |
+| S03 | Official Charts — [808 State, Pacific State](https://www.officialcharts.com/songs/808-state-pacific-state/) |
+| S04 | Official Charts — [Orbital, Chime](https://www.officialcharts.com/songs/orbital-chime/); [Loopz discography](https://www.loopzorbital.com/discog/ep/chime.html) |
+| S05 | Official Charts — [Moby, Go](https://www.officialcharts.com/songs/moby-go/); Universal Music Japan — [Moby biography](https://www.universal-music.co.jp/moby/biography/) |
+| S06 | Official Charts — [UK singles chart, 6 October 1991, Charly](https://www.officialcharts.com/charts/uk-top-40-singles-chart/19911006/750140/) |
+| S07 | German chart archive — [U96, Das Boot](https://germancharts.de/song/u-96/das-boot-2399) |
+| S08 | Official Charts — [2 Unlimited, No Limit](https://www.officialcharts.com/songs/2-unlimited-no-limit/) |
+| S09 | Official Charts — [Robert Miles, Children](https://www.officialcharts.com/songs/robert-miles-children/) |
+| S10 | Official Charts — [Darude, Sandstorm](https://www.officialcharts.com/songs/darude-sandstorm/) |
+| S11 | The Independent, contemporary coverage — [It is Size that counts as Roni wins Mercury prize](https://www.independent.co.uk/news/it-is-size-that-counts-as-roni-wins-mercury-prize-1247754.html) |
+| S12 | Official Charts — [Aphex Twin, Windowlicker](https://www.officialcharts.com/songs/aphex-twin-windowlicker/) |
+| S13 | Daft Punk official discography — [Homework](https://www.daftpunk.com/homework/) |
+| S14 | Soma Records — [Da Funk (SOMA 025)](https://www.somarecords.com/shop/music/soma_25/) |
+| S15 | Official Charts — [Daft Punk's biggest songs](https://www.officialcharts.com/chart-news/daft-punks-top-10-biggest-songs-on-the-official-chart__32518/); Apple Music — [Homework album notes](https://music.apple.com/us/album/homework/696884422) |
+| S16 | Official Charts — [Daft Punk, One More Time](https://www.officialcharts.com/songs/daft-punk-one-more-time/) |
+| S17 | Official Charts — [Josh Wink, Higher State of Consciousness](https://www.officialcharts.com/songs/josh-wink-higher-state-of-consciousness/); Beatport label metadata — [original release](https://www.beatport.com/release/higher-state-of-consciousness/5826051) |
+| S18 | Official Charts — [Underworld, Born Slippy](https://www.officialcharts.com/songs/underworld-born-slippy/); Insomniac — [Born Slippy release history](https://www.insomniac.com/music/from-the-crate-underworld-born-slippy/) |
+| S19 | Official Charts — [UK singles No. 1s, 1996](https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/?show=3) |
+| S20 | Official Charts — [The Chemical Brothers, Hey Boy Hey Girl](https://www.officialcharts.com/songs/chemical-brothers-hey-boy-hey-girl/) |
+| S21 | Official Charts — [UK national singles chart, 1 October 2000](https://www.officialcharts.com/charts/singles-chart/20001001/7501/); Zombie Nation — [official biography](https://zombienation.com/about/) |
+| S22 | German chart archive — [Paul & Fritz Kalkbrenner, Sky and Sand](https://germancharts.de/song/paul-fritz-kalkbrenner/sky-and-sand-549801) |
+| S23 | GfK Entertainment — [30 Jahre Deutsche Einheit](https://www.gfk-entertainment.com/dokumente/30JahreDeutscheEinheit.pdf); BPitch Control — [Berlin Calling soundtrack](https://www.bpitch.de/en/release/berlin-calling-soundtrack-paul-kalkbrenner/) |
 
 ## Verification before recording
 

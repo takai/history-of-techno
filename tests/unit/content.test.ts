@@ -14,8 +14,8 @@ const narrationOf = (s: (typeof slides)[number]) => ('narration' in s ? s.narrat
 describe('source script coverage', () => {
   const sections = parseScript(script);
 
-  it('finds the opening, closing and all 23 numbered sections', () => {
-    expect(sections).toHaveLength(25);
+  it('finds the opening, closing and all 26 numbered sections', () => {
+    expect(sections).toHaveLength(28);
     expect(sections.every((s) => s.paragraphs.length > 0)).toBe(true);
   });
 
@@ -39,16 +39,34 @@ describe('source script coverage', () => {
   });
 
   it('shows no production directions', () => {
-    expect(JSON.stringify(slides)).not.toMatch(/\*\*|Visuals:|Editorial note|This documentary/);
+    expect(JSON.stringify(slides)).not.toMatch(/\*\*|Visuals:|Editorial note|Editorial verification|Commercial evidence|Visual direction|\[S\d|This documentary/);
   });
 });
 
 describe('works', () => {
-  it('matches the 36 main tracks in the script, in order', () => {
-    const expected = [...script.matchAll(/^\*\*Track (\d+) \| (\d{4}) — (.+)\*\*$/gm)].map((m) => `${Number(m[1])} ${m[2]} ${m[3]}`);
-    const actual = tracks.filter((t) => !t.comparison).map((t) => `${t.trackNumber} ${t.year} ${t.track.artist} — ${t.track.title}`);
-    expect(expected).toHaveLength(36);
-    expect(actual).toEqual(expected);
+  const headings = [...script.matchAll(/^\*\*Track (C?\d+) \| (\d{4}) — (.+)\*\*$/gm)].map((m) => `${m[1]} ${m[2]} ${m[3]}`);
+  const main = tracks.filter((t) => !t.comparison);
+
+  it('matches the 51 main tracks in the script, in order', () => {
+    const number = (t: TrackSlide) => t.exampleId ?? String(t.trackNumber).padStart(2, '0');
+    expect(headings).toHaveLength(51);
+    expect(main.map((t) => `${number(t)} ${t.year} ${t.track.artist} — ${t.track.title}`)).toEqual(headings);
+  });
+
+  it('keeps the original numbering and adds C01 to C15', () => {
+    const range = (n: number) => Array.from({ length: n }, (_, i) => i + 1);
+    expect(main.flatMap((t) => t.trackNumber ?? [])).toEqual(range(36));
+    expect(main.flatMap((t) => t.exampleId ?? [])).toEqual(range(15).map((n) => `C${String(n).padStart(2, '0')}`));
+    for (const t of main) expect(Boolean(t.trackNumber), t.id).toBe(!t.exampleId);
+  });
+
+  it('gives each added example a chart result, a listed source and its original release year', () => {
+    for (const t of main.filter((x) => x.exampleId)) {
+      expect(t.chart, t.id).toBeDefined();
+      expect(t.track.releaseYear, t.id).toBe(t.year);
+      if (t.chart!.year) expect(t.chart!.year, t.id).toBeGreaterThanOrEqual(t.year);
+    }
+    expect(main.filter((t) => t.chart && !t.exampleId).map((t) => t.id)).toEqual(['inner-city-big-fun']);
   });
 
   it('includes the four comparison tracks', () => {
@@ -70,6 +88,20 @@ describe('works', () => {
       expect(l.linkNote, l.title).toBeTruthy();
     }
     expect(new Set(links.map((l) => l.youtubeUrl)).size).toBe(links.length);
+  });
+});
+
+describe('timelines', () => {
+  it('shows French House as a related genre, not as techno', () => {
+    const style = presentation.styles.find((x) => x.name === 'French House')!;
+    expect(style).toMatchObject({ relation: 'related', regions: 'France', slideId: 'daft-punk-around-the-world' });
+    expect(slides.find((x) => x.id === 'timeline-of-styles')).toMatchObject({ styles: expect.arrayContaining([style.id]) });
+  });
+
+  it('marks the British chart peaks beside the styles of 1988–1994', () => {
+    const slide = slides.find((x) => x.id === 'styles-1988-1994')!;
+    expect(slide.type === 'timeline' && slide.chartPeaks).toEqual(['808-state-pacific-state', 'orbital-chime', 'moby-go', 'the-prodigy-charly']);
+    expect(slide.type === 'timeline' && slide.styles).toContain('bleep');
   });
 });
 
@@ -100,6 +132,10 @@ describe('validate', () => {
     ['unknown places', (d) => { (d.presentation.slides.find((s) => s.type === 'track') as TrackSlide).location.placeId = 'atlantis'; }, /unknown place/i],
     ['unknown figure places', (d) => { const s = d.presentation.slides.find((x) => x.type === 'chapter')!; if (s.type === 'chapter' && s.figure.kind === 'map') s.figure.places = ['atlantis']; }, /unknown place/i],
     ['broken comparison references', (d) => { (d.presentation.slides.find((s) => s.type === 'comparison') as ComparisonSlide).items = [{ slideId: 'nope', role: '', characteristic: '' }]; }, /unknown track slide/i],
+    ['chart results without a listed source', (d) => { (d.presentation.slides.find((s) => s.id === 'moby-go') as TrackSlide).chart!.sourceIds = ['sicko']; }, /chart source/i],
+    ['impossible chart positions', (d) => { (d.presentation.slides.find((s) => s.id === 'moby-go') as TrackSlide).chart!.peak = 0; }, /chart position/i],
+    ['chart results that precede the release', (d) => { (d.presentation.slides.find((s) => s.id === 'moby-go') as TrackSlide).chart!.year = 1990; }, /chart year/i],
+    ['chart peaks of uncharted tracks', (d) => { for (const s of d.presentation.slides) if (s.type === 'timeline') s.chartPeaks = ['lfo-lfo']; }, /no chart result/i],
     ['unknown styles', (d) => { for (const s of d.presentation.slides) if (s.type === 'timeline') s.styles = ['nope']; }, /unknown style/i],
     ['broken style references', (d) => { d.presentation.styles[0]!.slideId = 'nope'; }, /unknown track slide/i],
   ])('rejects %s', (_name, mutate, message) => {

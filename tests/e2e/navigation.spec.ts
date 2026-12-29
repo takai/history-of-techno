@@ -59,6 +59,15 @@ test('jumps from the contents and the historical timeline', async ({ page }) => 
   await expect(page).toHaveURL(/#chris-liebing-american-madness$/);
 });
 
+test('keeps the original deep links and opens the added examples', async ({ page }) => {
+  for (const [id, heading] of [['joey-beltram-energy-flash', 'Energy Flash'], ['zombie-nation-kernkraft-400', 'Kernkraft 400'], ['commercial-milestones', 'Commercial milestones']] as const) {
+    await page.goto(`/#${id}`);
+    await expect(page.locator('h1')).toContainText(heading);
+  }
+  await page.getByRole('link', { name: 'Windowlicker' }).click();
+  await expect(page).toHaveURL(/#aphex-twin-windowlicker$/);
+});
+
 test('toggles full screen', async ({ page, isMobile }, info) => {
   test.skip(isMobile || info.project.name === 'mobile', 'The control is hidden on small screens.');
   await page.goto('/');
@@ -77,16 +86,16 @@ test('swipes between slides on touch screens', async ({ page }, info) => {
   };
   await expect(page.locator('h1')).toBeVisible();
   await swipe([[320, 400], [200, 402], [90, 405]]);
-  await expect(page).toHaveURL(/#joey-beltram-energy-flash$/);
+  await expect(page).toHaveURL(/#808-state-pacific-state$/);
   await swipe([[200, 600], [203, 450], [205, 250]]);
-  await expect(page).toHaveURL(/#joey-beltram-energy-flash$/);
+  await expect(page).toHaveURL(/#808-state-pacific-state$/);
 });
 
 test('unloads the player when leaving a slide', async ({ page }) => {
   await page.goto('/#lfo-lfo');
   await expect(page.locator('iframe')).toHaveCount(1);
   await page.keyboard.press('ArrowRight');
-  await expect(page.locator('iframe')).toHaveAttribute('title', /Energy Flash/);
+  await expect(page.locator('iframe')).toHaveAttribute('title', /Pacific State/);
   await page.goto('/#robert-hood-minus');
   await expect(page.locator('h1')).toContainText('Minus');
   await expect(page.locator('iframe')).toHaveCount(0);

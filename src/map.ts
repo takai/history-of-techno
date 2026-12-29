@@ -46,7 +46,7 @@ const LABEL_OFFSET = {
   below: { dx: 0, dy: 23, anchor: 'middle' },
 } as const;
 
-const LABEL_CHARACTER_WIDTH = 9.5;
+const LABEL_CHARACTER_WIDTH = 10.5;
 
 /** Moves a side label to the other side of its marker when it would leave the map. */
 function labelSide({ anchor, name }: Place, x: number, width: number): Place['anchor'] {

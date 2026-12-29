@@ -23,13 +23,14 @@ Navigate with the on-screen buttons, Left / Right, PageUp / PageDown, Home / End
 | Path | Contents |
 |---|---|
 | `docs/techno-history-video-script.en.md` | Source script |
-| `docs/script-mapping.md` | Generated map from script paragraphs to slides |
+| `docs/script-mapping.md` | Generated map from script paragraphs, and from examples C01–C15, to slides |
+| `docs/commercial-expansion-verification.md` | What was checked for each claim about examples C01–C15 |
 | `public/data/slides.json` | Chapters, map places, the style timeline, and all slides |
 | `public/data/sources.json` | References and their verification status |
 | `public/data/geo.json` | Coastlines and lakes from Natural Earth (public domain) |
 | `src/types.ts` | The data model for these files |
 
-The 67 slides follow the script's order: prologue, six chapters, epilogue. The narration is verbatim apart from two sentences addressed to the video's producers, which are listed in the mapping. Where two tracks share a passage in the script, it is divided between their slides.
+The slides follow the script's order: prologue, six chapters, epilogue. They present 51 main tracks and four comparison tracks. The script numbers the original main tracks 01–36, and those added to show commercial circulation C01–C15. The narration is verbatim apart from two sentences addressed to the video's producers, which are listed in the mapping. Where two tracks share a passage in the script, it is divided between their slides.
 
 ### Editing slides
 
@@ -41,13 +42,17 @@ Set `track.youtubeUrl` to a URL of the form `https://www.youtube.com/watch?v=…
 
 Each linked track also has an embedded YouTube player, built from the same URL. Check that the owner allows embedding. The player loads from YouTube (`youtube-nocookie.com`) when its slide opens, never autoplays, and is removed when you leave the slide. Some videos are blocked in some countries.
 
+### Chart results
+
+A track's optional `chart` object holds its result on one national singles chart. `chart.year` is the year of the peak, not of the release; leave it out if it is unconfirmed. Each ID in `chart.sourceIds` must also be in the slide's `sourceIds`. The `commercial-milestones` slide collects these results automatically. Its `others` list is for awards and album sales. To mark peaks on a style timeline, list the slide IDs in `chartPeaks`.
+
 ### Illustrations
 
 Track slides without a player show a locator map in place of record artwork. To use artwork you have the rights to, put the file in `public/assets/images/` and set `track.artwork` to `assets/images/<file>`. The map returns if the image fails to load.
 
 ### Sources and rights
 
-In `sources.json`, `status` is `verified` for online sources that the script used to check its statements, and `candidate` for books whose relevant pages have not been checked. `linkCheck` records whether the page responded on the `checkedOn` date; `blocked` means that the site refused an automated request or the connection could not be verified.
+In `sources.json`, `status` is `verified` for online sources used to check the script's statements, and `candidate` for books and pages whose content has not been checked. `linkCheck` records whether the page responded on the `checkedOn` date; `blocked` means that the site refused an automated request or the connection could not be verified.
 
 No audio files are included; music plays only through YouTube's player. You are responsible for confirming usage rights before publishing audio, artwork, or photographs.
 
@@ -67,6 +72,6 @@ npm run test:e2e                  # navigation and layout at 1920×1080, 1280×7
 The last slide of the presentation lists every open point about track links and releases. In addition:
 
 - The relevant pages of the core reading have not been checked.
-- Sources marked `blocked` need to be opened by hand.
+- Sources marked `blocked` need to be opened by hand. They include both German chart pages, for U96 and for Paul & Fritz Kalkbrenner.
 - Beatport's 2018 announcement of Melodic House & Techno is no longer online. A Mixmag report was added in its place.
-- Slides cite sources by subject. Individual statements have not been checked again against each source.
+- Slides cite sources by subject. Except for the claims in `docs/commercial-expansion-verification.md`, individual statements have not been checked again against each source.

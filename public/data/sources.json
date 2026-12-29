@@ -318,6 +318,246 @@
       "type": "web",
       "status": "verified",
       "linkCheck": "ok"
+    },
+    {
+      "id": "S01",
+      "name": "Official Charts, “Inner City, Big Fun”",
+      "url": "https://www.officialcharts.com/songs/inner-city-big-fun/",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "ok"
+    },
+    {
+      "id": "S02",
+      "name": "Official Charts, “Inner City, Good Life”",
+      "url": "https://www.officialcharts.com/songs/inner-city-good-life/",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "ok"
+    },
+    {
+      "id": "S03",
+      "name": "Official Charts, “808 State, Pacific State”",
+      "url": "https://www.officialcharts.com/songs/808-state-pacific-state/",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "ok"
+    },
+    {
+      "id": "S04",
+      "name": "Official Charts, “Orbital, Chime”",
+      "url": "https://www.officialcharts.com/songs/orbital-chime/",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "ok"
+    },
+    {
+      "id": "S04b",
+      "name": "Loopz, “Chime discography”",
+      "url": "https://www.loopzorbital.com/discog/ep/chime.html",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "ok"
+    },
+    {
+      "id": "S05",
+      "name": "Official Charts, “Moby, Go”",
+      "url": "https://www.officialcharts.com/songs/moby-go/",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "ok"
+    },
+    {
+      "id": "S05b",
+      "name": "Universal Music Japan, “Moby biography”",
+      "url": "https://www.universal-music.co.jp/moby/biography/",
+      "type": "web",
+      "status": "candidate",
+      "linkCheck": "blocked"
+    },
+    {
+      "id": "S06",
+      "name": "Official Charts, “UK singles chart, 6 October 1991, Charly”",
+      "url": "https://www.officialcharts.com/charts/uk-top-40-singles-chart/19911006/750140/",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "ok"
+    },
+    {
+      "id": "S07",
+      "name": "German chart archive, “U96, Das Boot”",
+      "url": "https://germancharts.de/song/u-96/das-boot-2399",
+      "type": "web",
+      "status": "candidate",
+      "linkCheck": "blocked"
+    },
+    {
+      "id": "S08",
+      "name": "Official Charts, “2 Unlimited, No Limit”",
+      "url": "https://www.officialcharts.com/songs/2-unlimited-no-limit/",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "ok"
+    },
+    {
+      "id": "S09",
+      "name": "Official Charts, “Robert Miles, Children”",
+      "url": "https://www.officialcharts.com/songs/robert-miles-children/",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "ok"
+    },
+    {
+      "id": "S10",
+      "name": "Official Charts, “Darude, Sandstorm”",
+      "url": "https://www.officialcharts.com/songs/darude-sandstorm/",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "ok"
+    },
+    {
+      "id": "S11",
+      "name": "The Independent, contemporary coverage, “It is Size that counts as Roni wins Mercury prize”",
+      "url": "https://www.independent.co.uk/news/it-is-size-that-counts-as-roni-wins-mercury-prize-1247754.html",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "ok"
+    },
+    {
+      "id": "S12",
+      "name": "Official Charts, “Aphex Twin, Windowlicker”",
+      "url": "https://www.officialcharts.com/songs/aphex-twin-windowlicker/",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "ok"
+    },
+    {
+      "id": "S13",
+      "name": "Daft Punk official discography, “Homework”",
+      "url": "https://www.daftpunk.com/homework/",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "ok"
+    },
+    {
+      "id": "S14",
+      "name": "Soma Records, “Da Funk (SOMA 025)”",
+      "url": "https://www.somarecords.com/shop/music/soma_25/",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "ok"
+    },
+    {
+      "id": "S15",
+      "name": "Official Charts, “Daft Punk's biggest songs”",
+      "url": "https://www.officialcharts.com/chart-news/daft-punks-top-10-biggest-songs-on-the-official-chart__32518/",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "ok"
+    },
+    {
+      "id": "S15b",
+      "name": "Apple Music, “Homework album notes”",
+      "url": "https://music.apple.com/us/album/homework/696884422",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "ok"
+    },
+    {
+      "id": "S16",
+      "name": "Official Charts, “Daft Punk, One More Time”",
+      "url": "https://www.officialcharts.com/songs/daft-punk-one-more-time/",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "ok"
+    },
+    {
+      "id": "S17",
+      "name": "Official Charts, “Josh Wink, Higher State of Consciousness”",
+      "url": "https://www.officialcharts.com/songs/josh-wink-higher-state-of-consciousness/",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "ok"
+    },
+    {
+      "id": "S17b",
+      "name": "Beatport, “Higher State of Consciousness”",
+      "url": "https://www.beatport.com/release/higher-state-of-consciousness/5826051",
+      "type": "web",
+      "status": "candidate",
+      "linkCheck": "blocked"
+    },
+    {
+      "id": "S18",
+      "name": "Official Charts, “Underworld, Born Slippy”",
+      "url": "https://www.officialcharts.com/songs/underworld-born-slippy/",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "ok"
+    },
+    {
+      "id": "S18b",
+      "name": "Insomniac, “Born Slippy release history”",
+      "url": "https://www.insomniac.com/music/from-the-crate-underworld-born-slippy/",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "ok"
+    },
+    {
+      "id": "S19",
+      "name": "Official Charts, “UK singles No. 1s, 1996”",
+      "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/?show=3",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "ok"
+    },
+    {
+      "id": "S20",
+      "name": "Official Charts, “The Chemical Brothers, Hey Boy Hey Girl”",
+      "url": "https://www.officialcharts.com/songs/chemical-brothers-hey-boy-hey-girl/",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "ok"
+    },
+    {
+      "id": "S21",
+      "name": "Official Charts, “UK national singles chart, 1 October 2000”",
+      "url": "https://www.officialcharts.com/charts/singles-chart/20001001/7501/",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "ok"
+    },
+    {
+      "id": "S21b",
+      "name": "Zombie Nation, “official biography”",
+      "url": "https://zombienation.com/about/",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "ok"
+    },
+    {
+      "id": "S22",
+      "name": "German chart archive, “Paul & Fritz Kalkbrenner, Sky and Sand”",
+      "url": "https://germancharts.de/song/paul-fritz-kalkbrenner/sky-and-sand-549801",
+      "type": "web",
+      "status": "candidate",
+      "linkCheck": "blocked"
+    },
+    {
+      "id": "S23",
+      "name": "GfK Entertainment, “30 Jahre Deutsche Einheit”",
+      "url": "https://www.gfk-entertainment.com/dokumente/30JahreDeutscheEinheit.pdf",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "ok"
+    },
+    {
+      "id": "S23b",
+      "name": "BPitch Control, “Berlin Calling soundtrack”",
+      "url": "https://www.bpitch.de/en/release/berlin-calling-soundtrack-paul-kalkbrenner/",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "ok"
     }
   ]
 }

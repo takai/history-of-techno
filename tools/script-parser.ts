@@ -8,7 +8,7 @@ export interface ScriptSection {
 const STOP = /^(\*\*|#|---|\|)/;
 
 function sectionFor(line: string): { id: string; title: string } | null {
-  const numbered = /^### (\d-\d)\. (.+)$/.exec(line);
+  const numbered = /^### (\d-\d[a-z]?)\. (.+)$/.exec(line);
   if (numbered) return { id: numbered[1]!, title: numbered[2]! };
   const named = /^# (Opening|Closing)$/.exec(line);
   if (named) return { id: named[1]!.toLowerCase(), title: named[1]! };

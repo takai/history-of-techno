@@ -193,6 +193,25 @@
       "lat": 35.68,
       "lon": 139.69,
       "anchor": "start"
+    },
+    "essex": {
+      "name": "Essex",
+      "lat": 51.8,
+      "lon": 0.6,
+      "anchor": "start",
+      "area": true
+    },
+    "philadelphia": {
+      "name": "Philadelphia",
+      "lat": 39.95,
+      "lon": -75.17,
+      "anchor": "start"
+    },
+    "munich": {
+      "name": "Munich",
+      "lat": 48.14,
+      "lon": 11.58,
+      "anchor": "start"
     }
   },
   "styles": [
@@ -338,6 +357,17 @@
       "relation": "intersection",
       "example": "Theme from Ernest Borgnine",
       "slideId": "squarepusher-theme-from-ernest-borgnine"
+    },
+    {
+      "id": "french-house",
+      "name": "French House",
+      "period": "Mid- to late 1990s",
+      "from": 1994,
+      "to": 1999,
+      "regions": "France",
+      "relation": "related",
+      "example": "Around the World",
+      "slideId": "daft-punk-around-the-world"
     },
     {
       "id": "hard-industrial",
@@ -765,14 +795,25 @@
         "linkNote": "Music video on InnerCityVEVO. © 1988 Virgin Records Limited.",
         "artwork": null
       },
+      "chart": {
+        "country": "United Kingdom",
+        "name": "Official Singles Chart",
+        "peak": 8,
+        "year": 1988,
+        "sourceIds": [
+          "S01"
+        ]
+      },
       "narration": [
-        "Kevin Saunderson formed Inner City with singer Paris Grey. They released \"Big Fun\" and \"Good Life,\" achieving success on the UK charts. Techno recordings incorporating vocals began reaching audiences beyond clubs."
+        "Kevin Saunderson formed Inner City with singer Paris Grey. Their 1988 singles “Big Fun” and “Good Life” reached numbers eight and four respectively on the UK singles chart, with “Good Life” reaching its peak in January 1989. Techno recordings incorporating vocals began reaching audiences beyond clubs."
       ],
       "listeningNotes": [],
       "unverified": [],
       "sourceIds": [
         "rbma-detroit-uk",
-        "sicko"
+        "sicko",
+        "S01",
+        "S02"
       ]
     },
     {
@@ -946,6 +987,194 @@
       ]
     },
     {
+      "id": "808-state-pacific-state",
+      "type": "track",
+      "chapter": 2,
+      "heading": "Acid House, early British electronic dance music",
+      "year": 1989,
+      "exampleId": "C01",
+      "location": {
+        "city": "Manchester",
+        "country": "United Kingdom",
+        "placeId": "manchester"
+      },
+      "scriptRefs": [
+        "2-1"
+      ],
+      "track": {
+        "artist": "808 State",
+        "title": "Pacific State",
+        "releaseYear": 1989,
+        "label": "ZTT",
+        "genre": [
+          "Acid House, early British electronic dance music"
+        ],
+        "edition": "UK hit single edition",
+        "youtubeUrl": "https://www.youtube.com/watch?v=Tv0UiQ5n7SM",
+        "linkNote": "12\" version, supplied by Universal Music Group. ℗ ZTT Records.",
+        "artwork": null
+      },
+      "chart": {
+        "country": "United Kingdom",
+        "name": "Official Singles Chart",
+        "peak": 10,
+        "year": 1989,
+        "sourceIds": [
+          "S03"
+        ]
+      },
+      "narration": [
+        "Manchester became an important center of British electronic dance music in the late 1980s. 808 State incorporated the sounds of house and techno into recordings with melodic and atmospheric elements. Their single “Pacific State” reached the UK top ten in 1989. British producers were developing their own repertoire rather than relying exclusively on imported American records."
+      ],
+      "listeningNotes": [
+        "Listen for the combination of repeated electronic rhythms, an atmospheric arrangement and saxophone timbres."
+      ],
+      "unverified": [],
+      "sourceIds": [
+        "S03"
+      ]
+    },
+    {
+      "id": "orbital-chime",
+      "type": "track",
+      "chapter": 2,
+      "heading": "Early British rave and techno",
+      "year": 1989,
+      "exampleId": "C02",
+      "location": {
+        "city": null,
+        "country": "United Kingdom",
+        "placeId": "uk"
+      },
+      "scriptRefs": [
+        "2-1"
+      ],
+      "track": {
+        "artist": "Orbital",
+        "title": "Chime",
+        "releaseYear": 1989,
+        "label": "Oh Zone",
+        "genre": [
+          "Early British rave and techno"
+        ],
+        "edition": "The UK chart edition followed on FFRR in 1990",
+        "youtubeUrl": "https://www.youtube.com/watch?v=A8r53Ap6tpo",
+        "linkNote": "12-inch version of the 1990 edition, supplied for London Records.",
+        "artwork": null
+      },
+      "chart": {
+        "country": "United Kingdom",
+        "name": "Official Singles Chart",
+        "peak": 17,
+        "year": 1990,
+        "sourceIds": [
+          "S04"
+        ]
+      },
+      "narration": [
+        "Brothers Phil and Paul Hartnoll released “Chime” in 1989 as Orbital. The recording reached the British singles chart the following year. Its repeated electronic patterns and extended arrangement show how music developed for dance floors could also circulate as a commercial single."
+      ],
+      "listeningNotes": [],
+      "unverified": [],
+      "sourceIds": [
+        "S04",
+        "S04b"
+      ]
+    },
+    {
+      "id": "moby-go",
+      "type": "track",
+      "chapter": 2,
+      "heading": "Rave, Techno and House crossover",
+      "year": 1991,
+      "exampleId": "C03",
+      "location": {
+        "city": "New York",
+        "country": "United States",
+        "placeId": "new-york"
+      },
+      "scriptRefs": [
+        "2-1"
+      ],
+      "track": {
+        "artist": "Moby",
+        "title": "Go",
+        "releaseYear": 1991,
+        "label": "Instinct",
+        "labelNote": "UK edition on Outer Rhythm",
+        "genre": [
+          "Rave, Techno and House crossover"
+        ],
+        "edition": "Woodtick Mix, the 1991 rework of an earlier B-side",
+        "youtubeUrl": "https://www.youtube.com/watch?v=DiRc0aDAyD4",
+        "linkNote": "Woodtick Mix, supplied by The Orchard. ℗ 1991.",
+        "artwork": null
+      },
+      "chart": {
+        "country": "United Kingdom",
+        "name": "Official Singles Chart",
+        "peak": 10,
+        "year": 1991,
+        "sourceIds": [
+          "S05"
+        ]
+      },
+      "narration": [
+        "The transatlantic circulation of dance music continued into the 1990s. New York producer Moby achieved a British top-ten hit in 1991 with a version of “Go.” The recording combined electronic dance rhythms with melodic material associated with the television series Twin Peaks. Its reception provides another example of American club production reaching the British singles market."
+      ],
+      "listeningNotes": [],
+      "unverified": [],
+      "sourceIds": [
+        "S05",
+        "S05b"
+      ]
+    },
+    {
+      "id": "the-prodigy-charly",
+      "type": "track",
+      "chapter": 2,
+      "heading": "Breakbeat Hardcore and British rave",
+      "year": 1991,
+      "exampleId": "C04",
+      "location": {
+        "city": "Essex",
+        "country": "United Kingdom",
+        "placeId": "essex"
+      },
+      "scriptRefs": [
+        "2-1"
+      ],
+      "track": {
+        "artist": "The Prodigy",
+        "title": "Charly",
+        "releaseYear": 1991,
+        "label": "XL Recordings",
+        "genre": [
+          "Breakbeat Hardcore and British rave"
+        ],
+        "youtubeUrl": "https://www.youtube.com/watch?v=cSTBFZ-To2E",
+        "linkNote": "Official video on The Prodigy's channel.",
+        "artwork": null
+      },
+      "chart": {
+        "country": "United Kingdom",
+        "name": "Official Singles Chart",
+        "peak": 3,
+        "year": 1991,
+        "sourceIds": [
+          "S06"
+        ]
+      },
+      "narration": [
+        "In Britain, early rave music also incorporated rapid breakbeats, sampled voices and electronic riffs. The Prodigy's “Charly” reached number three in 1991. Recordings of this kind demonstrate that the British rave scene encompassed several rhythmic and stylistic approaches. Breakbeat Hardcore subsequently contributed to the development of Jungle, rather than simply constituting another form of four-on-the-floor techno."
+      ],
+      "listeningNotes": [],
+      "unverified": [],
+      "sourceIds": [
+        "S06"
+      ]
+    },
+    {
       "id": "joey-beltram-energy-flash",
       "type": "track",
       "chapter": 2,
@@ -1055,6 +1284,99 @@
       "unverified": [],
       "sourceIds": [
         "lsbu-gabber"
+      ]
+    },
+    {
+      "id": "u96-das-boot",
+      "type": "track",
+      "chapter": 2,
+      "heading": "Commercial Techno and early Eurodance crossover",
+      "year": 1991,
+      "exampleId": "C05",
+      "location": {
+        "city": null,
+        "country": "Germany",
+        "placeId": "germany"
+      },
+      "scriptRefs": [
+        "2-2"
+      ],
+      "track": {
+        "artist": "U96",
+        "title": "Das Boot",
+        "releaseYear": 1991,
+        "label": "Polydor",
+        "genre": [
+          "Commercial Techno and early Eurodance crossover"
+        ],
+        "youtubeUrl": "https://www.youtube.com/watch?v=-vM_IVSfiWo",
+        "linkNote": "Supplied by Kontor New Media. 2015 digital edition, licensed by Universal Music.",
+        "artwork": null
+      },
+      "chart": {
+        "country": "Germany",
+        "name": "National singles chart",
+        "peak": 1,
+        "year": 1992,
+        "weeksAtNumberOne": 13,
+        "sourceIds": [
+          "S07"
+        ]
+      },
+      "narration": [
+        "In Germany, the project U96 released “Das Boot” in 1991, adapting the musical theme of the film of the same name into an electronic dance recording. It remained at number one on the German singles chart for thirteen weeks in 1992. This was a commercial use of sounds associated with the developing rave and techno scene."
+      ],
+      "listeningNotes": [],
+      "unverified": [
+        "The German chart archive refused an automated check. Only secondary sources were found for the thirteen weeks at number one and for the Polydor release."
+      ],
+      "sourceIds": [
+        "S07"
+      ]
+    },
+    {
+      "id": "2-unlimited-no-limit",
+      "type": "track",
+      "chapter": 2,
+      "heading": "Eurodance, related commercial dance music",
+      "year": 1993,
+      "exampleId": "C06",
+      "location": {
+        "city": null,
+        "country": "Belgium and Netherlands",
+        "placeId": "belgium"
+      },
+      "scriptRefs": [
+        "2-2"
+      ],
+      "track": {
+        "artist": "2 Unlimited",
+        "title": "No Limit",
+        "releaseYear": 1993,
+        "label": "Byte",
+        "genre": [
+          "Eurodance, related commercial dance music"
+        ],
+        "youtubeUrl": "https://www.youtube.com/watch?v=7kmEEkECFQw",
+        "linkNote": "Official video on 2 Unlimited's channel, credited to Byte Records.",
+        "artwork": null
+      },
+      "chart": {
+        "country": "United Kingdom",
+        "name": "Official Singles Chart",
+        "peak": 1,
+        "year": 1993,
+        "sourceIds": [
+          "S08"
+        ]
+      },
+      "narration": [
+        "Belgian producers and Dutch performers working as 2 Unlimited combined electronic dance rhythms with rap, vocal refrains and short synthesizer patterns. “No Limit” reached number one in Britain in 1993. Alongside the independent Hardcore and Techno scenes, a commercial European dance-pop market had developed. Eurodance shared techniques and audiences with rave music but was not identical to Detroit Techno."
+      ],
+      "listeningNotes": [],
+      "unverified": [],
+      "sourceIds": [
+        "S08"
       ]
     },
     {
@@ -1190,14 +1512,17 @@
         "artwork": null
       },
       "narration": [
-        "Trance became an international genre during the second half of the 1990s. Goa Trance and related styles also emerged from the international party culture centered on Goa, India. This presentation covers these developments only as far as their divergence from techno."
+        "Trance became an international genre during the second half of the 1990s. Goa Trance and related styles also emerged from the international party culture centered on Goa, India. This presentation covers these developments only as far as their divergence from techno.",
+        "During the second half of the 1990s, trance and related melodic dance music also reached the general singles charts. Robert Miles's “Children” reached number two in Britain in 1996. Darude's “Sandstorm,” originally released in 1999, reached number three there in 2000. These records illustrate the commercial development of trance and related styles as an independent branch of electronic dance music."
       ],
       "listeningNotes": [],
       "unverified": [
         "Many mixes of this work exist. The mix that corresponds to the 1993 original release has not been confirmed on an official page."
       ],
       "sourceIds": [
-        "beatportal-trance"
+        "beatportal-trance",
+        "S09",
+        "S10"
       ]
     },
     {
@@ -1231,7 +1556,17 @@
         "snm-techno",
         "beatportal-techno",
         "beatportal-trance",
-        "lsbu-gabber"
+        "lsbu-gabber",
+        "S03",
+        "S04",
+        "S05",
+        "S06"
+      ],
+      "chartPeaks": [
+        "808-state-pacific-state",
+        "orbital-chime",
+        "moby-go",
+        "the-prodigy-charly"
       ]
     },
     {
@@ -1791,12 +2126,14 @@
       "narration": [
         "Around the same time, another musical style developed out of British rave culture. Breakbeat Hardcore, reggae and dub sound system culture, hip-hop, and other elements combined to form Jungle in the early 1990s.",
         "Unlike the evenly spaced kick drums commonly used in techno, Jungle centered on complex breakbeats and bass. By the mid-1990s, a scene known as Drum and Bass had developed, with artists including Goldie, LTJ Bukem, and Roni Size. Goldie's \"Inner City Life\" combined fast rhythms, vocals, and extended musical and atmospheric development.",
-        "The labels Jungle and Drum and Bass overlap. Their relationship should not be described as a simple change of name or a one-directional split."
+        "The labels Jungle and Drum and Bass overlap. Their relationship should not be described as a simple change of name or a one-directional split.",
+        "In 1997, the Bristol group Roni Size / Reprazent won the Mercury Music Prize for the album New Forms. The recognition of a Drum and Bass album by a mainstream British music award demonstrates the expanding public recognition of the scene."
       ],
       "listeningNotes": [],
       "unverified": [],
       "sourceIds": [
-        "cambridge-jungle"
+        "cambridge-jungle",
+        "S11"
       ]
     },
     {
@@ -1876,6 +2213,53 @@
       "unverified": [],
       "sourceIds": [
         "bandcamp-squarepusher"
+      ]
+    },
+    {
+      "id": "aphex-twin-windowlicker",
+      "type": "track",
+      "chapter": 4,
+      "heading": "Experimental electronic music and IDM",
+      "year": 1999,
+      "exampleId": "C07",
+      "location": {
+        "city": null,
+        "country": "United Kingdom",
+        "placeId": "uk"
+      },
+      "scriptRefs": [
+        "4-3"
+      ],
+      "track": {
+        "artist": "Aphex Twin",
+        "title": "Windowlicker",
+        "releaseYear": 1999,
+        "label": "Warp",
+        "genre": [
+          "Experimental electronic music and IDM"
+        ],
+        "youtubeUrl": "https://www.youtube.com/watch?v=go6-MliYCAs",
+        "linkNote": "Supplied for Warp Records. 1999 single.",
+        "artwork": null
+      },
+      "chart": {
+        "country": "United Kingdom",
+        "name": "Official Singles Chart",
+        "peak": 16,
+        "year": 1999,
+        "sourceIds": [
+          "S12"
+        ]
+      },
+      "narration": [
+        "Experimental electronic music also reached the general singles market. Aphex Twin's 1999 single “Windowlicker” reached number sixteen in Britain. Its shifting rhythms, processed voices and detailed electronic production show that a recording associated with IDM could attract a wider audience without adopting the standard arrangement of a commercial dance single."
+      ],
+      "listeningNotes": [
+        "The contrast between recurring rhythmic patterns and rapidly changing electronic textures."
+      ],
+      "unverified": [],
+      "sourceIds": [
+        "S12"
       ]
     },
     {
@@ -2007,8 +2391,10 @@
       ],
       "regions": [
         "United Kingdom",
+        "France",
         "Sweden",
-        "Germany"
+        "Germany",
+        "United States"
       ],
       "figure": {
         "kind": "map",
@@ -2016,7 +2402,8 @@
           "birmingham",
           "paris",
           "sweden",
-          "berlin"
+          "berlin",
+          "philadelphia"
         ],
         "connections": []
       }
@@ -2055,6 +2442,344 @@
       "unverified": [],
       "sourceIds": [
         "apple-garnier"
+      ]
+    },
+    {
+      "id": "daft-punk-da-funk",
+      "type": "track",
+      "chapter": 5,
+      "heading": "House and Techno crossover",
+      "year": 1995,
+      "exampleId": "C08",
+      "location": {
+        "city": "Paris",
+        "country": "France",
+        "placeId": "paris"
+      },
+      "scriptRefs": [
+        "5-1a"
+      ],
+      "track": {
+        "artist": "Daft Punk",
+        "title": "Da Funk",
+        "releaseYear": 1995,
+        "label": "Soma",
+        "labelNote": "Label based in Scotland",
+        "genre": [
+          "House and Techno crossover"
+        ],
+        "edition": "Reissued internationally by Virgin in 1997",
+        "youtubeUrl": "https://www.youtube.com/watch?v=mmi60Bd4jSs",
+        "linkNote": "Official remastered video on Daft Punk's channel. Homework version.",
+        "artwork": null
+      },
+      "chart": {
+        "country": "United Kingdom",
+        "name": "Official Singles Chart",
+        "peak": 7,
+        "year": 1997,
+        "note": "Listed as Da Funk / Musique.",
+        "sourceIds": [
+          "S15"
+        ]
+      },
+      "narration": [
+        "Alongside the French techno scene represented by Laurent Garnier, French producers developed a form of house music that drew on American house, Detroit Techno, disco and funk. In Paris, Thomas Bangalter and Guy-Manuel de Homem-Christo formed Daft Punk. Their recording “Da Funk” was released in 1995 through the Scottish label Soma and later became a British top-ten single.",
+        "The recording's prominent electronic bass sounds and repeated instrumental patterns connect it to the club music of the period. Daft Punk's early work illustrates the close relationship between techno and house, even though the duo became primarily associated with French House."
+      ],
+      "listeningNotes": [],
+      "unverified": [],
+      "sourceIds": [
+        "S15",
+        "S13",
+        "S14",
+        "S15b"
+      ]
+    },
+    {
+      "id": "daft-punk-around-the-world",
+      "type": "track",
+      "chapter": 5,
+      "heading": "French House",
+      "year": 1997,
+      "exampleId": "C09",
+      "location": {
+        "city": "Paris",
+        "country": "France",
+        "placeId": "paris"
+      },
+      "scriptRefs": [
+        "5-1a"
+      ],
+      "track": {
+        "artist": "Daft Punk",
+        "title": "Around the World",
+        "releaseYear": 1997,
+        "label": "Virgin",
+        "genre": [
+          "French House"
+        ],
+        "youtubeUrl": "https://www.youtube.com/watch?v=dwDns8x3Jb4",
+        "linkNote": "Official audio on Daft Punk's channel. Homework version.",
+        "artwork": null
+      },
+      "chart": {
+        "country": "United Kingdom",
+        "name": "Official Singles Chart",
+        "peak": 5,
+        "year": 1997,
+        "sourceIds": [
+          "S15"
+        ]
+      },
+      "narration": [
+        "Daft Punk released their debut album Homework in 1997. It reached album charts in fourteen countries and sold more than two million copies internationally within four years, according to the duo's official discography. “Around the World” reached number five in Britain.",
+        "The album brought house and techno production techniques to an international album-buying audience. French House, often associated with the term French Touch, also developed through producers and groups including Motorbass, Stardust and Cassius. Its use of disco and funk elements distinguished many of these recordings from the more rhythm-centered styles of techno discussed elsewhere in this presentation.",
+        "Daft Punk continued into the pop market with “One More Time,” which reached number two in Britain in 2000. The history of French House should be understood as a related development, rather than as a later stage of Detroit Techno itself."
+      ],
+      "listeningNotes": [
+        "Compare the repeated electronic bass and percussion of Da Funk with the disco-oriented bass, vocal repetition and layered arrangement of Around the World."
+      ],
+      "unverified": [],
+      "sourceIds": [
+        "S15",
+        "S13",
+        "S16"
+      ]
+    },
+    {
+      "id": "josh-wink-higher-state-of-consciousness",
+      "type": "track",
+      "chapter": 5,
+      "heading": "Acid and Breakbeat crossover",
+      "year": 1995,
+      "exampleId": "C10",
+      "location": {
+        "city": "Philadelphia",
+        "country": "United States",
+        "placeId": "philadelphia"
+      },
+      "scriptRefs": [
+        "5-1b"
+      ],
+      "track": {
+        "artist": "Josh Wink",
+        "title": "Higher State of Consciousness",
+        "releaseYear": 1995,
+        "label": "Strictly Rhythm",
+        "genre": [
+          "Acid and Breakbeat crossover"
+        ],
+        "edition": "Tweekin' Acid Funk mix",
+        "youtubeUrl": "https://www.youtube.com/watch?v=JIsFx54hf2s",
+        "linkNote": "Tweekin Acid Funk mix, supplied by Strictly Rhythm. ℗ 1995.",
+        "artwork": null
+      },
+      "chart": {
+        "country": "United Kingdom",
+        "name": "Official Singles Chart",
+        "peak": 8,
+        "year": 1995,
+        "note": "The position is for the single as a whole, not for one mix.",
+        "sourceIds": [
+          "S17"
+        ]
+      },
+      "narration": [
+        "American producers continued to contribute to the international dance market. Josh Wink's “Higher State of Consciousness” combined the changing timbres associated with Acid House and Acid Techno with breakbeat rhythms. The single reached number eight in Britain in 1995. Acid techniques, already established in underground clubs, were now also present in commercially successful recordings."
+      ],
+      "listeningNotes": [],
+      "unverified": [],
+      "sourceIds": [
+        "S17",
+        "S17b"
+      ]
+    },
+    {
+      "id": "underworld-born-slippy-nuxx",
+      "type": "track",
+      "chapter": 5,
+      "heading": "Techno and progressive electronic dance music",
+      "year": 1995,
+      "exampleId": "C11",
+      "location": {
+        "city": null,
+        "country": "United Kingdom",
+        "placeId": "uk"
+      },
+      "scriptRefs": [
+        "5-1b"
+      ],
+      "track": {
+        "artist": "Underworld",
+        "title": "Born Slippy .NUXX",
+        "releaseYear": 1995,
+        "label": "Junior Boy's Own",
+        "genre": [
+          "Techno and progressive electronic dance music"
+        ],
+        "edition": "The .NUXX recording, not the separate instrumental titled Born Slippy",
+        "youtubeUrl": "https://www.youtube.com/watch?v=XiMrrleH_hI",
+        "linkNote": "Official video on Underworld's channel.",
+        "artwork": null
+      },
+      "chart": {
+        "country": "United Kingdom",
+        "name": "Official Singles Chart",
+        "peak": 2,
+        "year": 1996,
+        "sourceIds": [
+          "S18"
+        ]
+      },
+      "narration": [
+        "Underworld combined electronic dance production with vocal performance. “Born Slippy .NUXX,” originally released in 1995, was used in the 1996 film Trainspotting and reached number two in Britain that year. Cinema and soundtrack releases became another means through which club music reached audiences beyond dance venues."
+      ],
+      "listeningNotes": [],
+      "unverified": [],
+      "sourceIds": [
+        "S18",
+        "S18b"
+      ]
+    },
+    {
+      "id": "the-prodigy-firestarter",
+      "type": "track",
+      "chapter": 5,
+      "heading": "Electronic Rock and Big Beat crossover",
+      "year": 1996,
+      "exampleId": "C12",
+      "location": {
+        "city": null,
+        "country": "United Kingdom",
+        "placeId": "uk"
+      },
+      "scriptRefs": [
+        "5-1b"
+      ],
+      "track": {
+        "artist": "The Prodigy",
+        "title": "Firestarter",
+        "releaseYear": 1996,
+        "label": "XL Recordings",
+        "genre": [
+          "Electronic Rock and Big Beat crossover"
+        ],
+        "youtubeUrl": "https://www.youtube.com/watch?v=wmin5WkOuPw",
+        "linkNote": "Official video on The Prodigy's channel.",
+        "artwork": null
+      },
+      "chart": {
+        "country": "United Kingdom",
+        "name": "Official Singles Chart",
+        "peak": 1,
+        "year": 1996,
+        "sourceIds": [
+          "S19"
+        ]
+      },
+      "narration": [
+        "By the second half of the 1990s, The Prodigy had moved from the early Breakbeat Hardcore sound heard in “Charly” toward recordings incorporating rock-oriented vocals and distorted electronic sounds. “Firestarter” reached number one in Britain in 1996. This development demonstrates how British rave artists expanded into the mainstream rock and pop markets."
+      ],
+      "listeningNotes": [],
+      "unverified": [],
+      "sourceIds": [
+        "S19"
+      ]
+    },
+    {
+      "id": "the-chemical-brothers-hey-boy-hey-girl",
+      "type": "track",
+      "chapter": 5,
+      "heading": "Big Beat and electronic club music crossover",
+      "year": 1999,
+      "exampleId": "C13",
+      "location": {
+        "city": null,
+        "country": "United Kingdom",
+        "placeId": "uk"
+      },
+      "scriptRefs": [
+        "5-1b"
+      ],
+      "track": {
+        "artist": "The Chemical Brothers",
+        "title": "Hey Boy Hey Girl",
+        "releaseYear": 1999,
+        "label": "Virgin",
+        "genre": [
+          "Big Beat and electronic club music crossover"
+        ],
+        "youtubeUrl": "https://www.youtube.com/watch?v=tpKCqp9CALQ",
+        "linkNote": "Official video on The Chemical Brothers' Vevo channel.",
+        "artwork": null
+      },
+      "chart": {
+        "country": "United Kingdom",
+        "name": "Official Singles Chart",
+        "peak": 3,
+        "year": 1999,
+        "sourceIds": [
+          "S20"
+        ]
+      },
+      "narration": [
+        "The Chemical Brothers developed within the British club scene of the 1990s, combining electronic dance production with elements of hip-hop, psychedelic music and rock. Their 1999 single “Hey Boy Hey Girl” reached number three in Britain. Its electronic rhythms and repeated synthesizer patterns illustrate the exchange between techno, house and the British electronic music associated with Big Beat.",
+        "These artists are included to explain the wider cultural and commercial circulation of club music. Their entire repertoires should not be classified as techno."
+      ],
+      "listeningNotes": [],
+      "unverified": [],
+      "sourceIds": [
+        "S20"
+      ]
+    },
+    {
+      "id": "zombie-nation-kernkraft-400",
+      "type": "track",
+      "chapter": 5,
+      "heading": "Electro and Techno crossover",
+      "year": 1999,
+      "exampleId": "C14",
+      "location": {
+        "city": "Munich",
+        "country": "Germany",
+        "placeId": "munich"
+      },
+      "scriptRefs": [
+        "5-1c"
+      ],
+      "track": {
+        "artist": "Zombie Nation",
+        "title": "Kernkraft 400",
+        "releaseYear": 1999,
+        "label": "International Deejay Gigolo Records",
+        "genre": [
+          "Electro and Techno crossover"
+        ],
+        "edition": "Original 1999 version; later single editions include other mixes",
+        "youtubeUrl": "https://www.youtube.com/watch?v=gE2Cs7Ks2Zg",
+        "linkNote": "1999 version from the album Leichenschmaus, supplied by IDOL.",
+        "artwork": null
+      },
+      "chart": {
+        "country": "United Kingdom",
+        "name": "Official Singles Chart",
+        "peak": 2,
+        "year": 2000,
+        "sourceIds": [
+          "S21"
+        ]
+      },
+      "narration": [
+        "At the end of the 1990s, electronic club recordings from Germany continued to circulate internationally. Zombie Nation's “Kernkraft 400” was released in 1999 and reached number two in Britain in 2000. Its recognizable repeated synthesizer motif also became associated with spectator sports, demonstrating a further context in which club music could circulate outside dance venues."
+      ],
+      "listeningNotes": [],
+      "unverified": [
+        "Secondary sources associate the hit single of 2000 with the DJ Gius mix, which differs from the linked version. The mix behind the chart position has not been confirmed."
+      ],
+      "sourceIds": [
+        "S21",
+        "S21b"
       ]
     },
     {
@@ -2261,6 +2986,58 @@
       "sourceIds": [
         "rbma-berlin-minimal",
         "goethe-timeline"
+      ]
+    },
+    {
+      "id": "paul-and-fritz-kalkbrenner-sky-and-sand",
+      "type": "track",
+      "chapter": 5,
+      "heading": "Melodic electronic dance music, House and Techno crossover",
+      "year": 2008,
+      "exampleId": "C15",
+      "location": {
+        "city": "Berlin",
+        "country": "Germany",
+        "placeId": "berlin"
+      },
+      "scriptRefs": [
+        "5-4"
+      ],
+      "track": {
+        "artist": "Paul & Fritz Kalkbrenner",
+        "title": "Sky and Sand",
+        "releaseYear": 2008,
+        "label": "BPitch Control",
+        "genre": [
+          "Melodic electronic dance music, House and Techno crossover"
+        ],
+        "edition": "From the Berlin Calling soundtrack, 2008; the chart run followed the later single release",
+        "youtubeUrl": "https://www.youtube.com/watch?v=8ybFb_wKlvQ",
+        "linkNote": "Official video on Paul Kalkbrenner's channel.",
+        "artwork": null
+      },
+      "chart": {
+        "country": "Germany",
+        "name": "National singles chart",
+        "peak": 29,
+        "weeksOnChart": 129,
+        "sourceIds": [
+          "S22",
+          "S23"
+        ]
+      },
+      "narration": [
+        "Berlin's electronic music culture also reached the film and popular music markets. Paul Kalkbrenner starred in the film Berlin Calling, released in 2008, and produced its soundtrack. The song “Sky and Sand,” featuring his brother Fritz Kalkbrenner, appeared on the soundtrack and subsequently spent 129 weeks on the German singles chart.",
+        "This long chart presence represents a different form of commercial success from reaching number one. The club-oriented recordings associated with Berlin and the melodic, vocal-oriented music that reached wider audiences coexisted during the same period."
+      ],
+      "listeningNotes": [],
+      "unverified": [
+        "The German chart archive refused an automated check. Only a secondary source was found for the peak of No. 29, and the year of the peak has not been confirmed."
+      ],
+      "sourceIds": [
+        "S22",
+        "S23",
+        "S23b"
       ]
     },
     {
@@ -2474,6 +3251,7 @@
       "narration": [
         "Techno emerged in 1980s Detroit under the influence of funk and electronic pop. It spread to Europe by the late 1980s through exchanges with contemporary house music.",
         "In the 1990s, British rave culture, German club culture, and the work of a new generation of Detroit producers contributed to the development of Acid, Minimal, Dub, and other styles. Trance and Hardcore formed their own scenes, while exchanges involving Ambient, IDM, and Jungle in the United Kingdom led to new forms of electronic music.",
+        "From the late 1980s onward, recordings from techno and related dance music scenes also entered national singles charts. In the 1990s, European rave music, French House and British electronic acts reached audiences through commercial recordings and cinema. These developments occurred alongside the continued activity of independent labels and underground clubs. Commercial popularity and the evolution of musical styles were overlapping, but distinct, historical processes.",
         "From the 2000s onward, techno continued to develop within digital production and distribution environments. Its history is the history of electronic dance music that emerged in a particular city and developed into many distinct styles through interaction with cultures in other regions."
       ],
       "scriptRefs": [
@@ -2520,6 +3298,7 @@
         "dub",
         "jungle",
         "drill",
+        "french-house",
         "hard-industrial",
         "schranz",
         "microhouse",
@@ -2531,6 +3310,41 @@
         "beatportal-techno",
         "holt",
         "brackett"
+      ]
+    },
+    {
+      "id": "commercial-milestones",
+      "type": "milestones",
+      "chapter": 7,
+      "heading": "Commercial milestones",
+      "scriptRefs": [
+        "1-4",
+        "2-1",
+        "2-2",
+        "4-2",
+        "4-3",
+        "5-1a",
+        "5-1b",
+        "5-1c",
+        "5-4"
+      ],
+      "others": [
+        {
+          "year": 1997,
+          "kind": "Award",
+          "text": "Mercury Music Prize: Roni Size / Reprazent, *New Forms*",
+          "slideId": "goldie-inner-city-life"
+        },
+        {
+          "year": 1997,
+          "kind": "Album sales",
+          "text": "Daft Punk, *Homework*: more than two million copies sold internationally within four years, according to the duo's official discography",
+          "slideId": "daft-punk-around-the-world"
+        }
+      ],
+      "sourceIds": [
+        "S11",
+        "S13"
       ]
     },
     {
@@ -2625,6 +3439,54 @@
             "beatport-melodic",
             "mixmag-melodic",
             "unesco-berlin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "references-commercial-expansion",
+      "type": "references",
+      "chapter": 7,
+      "heading": "References: commercial circulation",
+      "groups": [
+        {
+          "heading": "National chart results",
+          "sourceIds": [
+            "S01",
+            "S02",
+            "S03",
+            "S04",
+            "S05",
+            "S06",
+            "S07",
+            "S08",
+            "S09",
+            "S10",
+            "S12",
+            "S15",
+            "S16",
+            "S17",
+            "S18",
+            "S19",
+            "S20",
+            "S21",
+            "S22",
+            "S23"
+          ]
+        },
+        {
+          "heading": "Releases, awards, and sales",
+          "sourceIds": [
+            "S04b",
+            "S05b",
+            "S11",
+            "S13",
+            "S14",
+            "S15b",
+            "S17b",
+            "S18b",
+            "S21b",
+            "S23b"
           ]
         }
       ]

@@ -15,7 +15,7 @@ Use `techno-history-video-script.en.md` in the same directory as the authoritati
 The script contains:
 
 - Opening, six main chapters, and closing
-- 36 main tracks and four comparison tracks
+- 51 main tracks and four comparison tracks. Tracks 01–36 are the original selection; C01–C15 cover commercial circulation.
 - Full narration
 - Visual directions and listening notes
 - A timeline of the emergence of subgenres
@@ -42,6 +42,9 @@ Treat outstanding verification items in the source as research tasks. Mark them 
 - Do not indiscriminately classify House, Trance, Gabber, Jungle, Drum and Bass, and IDM as subgenres of techno.
 - Avoid definitive statements about recent developments whose historical significance has not yet been established.
 - Use a consistent, neutral, textbook-like register in English. Avoid ornamental language and rely on facts and logical explanations.
+- Treat chart success as evidence of commercial reach, not of musical influence. Show the chart year separately from the original release year, and distinguish chart positions, album sales, and awards.
+- Do not imply a common scale for positions in different countries, years, or charts. Do not confuse national singles charts with dance or physical-only charts.
+- Distinguish techno from French House, Breakbeat Hardcore, Eurodance, Big Beat, Trance, and IDM.
 - Preserve the original spelling of artist names, track titles, and label names.
 
 ## 3. Chapter structure
@@ -50,10 +53,10 @@ Treat outstanding verification items in the source as research tasks. Mark them 
 |---|---|---|
 | Prologue | — | Definition and historical scope of techno |
 | 1 | 1980–1988 | Emergence in Detroit, musical roots, the Belleville Three, exchanges with Chicago House |
-| 2 | 1988–1994 | Spread to Europe, rave culture, Bleep, Acid, Hardcore, Gabber, Trance |
+| 2 | 1988–1994 | Spread to Europe, rave culture, Bleep, first rave chart hits, Acid, Hardcore, Gabber, Eurodance crossover, Trance |
 | 3 | 1989–1997 | Detroit's second generation, Berlin, Underground Resistance, Minimal, Dub Techno |
-| 4 | 1992–2000 | Ambient, IDM, Jungle, Drum and Bass, Drill 'n' Bass, Japanese techno |
-| 5 | 1995–2010 | International expansion, Hard Techno, Industrial, Schranz, 2000s Minimal, digitization |
+| 4 | 1992–2000 | Ambient, IDM, Jungle, Drum and Bass, Drill 'n' Bass and their wider recognition, Japanese techno |
+| 5 | 1995–2010 | International expansion, French House, international crossover of club music, Hard Techno, Industrial, Schranz, 2000s Minimal, digitization |
 | 6 | 2010–2024 | Exchanges with bass music, Melodic, recent Hard Techno developments, institutional recognition |
 | Epilogue | — | Comprehensive timeline, historical summary, references |
 
@@ -102,6 +105,7 @@ As a rule, present each track on its own slide. Display:
 - Full explanatory text corresponding to the narration
 - Listening notes, where supported by sources
 - Links to references
+- National chart result, where the script gives one, in secondary type below the release details
 
 Do not confuse the location of a record label with the artist's base. Display both when necessary.
 
@@ -126,6 +130,8 @@ When displaying several tracks together, identify their years, historical roles,
 Display periods, regions, principal styles, and representative works together.
 
 Do not depict genre formation as a single family tree. Where multiple lineages or exchanges exist, show relationships supported by sources. Do not introduce uncertain causal relationships through diagrams.
+
+Keep the timeline of style formation separate from commercial milestones. The milestones slide lists chart results by national chart, and shows awards and album sales apart from them.
 
 ### 5.7 References
 
@@ -268,6 +274,20 @@ The following is an example and may be extended as needed.
 }
 ```
 
+Charted tracks have an optional `chart` object. `year` is the year of the peak and is omitted if unconfirmed. `weeksOnChart` and `weeksAtNumberOne` are separate optional fields.
+
+```json
+{
+  "chart": {
+    "country": "United Kingdom",
+    "name": "Official Singles Chart",
+    "peak": 7,
+    "year": 1997,
+    "sourceIds": ["S15"]
+  }
+}
+```
+
 This JSON illustrates the structure. The actual narration must preserve the full relevant passage from the source script. Record each source's ID, name, URL, type, and verification status in sources.json.
 
 Validate that displayed URLs use permitted HTTP(S) schemes. Use safe attributes when opening external links in new tabs. Do not interpret arbitrary content as HTML or executable scripts when inserting it into the DOM.
@@ -278,7 +298,7 @@ Before implementing, read the script and identify its chapters, sections, narrat
 
 Verify the following:
 
-- All 36 main tracks and four comparison tracks are present.
+- All 51 main tracks and four comparison tracks are present. Works that are only mentioned in the narration do not count.
 - Every narration paragraph, from the prologue to the epilogue, is represented on one or more slides.
 - Dividing the text across slides preserves its historical context.
 - Explanations associated with individual tracks are not incorrectly assigned to other tracks.
@@ -287,7 +307,7 @@ Verify the following:
 - Production notes are not mixed into factual historical explanations.
 - Unverified release information and URLs are not fabricated.
 
-Generate a mapping between each section of the script and its corresponding slide IDs. Make it possible to verify that all narration in the script has been included. Aim for approximately 40–60 slides, but prioritize adding slides over cutting text.
+Generate a mapping between each section of the script and its corresponding slide IDs. Make it possible to verify that all narration in the script has been included. Use as many slides as readable, complete narration needs.
 
 ## 11. Testing and acceptance criteria
 
@@ -296,7 +316,7 @@ Verify the completed implementation in a browser.
 ### Content
 
 - All six chapters, opening, closing, genre timeline, and references are accessible.
-- Track information or comparison slides exist for all 40 musical works.
+- Track information or comparison slides exist for all 55 musical works.
 - The complete narration is readable in the UI. It has not been replaced with short summaries.
 - Slide count, progress indicator, and chapter display are accurate.
 - The completion report identifies links or release information that could not be verified.
