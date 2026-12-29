@@ -102,8 +102,8 @@ const en = {
   comparisonTrack: 'Comparison track: ',
   listenFor: 'Listen for',
   comparison: 'Comparison',
-  goToTrack: 'Go to track slide',
-  goToTrackLabel: (work: string) => `Go to track slide: ${work}`,
+  goToTrack: 'Go to track',
+  goToTrackLabel: (work: string) => `Go to track: ${work}`,
   goToSlide: 'Go to slide',
   goToSlideLabel: (name: string) => `Go to slide: ${name}`,
 
@@ -173,8 +173,8 @@ const ja: Messages = {
   comparisonTrack: '比較用楽曲：',
   listenFor: '聴取の観点',
   comparison: '比較',
-  goToTrack: '曲のスライドへ',
-  goToTrackLabel: (work) => `曲のスライドへ：${work}`,
+  goToTrack: '曲へ',
+  goToTrackLabel: (work) => `曲へ：${work}`,
   goToSlide: 'スライドへ',
   goToSlideLabel: (name) => `スライドへ：${name}`,
 
