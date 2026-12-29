@@ -119,7 +119,7 @@ describe('renderSlide', () => {
   });
 
   it.each(['ja', 'en'] as const)('shows no research status or editorial notes (%s)', (locale) => {
-    const annotations = /unverified|not (yet )?(been )?(verified|checked|confirmed)|unconfirmed|needs verification|could not be (verified|checked|confirmed)|source script|no longer available|should (not )?be (treated|described|presented|understood|classified|distinguished)|(is|are) (not )?presented as|this presentation covers|説明しない|として扱わない|位置づけない|すべき|本作では|未確認|未検証|要確認|確認でき|確認候補|元の台本|閲覧できない/i;
+    const annotations = /unverified|not (yet )?(been )?(verified|checked|confirmed)|unconfirmed|needs verification|could not be (verified|checked|confirmed)|source script|no longer available|should (not )?be (treated|described|presented|understood|classified|distinguished)|(is|are) (not )?presented as|this presentation covers|説明しない|として扱わない|位置づけない|すべき|本作では|区別して説明|未確認|未検証|要確認|確認でき|確認候補|元の台本|閲覧できない/i;
     for (const slide of contents[locale].presentation.slides) expect(renderSlide(slide, contents[locale]).textContent, slide.id).not.toMatch(annotations);
   });
 

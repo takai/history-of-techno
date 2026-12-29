@@ -149,7 +149,7 @@ Also in 1988, British music industry figure Neil Rushton released *Techno! The N
 
 **Narration**
 
-By the late 1980s, Chicago House and Detroit Techno were being played at clubs and large dance parties in the United Kingdom. Manchester's Haçienda, London clubs, and outdoor raves became venues for their circulation. The international club culture that had developed in Ibiza also contributed to the emergence of Acid House culture in Britain.
+By the late 1980s, Chicago House and Detroit Techno were being played at clubs and large dance parties in the United Kingdom. Manchester's Haçienda, London clubs, and outdoor raves became places where this music spread. The international club culture that had developed in Ibiza also contributed to the emergence of Acid House culture in Britain.
 
 British producers combined imported music with their own sound system culture, hip-hop, and reggae's use of bass frequencies.
 
@@ -266,7 +266,7 @@ Commercial evidence: UK singles chart No. 3 (1991). [S06]
 
 **Narration**
 
-In Britain, early rave music also incorporated rapid breakbeats, sampled voices and electronic riffs. The Prodigy's “Charly” was released in August 1991 and reached number three that year. Recordings of this kind demonstrate that the British rave scene encompassed several rhythmic and stylistic approaches. Breakbeat Hardcore subsequently contributed to the development of Jungle, rather than simply constituting another form of four-on-the-floor techno.
+In Britain, early rave music also incorporated rapid breakbeats, sampled voices and electronic riffs. The Prodigy's “Charly” was released in August 1991 and reached number three in Britain that year. Recordings of this kind demonstrate that the British rave scene encompassed several rhythmic and stylistic approaches. Breakbeat Hardcore subsequently contributed to the development of Jungle, rather than simply constituting another form of four-on-the-floor techno.
 
 **Track 15 (C05) | 1991 — U96 — Das Boot**
 Germany / Polydor (verify initial edition) / Commercial Techno and early Eurodance crossover
@@ -400,7 +400,7 @@ Detroit / Axis / Minimal Techno
 
 **Narration**
 
-In 1994, Robert Hood released *Minimal Nation*, which opens with "One Touch," and *Internal Empire*. These are representative works of Minimal Techno, a style that reduces its sound material to essential elements and relies on rhythm and subtle variation for its structure. The contemporaneous work of Daniel Bell and others also contributed to the emergence of this style.
+In 1994, Robert Hood released *Minimal Nation*, which opens with "One Touch," and *Internal Empire*. Both are representative works of Minimal Techno. Minimal Techno reduces its sound material to essential elements and relies on rhythm and subtle variation for its structure. The contemporaneous work of Daniel Bell and others also contributed to the emergence of this style.
 
 **Listening notes:** Rather than building intensity by adding more sounds, the arrangement and variation of a small number of rhythmic elements give the music its structure.
 
@@ -454,7 +454,7 @@ By the mid-1990s, techno production centers had expanded further. In France, Lau
 
 Alongside the French techno scene represented by Laurent Garnier, French producers developed a form of house music that drew on American house, Detroit Techno, disco and funk. In Paris, Thomas Bangalter and Guy-Manuel de Homem-Christo formed Daft Punk. Their recording “Da Funk” was released in May 1995 through the Scottish label Soma and became a British top-ten single in 1997.
 
-The recording's prominent electronic bass sounds and repeated instrumental patterns connect it to the club music of the period. Daft Punk's early work illustrates the close relationship between techno and house, even though the duo became primarily associated with French House.
+The recording shares its prominent electronic bass sounds and repeated instrumental patterns with the club music of the period. Daft Punk's early work illustrates the close relationship between techno and house, even though the duo became primarily associated with French House.
 
 ### 4-7. IDM and Drill 'n' Bass, 1995
 
@@ -564,7 +564,7 @@ Commercial evidence: UK singles chart No. 16 (1999). [S12]
 
 **Narration**
 
-Experimental electronic music also reached the general singles market. Aphex Twin's single “Windowlicker” was released in March 1999 and reached number sixteen in Britain. Its shifting rhythms, processed voices and detailed electronic production show that a recording associated with IDM could attract a wider audience without adopting the standard arrangement of a commercial dance single.
+Experimental electronic music also reached the general singles market. Aphex Twin's single “Windowlicker” was released in March 1999 and reached number sixteen in Britain. It is characterized by shifting rhythms, processed voices and detailed electronic production, and shows that a recording associated with IDM could attract a wider audience without adopting the standard arrangement of a commercial dance single.
 
 **Listening notes:** The contrast between recurring rhythmic patterns and rapidly changing electronic textures.
 
@@ -576,7 +576,7 @@ Commercial evidence: UK singles chart No. 3 (1999). [S20]
 
 The Chemical Brothers developed within the British club scene of the 1990s, combining electronic dance production with elements of hip-hop, psychedelic music and rock. Their single “Hey Boy Hey Girl” was released in May 1999 and reached number three in Britain in June. Its electronic rhythms and repeated synthesizer patterns illustrate the exchange between techno, house and the British electronic music associated with Big Beat.
 
-These artists illustrate the wider cultural and commercial circulation of club music. Not all of their work is techno.
+The work of artists such as these shows how club music circulated in wider cultural and commercial settings. Not all of their work is techno.
 
 **Track 44 (C14) | 1999 — Zombie Nation — Kernkraft 400**
 Munich, Germany / International Deejay Gigolo Records (original release) / Electro and Techno crossover
@@ -584,7 +584,7 @@ Commercial evidence: UK singles chart No. 2 (2000). [S21]
 
 **Narration**
 
-At the end of the 1990s, electronic club recordings from Germany continued to circulate internationally. Zombie Nation's “Kernkraft 400” was released in 1999 and reached number two in Britain in 2000. Its recognizable repeated synthesizer motif also became associated with spectator sports, demonstrating a further context in which club music could circulate outside dance venues.
+At the end of the 1990s, electronic club recordings from Germany continued to circulate internationally. Zombie Nation's “Kernkraft 400” was released in 1999 and reached number two in Britain in 2000. Its recognizable repeated synthesizer motif also became associated with spectator sports, providing another example of how club music could circulate outside dance venues.
 
 **Editorial verification:** Distinguish the original 1999 release from later hit mixes and verify the actual selected edition.
 
@@ -659,7 +659,7 @@ United Kingdom / R&S / New British Techno (connections with bass music)
 
 During the 2010s, artists associated with British Dubstep and bass music scenes also began producing techno. The work of Blawan, Joy Orbison, Boddika, and others illustrates how Britain's longstanding interest in bass and rhythm, dating back to the 1990s, once again intersected with techno. Blawan's "Bohla," released by R&S in March 2011, sets an acid line from the TB-303 against a heavy kick drum.
 
-Hard-edged, industrial techno was also produced during the same period. The style was not new to the 2010s. There were precedents in 1990s Birmingham and elsewhere.
+Hard-edged, industrial techno was also produced during the same period. The style was not new to the 2010s; it had precedents in 1990s Birmingham and elsewhere.
 
 **Listening notes:** The slow, low acid line as a counterpoint to the weight of the kick drum.
 
@@ -670,9 +670,9 @@ Germany / Herzblut / Melodic Techno
 
 **Narration**
 
-During the 2010s, currents within house and techno that emphasized melody and harmony spread internationally. Relevant developments included the work of Stephan Bodzin, Tale Of Us, and Âme, along with labels such as Afterlife and Innervisions.
+During the 2010s, currents within house and techno that emphasized melody and harmony spread internationally. These currents involved the work of Stephan Bodzin, Tale Of Us, Âme, and others, along with labels such as Afterlife and Innervisions.
 
-In 2018, the electronic dance music retailer Beatport introduced a separate sales category called Melodic House & Techno. This was not the year the style was invented, but a documented event showing that the classification had gained recognition in the music market.
+In 2018, the electronic dance music retailer Beatport introduced a separate sales category called Melodic House & Techno. This does not mean that the style emerged in that year; it is a documented event showing that the classification had gained recognition in the music market.
 
 ### 6-4. The pandemic and the resurgence of Hard Techno, 2020–2021
 
@@ -709,7 +709,7 @@ In the 1990s, British rave culture, German club culture, and the work of a new g
 
 From the late 1980s onward, recordings from techno and related dance music scenes also entered national singles charts. In the 1990s, European rave music, French House and British electronic acts reached audiences through commercial recordings and cinema. These developments occurred alongside the continued activity of independent labels and underground clubs. Commercial popularity and the evolution of musical styles were overlapping, but distinct, historical processes.
 
-From the 2000s onward, techno continued to develop within digital production and distribution environments. Its history is the history of electronic dance music that emerged in a particular city and developed into many distinct styles through interaction with cultures in other regions.
+From the 2000s onward, techno continued to develop within digital production and distribution environments. The history of techno is the process by which electronic dance music that emerged in a particular city developed into many distinct styles through interaction with cultures in other regions.
 
 **Visuals:** Detroit 1985 → World 2024. Display track, source, and rights credits.
 
