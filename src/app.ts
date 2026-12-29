@@ -1,3 +1,4 @@
+import { createAutoplay } from './autoplay.ts';
 import { h, svg } from './dom.ts';
 import { MESSAGES, type Locale } from './i18n.ts';
 import { clampIndex, indexFromHash, keyTarget, ownsKeyboard, swipeStep } from './navigation.ts';
@@ -46,6 +47,13 @@ export function createApp(root: HTMLElement, context: RenderContext, onSwitchLan
   const { switchTo } = m;
   const language = h('button', { type: 'button', class: 'language', 'aria-label': switchTo.label }, translationIcon(), h('span', { lang: switchTo.locale }, switchTo.name));
   language.addEventListener('click', () => onSwitchLanguage(switchTo.locale));
+  const autoplay = createAutoplay(stage, signal);
+  const autoplaySwitch = h('button', { type: 'button', class: 'autoplay', role: 'switch', 'aria-checked': String(autoplay.isEnabled()) },
+    h('span', { class: 'autoplay-label' }, m.autoplay), h('span', { class: 'track-switch', 'aria-hidden': 'true' }));
+  autoplaySwitch.addEventListener('click', () => {
+    autoplay.setEnabled(!autoplay.isEnabled());
+    autoplaySwitch.setAttribute('aria-checked', String(autoplay.isEnabled()));
+  });
   const slideName = (slide: Slide) => (slide.type === 'track' ? m.workEntry(slide.track.artist, slide.track.title) : slide.heading);
   const contents = h('dialog', { class: 'contents', 'aria-labelledby': 'contents-heading' });
   const contentsButtons: HTMLButtonElement[] = [];
@@ -63,7 +71,7 @@ export function createApp(root: HTMLElement, context: RenderContext, onSwitchLan
       })))));
 
   root.replaceChildren(
-    h('header', { class: 'topbar' }, h('p', { class: 'name' }, m.name), position, language), progress, stage, more,
+    h('header', { class: 'topbar' }, h('p', { class: 'name' }, m.name), position, autoplaySwitch, language), progress, stage, more,
     h('footer', { class: 'controls' },
       h('nav', { class: 'history-axis', 'aria-label': m.historyAxis }, ...decades, marker),
       h('nav', { class: 'buttons', 'aria-label': m.slideControls }, button(m.contents, openContents), previous, next, fullscreen)),
@@ -128,6 +136,7 @@ export function createApp(root: HTMLElement, context: RenderContext, onSwitchLan
     }
     resizes.disconnect();
     resizes.observe(stage.firstElementChild!);
+    autoplay.watch();
     updateMore();
   }
 

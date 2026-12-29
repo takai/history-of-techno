@@ -185,13 +185,13 @@ Use the left side for illustrations or track access and the right side for relea
 Use YouTube as the reference destination for recorded music.
 
 - Store the URL of an official public page from the artist, record label, or rights holder for each track.
-- Provide a button that opens the external track page. Also embed the page's YouTube player, without autoplay, when the owner allows embedding. Do not download, extract, cache, convert, or redistribute the music.
+- Provide a button that opens the external track page. Also embed the page's YouTube player when the owner allows embedding. Do not download, extract, cache, convert, or redistribute the music.
 - Register an official page URL only when the correct work and edition have been verified. Do not invent URLs or video IDs.
 - Official reissues, remasters, and compilations are acceptable if they contain the relevant recording. Distinguish different recordings and remixes. A track without a link shows a map and no link control.
 - Verify official links using page metadata such as the work's title, provider, and publisher.
 - Offer optional local audio playback only if the user separately provides audio that they are authorized to use. Initially, there are no audio files.
 - The user is responsible for confirming usage rights and publication conditions. Do not assume that a short playback duration eliminates licensing requirements.
-- Do not autoplay. Opening an external page must be an explicit user action.
+- Do not autoplay by default. An Autoplay switch in the header, remembered between visits, starts a track when its slide is opened and more than half of its player is visible. Slides with several players do not autoplay. Opening an external page must be an explicit user action.
 - Broken links or regional restrictions must not prevent readers from navigating the presentation.
 
 ## 8. Navigation
@@ -202,6 +202,7 @@ Use YouTube as the reference destination for recorded music.
 - Clickable historical timeline that can navigate to the first slide associated with a period
 - Keyboard controls: Left / Right, PageUp / PageDown, Home / End
 - Full-screen toggle
+- Autoplay switch, off by default
 - Slide-specific deep links using URL hashes
 - Restore the position from the URL on reload
 - Return to the title slide if the hash is invalid

@@ -51,7 +51,9 @@ The language comes from `?lang=ja` or `?lang=en` in the address, then from the r
 
 Set `track.youtubeUrl` to a URL of the form `https://www.youtube.com/watch?v=…`, and `track.linkNote` to its supplier and edition. Use only uploads from the artist, label, or rights holder, and check that the work and edition match. For YouTube's auto-generated "Topic" uploads, the description names the supplier and the ℗ owner. A reissue, remaster, or compilation is acceptable if it contains the same recording; name a different mix in `track.edition`. Check that it plays in Japan, because an indexed page may be blocked or reserved for Premium members. A track with `null` shows a map and no link.
 
-Each linked track also has an embedded YouTube player, built from the same URL. Check that the owner allows embedding. The player loads from YouTube (`youtube-nocookie.com`) when its slide opens, never autoplays, and is removed when you leave the slide. Some videos are blocked in some countries.
+Each linked track also has an embedded YouTube player, built from the same URL. Check that the owner allows embedding. The player loads from YouTube (`youtube-nocookie.com`) when its slide opens and is removed when you leave the slide. Some videos are blocked in some countries.
+
+The Autoplay switch in the header is off by default, and the browser remembers it. When it is on, a track starts once more than half of its player is visible. Slides with several players never autoplay, because YouTube allows only one autoplaying player per page. Browsers may still block playback until the reader has clicked or pressed a key, for example after opening a link to a slide directly.
 
 ### Chart results
 

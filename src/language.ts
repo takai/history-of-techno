@@ -1,18 +1,11 @@
 import { createApp } from './app.ts';
 import type { Content } from './content.ts';
 import { MESSAGES, initialLocale, localeUrl, type Locale } from './i18n.ts';
+import { readSetting, saveSetting } from './settings.ts';
 
 const STORAGE_KEY = 'lang';
 
-/** Browsers can block storage; the choice then lasts only as long as the address keeps it. */
-function savedLocale(): string | null {
-  try { return localStorage.getItem(STORAGE_KEY); } catch { return null; }
-}
-function saveLocale(locale: Locale): void {
-  try { localStorage.setItem(STORAGE_KEY, locale); } catch { /* See savedLocale. */ }
-}
-
-export const currentLocale = () => initialLocale(window.location.search, savedLocale());
+export const currentLocale = () => initialLocale(window.location.search, readSetting(STORAGE_KEY));
 
 export function applyDocumentLanguage(locale: Locale): void {
   document.documentElement.lang = locale;
@@ -26,7 +19,7 @@ export function startPresentation(root: HTMLElement, contents: Record<Locale, Co
     stop();
     applyDocumentLanguage(locale);
     stop = createApp(root, contents[locale], (next) => {
-      saveLocale(next);
+      saveSetting(STORAGE_KEY, next);
       window.history.replaceState(window.history.state, '', localeUrl(window.location.href, next));
       open(next);
       root.querySelector<HTMLElement>('.language')?.focus();
