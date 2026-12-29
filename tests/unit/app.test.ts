@@ -29,9 +29,31 @@ describe('renderSlide', () => {
       expect(link.getAttribute('aria-label')!.startsWith(link.textContent!)).toBe(true);
   });
 
+  it('embeds a player for every linked track, next to its YouTube link', () => {
+    const count = slides.reduce((sum, slide) => {
+      const el = render(slide);
+      const players = [...el.querySelectorAll('iframe')];
+      expect(players).toHaveLength(el.querySelectorAll('a.track-link').length);
+      for (const player of players) {
+        expect(player.getAttribute('src')).toMatch(/^https:\/\/www\.youtube-nocookie\.com\/embed\/[\w-]{11}$/);
+        expect(player.getAttribute('allow')).not.toContain('autoplay');
+        expect(player.title).toContain(' by ');
+        // YouTube refuses to play embeds that send no referrer.
+        expect(player.getAttribute('referrerpolicy')).toBe('strict-origin-when-cross-origin');
+      }
+      return sum + players.length;
+    }, 0);
+    const links = slides.flatMap((s): (string | null)[] => {
+      if (s.type === 'track') return [s.track.youtubeUrl];
+      return s.type === 'comparison' ? s.items.flatMap((i) => ('artist' in i ? [i.youtubeUrl] : [])) : [];
+    });
+    expect(count).toBe(links.filter(Boolean).length);
+  });
+
   it('disables the button when a link is unverified and keeps the text', () => {
     const el = render(byId('robert-hood-minus'));
-    expect(el.querySelector('a.track-link')).toBeNull();
+    expect(el.querySelector('a.track-link, iframe')).toBeNull();
+    expect(el.querySelector('.sleeve')).not.toBeNull();
     expect(el.querySelector<HTMLButtonElement>('button.track-link')!.disabled).toBe(true);
     expect(el.textContent).toContain('Track link unverified');
     expect(el.textContent).toContain('Minimal Nation');

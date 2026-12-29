@@ -1,6 +1,7 @@
 import type { Content } from './content.ts';
 import { h, inline } from './dom.ts';
 import { renderMap } from './map.ts';
+import { embedUrl } from './url.ts';
 import type {
   ChapterSlide, ComparisonSlide, ComparisonWork, Figure, HistorySlide, ReferencesSlide, Slide, Style, TimelineSlide, TitleSlide, TrackLink, TrackSlide,
 } from './types.ts';
@@ -26,7 +27,11 @@ function trackLink({ youtubeUrl, linkNote }: TrackLink, name: string): HTMLEleme
   const control = youtubeUrl
     ? h('a', { class: 'track-link', href: youtubeUrl, target: '_blank', rel: 'noopener noreferrer', 'aria-label': `Open track on YouTube: ${name} (new tab)` }, 'Open track on YouTube')
     : h('button', { class: 'track-link', type: 'button', disabled: true }, 'Track link unverified');
-  return h('div', { class: 'track-access' }, control, youtubeUrl && linkNote && h('p', { class: 'note' }, linkNote));
+  const player = youtubeUrl && h('iframe', {
+    class: 'player', src: embedUrl(youtubeUrl), title: `YouTube player: ${name}`,
+    allow: 'encrypted-media; fullscreen; picture-in-picture', allowfullscreen: true, referrerpolicy: 'strict-origin-when-cross-origin',
+  });
+  return h('div', { class: 'track-access' }, player, control, youtubeUrl && linkNote && h('p', { class: 'note' }, linkNote));
 }
 
 function notes(heading: string, texts: readonly string[], className = ''): HTMLElement | null {
@@ -84,8 +89,9 @@ function sleeve(slide: TrackSlide, { presentation, geo }: RenderContext): HTMLEl
     renderMap({ kind: 'map', places: [slide.location.placeId], connections: [] }, presentation.places, geo, { locator: true }));
 }
 
-function trackVisual(slide: TrackSlide, context: RenderContext): HTMLElement {
-  if (!slide.track.artwork) return sleeve(slide, context);
+/** Artwork if supplied. Otherwise the player serves as the visual, or a map if there is no player. */
+function trackVisual(slide: TrackSlide, context: RenderContext): HTMLElement | null {
+  if (!slide.track.artwork) return slide.track.youtubeUrl ? null : sleeve(slide, context);
   const image = h('img', { class: 'artwork', src: slide.track.artwork, alt: `Artwork for ${slide.track.title} by ${slide.track.artist}` });
   image.addEventListener('error', () => image.replaceWith(sleeve(slide, context)));
   return image;
@@ -96,7 +102,7 @@ function trackSlide(slide: TrackSlide, context: RenderContext): HTMLElement {
   const place = [location.city, location.country].filter(Boolean).join(', ');
   const label = [`${track.label}, ${track.releaseYear}`, track.labelNote].filter(Boolean).join('. ');
   return spread('track-slide',
-    [trackVisual(slide, context), trackLink(track, `${track.title} by ${track.artist}`)],
+    [trackVisual(slide, context), trackLink(track, `${track.title} by ${track.artist}`)].filter((x) => x !== null),
     [
       h('header', { class: 'track-header' },
         h('p', { class: 'release' }, h('span', { class: 'year' }, String(slide.year)), h('span', { class: 'place-name' }, place)),

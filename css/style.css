@@ -115,7 +115,9 @@ button:disabled { color: var(--muted); border-style: dashed; cursor: not-allowed
 .label .note { display: block; }
 .genre { color: var(--muted); }
 .artwork { width: 100%; }
-.track-access { margin-top: 1rem; }
+.sleeve + .track-access, .artwork + .track-access { margin-top: 1rem; }
+.track-access { width: 100%; }
+.player { display: block; width: 100%; min-height: 200px; aspect-ratio: 16 / 9; margin-bottom: 0.8rem; border: 0; background: var(--raised); }
 .track-access .note { margin-top: 0.5rem; }
 
 /* Comparisons */
@@ -124,7 +126,6 @@ button:disabled { color: var(--muted); border-style: dashed; cursor: not-allowed
 .cards .year { font-size: 1.7rem; }
 .cards h2 { font-size: 1.15rem; margin: 0.6rem 0 0.4rem; }
 .cards .characteristic { margin: 0.4rem 0 1rem; flex: 1; }
-.cards .track-access { margin-top: 0; }
 
 /* Timelines */
 .caption { max-width: 75ch; margin-top: 0.6rem; color: var(--muted); font-size: 0.88rem; }

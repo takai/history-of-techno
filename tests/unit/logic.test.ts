@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { parseInline } from '../../src/markup.ts';
-import { isHttpUrl, isYouTubeUrl } from '../../src/url.ts';
+import { embedUrl, isHttpUrl, isYouTubeUrl } from '../../src/url.ts';
 import { clampIndex, indexFromHash, keyTarget, ownsKeyboard, swipeStep } from '../../src/navigation.ts';
 import { axisPercent, decadeTargets, slideYears } from '../../src/timeline.ts';
 import { fitView, project } from '../../src/map.ts';
@@ -24,6 +24,11 @@ describe('URL checks', () => {
     ['https://www.youtube.com/watch?v=6a4HlgmlMuw', true], ['http://www.youtube.com/watch?v=6a4HlgmlMuw', false],
     ['https://www.youtube.com.evil.example/watch?v=6a4HlgmlMuw', false], ['https://www.youtube.com/watch?v=short', false], ['nope', false],
   ])('isYouTubeUrl(%s) is %s', (url, ok) => expect(isYouTubeUrl(url)).toBe(ok));
+});
+
+describe('embedUrl', () => {
+  it('uses the privacy-enhanced player and does not autoplay', () =>
+    expect(embedUrl('https://www.youtube.com/watch?v=6a4HlgmlMuw')).toBe('https://www.youtube-nocookie.com/embed/6a4HlgmlMuw'));
 });
 
 describe('navigation', () => {

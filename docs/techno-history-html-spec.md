@@ -178,7 +178,7 @@ Use the left side for illustrations or track access and the right side for relea
 Use YouTube as the reference destination for recorded music.
 
 - Store the URL of an official public page from the artist, record label, or rights holder for each track.
-- Provide a button that opens the external track page. Do not embed third-party copyrighted music in the application or download, extract, cache, convert, or redistribute it.
+- Provide a button that opens the external track page. Also embed the page's YouTube player, without autoplay, when the owner allows embedding. Do not download, extract, cache, convert, or redistribute the music.
 - Register an official page URL only when the correct work and edition have been verified. Do not invent URLs or video IDs.
 - If a URL cannot be verified, disable the button and display "Track link unverified." The explanatory text must remain accessible.
 - Verify official links using page metadata such as the work's title, provider, and publisher.

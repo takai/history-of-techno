@@ -1,4 +1,4 @@
-import { expect, test } from '@playwright/test';
+import { expect, test } from './fixtures.ts';
 import { readFileSync } from 'node:fs';
 
 const { slides } = JSON.parse(readFileSync('public/data/slides.json', 'utf8')) as { slides: { id: string }[] };
@@ -80,6 +80,16 @@ test('swipes between slides on touch screens', async ({ page }, info) => {
   await expect(page).toHaveURL(/#joey-beltram-energy-flash$/);
   await swipe([[200, 600], [203, 450], [205, 250]]);
   await expect(page).toHaveURL(/#joey-beltram-energy-flash$/);
+});
+
+test('unloads the player when leaving a slide', async ({ page }) => {
+  await page.goto('/#lfo-lfo');
+  await expect(page.locator('iframe')).toHaveCount(1);
+  await page.keyboard.press('ArrowRight');
+  await expect(page.locator('iframe')).toHaveAttribute('title', /Energy Flash/);
+  await page.goto('/#robert-hood-minus');
+  await expect(page.locator('h1')).toContainText('Minus');
+  await expect(page.locator('iframe')).toHaveCount(0);
 });
 
 test('stays readable when the map data is missing', async ({ page }) => {

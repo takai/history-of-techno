@@ -1,4 +1,4 @@
-import { expect, test } from '@playwright/test';
+import { expect, test } from './fixtures.ts';
 
 test('every slide fits its viewport without clipping, overflow or overlapping text', async ({ page }) => {
   await page.goto('/');
@@ -41,6 +41,10 @@ test('every slide fits its viewport without clipping, overflow or overlapping te
       for (const label of stage.querySelectorAll('svg text')) {
         const r = label.getBoundingClientRect(), box = label.closest('svg')!.getBoundingClientRect();
         if (r.left < box.left || r.right > box.right || r.top < box.top || r.bottom > box.bottom) found.push(`${id}: map label "${label.textContent}" is cut off`);
+      }
+      for (const player of stage.querySelectorAll('iframe')) {
+        // YouTube requires players of at least 200 by 200 pixels.
+        if (player.clientWidth < 200 || player.clientHeight < 200) found.push(`${id}: the player is only ${player.clientWidth}x${player.clientHeight}px`);
       }
       const overflows = stage.scrollHeight - stage.clientHeight >= 24;
       if (overflows === more.hidden) found.push(`${id}: "Continue reading" is ${more.hidden ? 'missing' : 'shown needlessly'}`);

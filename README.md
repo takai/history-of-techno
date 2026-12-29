@@ -39,15 +39,17 @@ Edit `public/data/slides.json`. Paragraphs are plain text; `*asterisks*` mark it
 
 Set `track.youtubeUrl` to a URL of the form `https://www.youtube.com/watch?v=…`, and `track.linkNote` to its supplier and edition. Use only uploads from the artist, label, or rights holder, and check that the work and edition match. For YouTube's auto-generated "Topic" uploads, the description names the supplier and the ℗ owner. If nothing suitable exists, use `null` and give the reason in `unverified`; the button then reads "Track link unverified".
 
+Each linked track also has an embedded YouTube player, built from the same URL. Check that the owner allows embedding. The player loads from YouTube (`youtube-nocookie.com`) when its slide opens, never autoplays, and is removed when you leave the slide. Some videos are blocked in some countries.
+
 ### Illustrations
 
-Track slides show a locator map in place of record artwork. To use artwork you have the rights to, put the file in `public/assets/images/` and set `track.artwork` to `assets/images/<file>`. The map returns if the image fails to load.
+Track slides without a player show a locator map in place of record artwork. To use artwork you have the rights to, put the file in `public/assets/images/` and set `track.artwork` to `assets/images/<file>`. The map returns if the image fails to load.
 
 ### Sources and rights
 
 In `sources.json`, `status` is `verified` for online sources that the script used to check its statements, and `candidate` for books whose relevant pages have not been checked. `linkCheck` records whether the page responded on the `checkedOn` date; `blocked` means that the site refused an automated request or the connection could not be verified.
 
-No audio is included or embedded. You are responsible for confirming usage rights before publishing audio, artwork, or photographs.
+No audio files are included; music plays only through YouTube's player. You are responsible for confirming usage rights before publishing audio, artwork, or photographs.
 
 ## Tests
 
