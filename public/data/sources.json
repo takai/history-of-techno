@@ -1,0 +1,323 @@
+{
+  "checkedOn": "2026-12-29",
+  "sources": [
+    {
+      "id": "sicko",
+      "name": "Dan Sicko, Techno Rebels: The Renegades of Electronic Funk, revised edition, Wayne State University Press, 2010",
+      "url": null,
+      "type": "book",
+      "status": "candidate",
+      "linkCheck": null
+    },
+    {
+      "id": "reynolds",
+      "name": "Simon Reynolds, Energy Flash: A Journey Through Rave Music and Dance Culture, first edition, 1998",
+      "url": null,
+      "type": "book",
+      "status": "candidate",
+      "linkCheck": null,
+      "note": "The title and text vary by edition."
+    },
+    {
+      "id": "butler",
+      "name": "Mark J. Butler, Unlocking the Groove: Rhythm, Meter, and Musical Design in Electronic Dance Music, Indiana University Press, 2006",
+      "url": null,
+      "type": "book",
+      "status": "candidate",
+      "linkCheck": null
+    },
+    {
+      "id": "holt",
+      "name": "Fabian Holt, Genre in Popular Music, University of Chicago Press, 2007",
+      "url": null,
+      "type": "book",
+      "status": "candidate",
+      "linkCheck": null
+    },
+    {
+      "id": "brackett",
+      "name": "David Brackett, Categorizing Sound: Genre and Twentieth-Century Popular Music, University of California Press, 2016",
+      "url": null,
+      "type": "book",
+      "status": "candidate",
+      "linkCheck": null
+    },
+    {
+      "id": "shuker",
+      "name": "Roy Shuker, Popular Music: The Key Concepts",
+      "url": null,
+      "type": "book",
+      "status": "candidate",
+      "linkCheck": null,
+      "note": "Edition and publication year not specified in the source script."
+    },
+    {
+      "id": "dhs-atkins",
+      "name": "Detroit Historical Society, “Atkins, Juan”",
+      "url": "https://www.detroithistorical.org/learn/online-research/encyclopedia-of-detroit/atkins-juan",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "ok"
+    },
+    {
+      "id": "bentley-detroit",
+      "name": "Bentley Historical Library, University of Michigan, “Remixing Detroit History”",
+      "url": "https://bentley.umich.edu/about/collections-magazine/fall-2016/remixing-detroit-history/",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "blocked"
+    },
+    {
+      "id": "sos-no-ufos",
+      "name": "Sound On Sound, “Classic Tracks: Model 500 ‘No UFOs’”",
+      "url": "https://www.soundonsound.com/techniques/classic-tracks-model-500-no-ufos",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "ok"
+    },
+    {
+      "id": "wttw-house",
+      "name": "WTTW Chicago, “How a Group of Chicago Friends Laid the Foundation for the House Music Movement”",
+      "url": "https://www.wttw.com/chicago-stories/house-music/foundation-for-the-house-music-movement",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "blocked"
+    },
+    {
+      "id": "roland-1980s",
+      "name": "Roland, “Product history of the 1980s”",
+      "url": "https://www.roland.com/jp/roland-50th-anniversary/1980s/",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "ok"
+    },
+    {
+      "id": "roland-tr909",
+      "name": "Roland, “The TR-909 Story”",
+      "url": "https://www.roland.com/jp/promos/roland_tr-909/",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "ok"
+    },
+    {
+      "id": "snm-techno",
+      "name": "Swiss National Museum, “TECHNO” exhibition guide",
+      "url": "https://www.landesmuseum.ch/landesmuseum/ausstellungen/wechselausstellungen/2025/techno/medien/tour-of-the-exhibition-techno-en.pdf",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "ok"
+    },
+    {
+      "id": "goethe-timeline",
+      "name": "Goethe-Institut, “A (not entirely) German timeline from 1989 to the present day”",
+      "url": "https://www.goethe.de/ins/ca/en/kul/kue/tkl/22933101.html",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "blocked"
+    },
+    {
+      "id": "tresor-past",
+      "name": "Tresor Foundation, “Our Past”",
+      "url": "https://tresor.foundation/en/geschichte/",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "ok"
+    },
+    {
+      "id": "dhs-demf",
+      "name": "Detroit Historical Society, “Flashback to the 2002 Detroit Electronic Music Festival”",
+      "url": "https://www.detroithistorical.org/learn/online-research/blog/flashback-2002-detroit-electronic-music-festival",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "ok"
+    },
+    {
+      "id": "beatportal-techno",
+      "name": "Beatportal, “The History of Techno”",
+      "url": "https://www.beatportal.com/articles/40294-beatports-definitive-history-of-techno",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "ok"
+    },
+    {
+      "id": "beatportal-trance",
+      "name": "Beatportal, “The History of Trance”",
+      "url": "https://www.beatportal.com/articles/51518-beatports-definitive-history-of-trance",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "ok"
+    },
+    {
+      "id": "lsbu-gabber",
+      "name": "London South Bank University repository, “Gabber: Raising Hell in Technoculture”",
+      "url": "https://openresearch.lsbu.ac.uk/download/848ef23b655fe6a5ee37b75eb6a46ce5a65196ac88b05273d4946efeed57d0ee/284650/Gabber_Techno%20meets%20Metal-EDITS-6AUG2020-ACCEPTED.pdf",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "blocked"
+    },
+    {
+      "id": "rbma-detroit-uk",
+      "name": "Red Bull Music Academy, “When Detroit Techno Came to the UK”",
+      "url": "https://daily.redbullmusicacademy.com/2018/05/when-detroit-techno-came-to-the-uk/",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "ok"
+    },
+    {
+      "id": "redbull-techno",
+      "name": "Red Bull, “History and evolution of Techno”",
+      "url": "https://www.redbull.com/gb-en/history-and-evolution-of-techno",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "blocked"
+    },
+    {
+      "id": "warp-ai",
+      "name": "Warp Records, “Artificial Intelligence”",
+      "url": "https://warp.net/us/artificial-intelligence",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "blocked"
+    },
+    {
+      "id": "wikipedia-ai",
+      "name": "Wikipedia, “Artificial Intelligence (compilation album)”",
+      "url": "https://en.wikipedia.org/wiki/Artificial_Intelligence_(compilation_album)",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "ok",
+      "note": "Added during implementation to check the artist credits and track listing."
+    },
+    {
+      "id": "cambridge-jungle",
+      "name": "Popular Music Genres, “Jungle: The Breakbeat’s Revenge”",
+      "url": "https://www.cambridge.org/core/books/abs/popular-music-genres/jungle-the-breakbeats-revenge/965A1EC312D4D61AE7337564835EAE59",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "ok"
+    },
+    {
+      "id": "bandcamp-squarepusher",
+      "name": "Bandcamp Daily, “Squarepusher’s Iconic Debut Feed Me Weird Things Turns 25”",
+      "url": "https://daily.bandcamp.com/features/squarepushers-feed-me-weird-things-interview",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "ok"
+    },
+    {
+      "id": "bandcamp-hab",
+      "name": "Aphex Twin’s official Bandcamp, “Hangable Auto Bulb”",
+      "url": "https://aphextwin.bandcamp.com/album/hangable-auto-bulb",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "ok",
+      "note": "The date listed there is that of a reissue; the original release was in 1995."
+    },
+    {
+      "id": "sony-ishii",
+      "name": "Sony Music, “KEN ISHII discography (as of 1997)”",
+      "url": "https://www.sonymusic.co.jp/Music/Info/SonyTechno/catalog/K.html",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "ok"
+    },
+    {
+      "id": "billboard-innerzone",
+      "name": "Billboard, July 17, 1999, p. 29, “Free Jazz Meets Techno In The Innerzone”",
+      "url": "https://www.worldradiohistory.com/Archive-All-Music/Billboard/90s/1999/BB-1999-07-17.pdf",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "ok"
+    },
+    {
+      "id": "planet-e",
+      "name": "Planet E, “About”",
+      "url": "https://planet-e.net/about/",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "ok"
+    },
+    {
+      "id": "japanvibe-ishii",
+      "name": "Japan Vibe, “A deep dive into techno history – an interview with Ken Ishii”",
+      "url": "https://japanvibe.net/a-deep-dive-into-techno-history-an-interview-with-ken-ishii/",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "ok"
+    },
+    {
+      "id": "apple-garnier",
+      "name": "Apple Music, “Crispy Bacon EP”",
+      "url": "https://music.apple.com/us/album/crispy-bacon-ep/138728083",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "ok"
+    },
+    {
+      "id": "triplevision-beyer",
+      "name": "Triple Vision, “Adam Beyer discography”",
+      "url": "https://distribution.triplevision.nl/artist/Adam%2BBeyer/",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "ok"
+    },
+    {
+      "id": "beatport-american-madness",
+      "name": "Beatport, “American Madness”",
+      "url": "https://www.beatport.com/track/american-madness/63185",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "blocked"
+    },
+    {
+      "id": "beatport-untergang",
+      "name": "Beatport, “Untergang”",
+      "url": "https://www.beatport.com/track/untergang/14976268",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "blocked"
+    },
+    {
+      "id": "sos-surgeon",
+      "name": "Sound On Sound, “Generations Part 2: Surgeon”",
+      "url": "https://www.soundonsound.com/people/generations-part2-surgeon",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "ok"
+    },
+    {
+      "id": "rbma-berlin-minimal",
+      "name": "Red Bull Music Academy, “An Oral History of Berlin Minimal Techno”",
+      "url": "https://daily.redbullmusicacademy.com/2018/09/berlin-minimal-techno-oral-history/",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "ok"
+    },
+    {
+      "id": "beatport-melodic",
+      "name": "Beatport, “Launch of Melodic House & Techno category, 2018”",
+      "url": "https://about.beatport.com/wp-content/uploads/sites/2/2020/12/Beatport-Launches-New-Melodic-House-Techno-Genre-Category.pdf",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "not-found",
+      "note": "The page returned “not found” on 2026-12-29."
+    },
+    {
+      "id": "mixmag-melodic",
+      "name": "Mixmag, “Beatport adds melodic house & techno as a new genre category”",
+      "url": "https://mixmag.net/read/beatport-adds-melodic-house-techno-as-a-new-genre-catagory-news",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "ok",
+      "note": "Added during implementation to replace the unavailable Beatport page."
+    },
+    {
+      "id": "unesco-berlin",
+      "name": "UNESCO, “Techno-Walk in Berlin”",
+      "url": "https://ich.unesco.org/en/activities/techno-walk-in-berlin-00560",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "ok"
+    }
+  ]
+}
