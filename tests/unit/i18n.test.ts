@@ -71,6 +71,18 @@ describe('Japanese translation', () => {
     expect(missing).toEqual([]);
   });
 
+  it('links "Firecracker" to a different upload in each language and shares every other link', () => {
+    const links = (slides: Slide[]) => slides.flatMap((s) => {
+      if (s.type === 'track') return [[s.track.title, s.track.youtubeUrl]];
+      return s.type === 'comparison' ? s.items.flatMap((i) => ('artist' in i ? [[i.title, i.youtubeUrl]] : [])) : [];
+    });
+    const english = links(presentation.slides);
+    const differing = links(ja.slides).flatMap(([title, url], i) => (url === english[i]![1] ? [] : [[title, english[i]![1], url]]));
+    expect(differing).toEqual([['Firecracker', 'https://www.youtube.com/watch?v=5d0_mM_nRhs', 'https://www.youtube.com/watch?v=yeV_YYcck8k']]);
+    const player = renderSlide(ja.slides.find((s) => s.id === 'influences')!, contents.ja).querySelector('iframe[src$="/yeV_YYcck8k"]');
+    expect(player).not.toBeNull();
+  });
+
   it('has a Japanese term for every place and chart', () => {
     const used = new Set(presentation.slides.flatMap((s) => [
       ...(s.type === 'chapter' ? s.regions : []),

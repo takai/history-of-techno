@@ -53,7 +53,7 @@
     "influences": { "heading": "デトロイト・テクノへの影響", "items": [
       { "role": "ファンク", "characteristic": "シンセサイザーを用いたファンク", "linkNote": "Universal Music Group提供。℗ 1977 UMG Recordings, Inc. 1995年のコンピレーションに収録された音源。" },
       { "role": "電子音楽", "characteristic": "規則的な電子音と機械的な美学", "linkNote": "Parlophone UK提供。『The Man-Machine』の2009年リマスター。" },
-      { "role": "電子ポップ", "characteristic": "日本の電子ポップ。1978年の日本盤アルバムに収録", "linkNote": "ソニー・ミュージックダイレクト提供。℗ 1978 Alfa Music。Bob Ludwigによる2018年リマスター。日本では再生できない。" },
+      { "role": "電子ポップ", "characteristic": "日本の電子ポップ。1978年の日本盤アルバムに収録", "youtubeUrl": "https://www.youtube.com/watch?v=yeV_YYcck8k", "linkNote": "Sony Music Labels提供。『イエロー・マジック・オーケストラ〈US版〉』に収録された音源。℗ 1979 Alfa Music。Bob Ludwigによる2018年リマスター。再生にはYouTube Music Premiumへの加入が必要な場合がある。" },
       { "role": "Detroit Techno", "characteristic": "電子楽器による制作と、未来や技術という題材" } ],
       "narration": [ "デトロイトのテクノの音楽家は、アメリカのファンク、欧州の電子音楽、日本の電子ポップから影響を受けた。" ] },
     "electronic-instruments": { "heading": "電子楽器の普及", "place": "日本", "figure": { "items": [ { "label": "1980年", "value": "Roland TR-808", "note": "ドラムマシン" }, { "label": "1981年", "value": "Roland TB-303", "note": "ベースライン用シンセサイザー" }, { "label": "1983年", "value": "Roland TR-909", "note": "ドラムマシン" } ] }, "narration": [

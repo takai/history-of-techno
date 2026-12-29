@@ -37,7 +37,7 @@ Edit `public/data/slides.json`. Paragraphs are plain text; `*asterisks*` mark it
 
 ### Languages
 
-`slides.json` holds the facts and the English text. `public/data/ja.json` replaces only text, by entry ID and in the same shape, so years, links, and chart results exist once. `terms` translates place and chart names, which recur throughout. Text without a translation appears in English. Interface wording is in `src/i18n.ts`.
+`slides.json` holds the facts and the English text. `public/data/ja.json` replaces only strings, by entry ID and in the same shape, so years and chart results exist once. Links are shared too, unless `ja.json` gives its own `youtubeUrl` and `linkNote` for a video that is not available in Japan, as for "Firecracker". `terms` translates place and chart names, which recur throughout. Text without a translation appears in English. Interface wording is in `src/i18n.ts`.
 
 If you change or add English text, update `ja.json` as well. `npm test` fails if a text has no Japanese entry, or if a translated paragraph differs from the English one in its years or quoted titles.
 
