@@ -1,571 +1,478 @@
 {
-  "checkedOn": "2026-12-29",
   "sources": [
     {
       "id": "sicko",
       "name": "Dan Sicko, Techno Rebels: The Renegades of Electronic Funk, revised edition, Wayne State University Press, 2010",
       "url": null,
-      "type": "book",
-      "status": "candidate",
-      "linkCheck": null
+      "type": "book"
     },
     {
       "id": "reynolds",
       "name": "Simon Reynolds, Energy Flash: A Journey Through Rave Music and Dance Culture, first edition, 1998",
       "url": null,
-      "type": "book",
-      "status": "candidate",
-      "linkCheck": null,
-      "note": "The title and text vary by edition."
+      "type": "book"
     },
     {
       "id": "butler",
       "name": "Mark J. Butler, Unlocking the Groove: Rhythm, Meter, and Musical Design in Electronic Dance Music, Indiana University Press, 2006",
       "url": null,
-      "type": "book",
-      "status": "candidate",
-      "linkCheck": null
+      "type": "book"
     },
     {
       "id": "holt",
       "name": "Fabian Holt, Genre in Popular Music, University of Chicago Press, 2007",
       "url": null,
-      "type": "book",
-      "status": "candidate",
-      "linkCheck": null
+      "type": "book"
     },
     {
       "id": "brackett",
       "name": "David Brackett, Categorizing Sound: Genre and Twentieth-Century Popular Music, University of California Press, 2016",
       "url": null,
-      "type": "book",
-      "status": "candidate",
-      "linkCheck": null
+      "type": "book"
     },
     {
       "id": "shuker",
       "name": "Roy Shuker, Popular Music: The Key Concepts",
       "url": null,
-      "type": "book",
-      "status": "candidate",
-      "linkCheck": null,
-      "note": "Edition and publication year not specified in the source script."
+      "type": "book"
     },
     {
       "id": "dhs-atkins",
       "name": "Detroit Historical Society, “Atkins, Juan”",
       "url": "https://www.detroithistorical.org/learn/online-research/encyclopedia-of-detroit/atkins-juan",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "ok"
+      "type": "web"
     },
     {
       "id": "bentley-detroit",
       "name": "Bentley Historical Library, University of Michigan, “Remixing Detroit History”",
       "url": "https://bentley.umich.edu/about/collections-magazine/fall-2016/remixing-detroit-history/",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "blocked"
+      "type": "web"
     },
     {
       "id": "sos-no-ufos",
       "name": "Sound On Sound, “Classic Tracks: Model 500 ‘No UFOs’”",
       "url": "https://www.soundonsound.com/techniques/classic-tracks-model-500-no-ufos",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "ok"
+      "type": "web"
     },
     {
       "id": "wttw-house",
       "name": "WTTW Chicago, “How a Group of Chicago Friends Laid the Foundation for the House Music Movement”",
       "url": "https://www.wttw.com/chicago-stories/house-music/foundation-for-the-house-music-movement",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "blocked"
+      "type": "web"
     },
     {
       "id": "roland-1980s",
       "name": "Roland, “Product history of the 1980s”",
       "url": "https://www.roland.com/jp/roland-50th-anniversary/1980s/",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "ok"
+      "type": "web"
     },
     {
       "id": "roland-tr909",
       "name": "Roland, “The TR-909 Story”",
       "url": "https://www.roland.com/jp/promos/roland_tr-909/",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "ok"
+      "type": "web"
     },
     {
       "id": "snm-techno",
       "name": "Swiss National Museum, “TECHNO” exhibition guide",
       "url": "https://www.landesmuseum.ch/landesmuseum/ausstellungen/wechselausstellungen/2025/techno/medien/tour-of-the-exhibition-techno-en.pdf",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "ok"
+      "type": "web"
     },
     {
       "id": "goethe-timeline",
       "name": "Goethe-Institut, “A (not entirely) German timeline from 1989 to the present day”",
       "url": "https://www.goethe.de/ins/ca/en/kul/kue/tkl/22933101.html",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "blocked"
+      "type": "web"
     },
     {
       "id": "tresor-past",
       "name": "Tresor Foundation, “Our Past”",
       "url": "https://tresor.foundation/en/geschichte/",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "ok"
+      "type": "web"
     },
     {
       "id": "dhs-demf",
       "name": "Detroit Historical Society, “Flashback to the 2002 Detroit Electronic Music Festival”",
       "url": "https://www.detroithistorical.org/learn/online-research/blog/flashback-2002-detroit-electronic-music-festival",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "ok"
+      "type": "web"
     },
     {
       "id": "beatportal-techno",
       "name": "Beatportal, “The History of Techno”",
       "url": "https://www.beatportal.com/articles/40294-beatports-definitive-history-of-techno",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "ok"
+      "type": "web"
     },
     {
       "id": "beatportal-trance",
       "name": "Beatportal, “The History of Trance”",
       "url": "https://www.beatportal.com/articles/51518-beatports-definitive-history-of-trance",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "ok"
+      "type": "web"
     },
     {
       "id": "lsbu-gabber",
       "name": "London South Bank University repository, “Gabber: Raising Hell in Technoculture”",
       "url": "https://openresearch.lsbu.ac.uk/download/848ef23b655fe6a5ee37b75eb6a46ce5a65196ac88b05273d4946efeed57d0ee/284650/Gabber_Techno%20meets%20Metal-EDITS-6AUG2020-ACCEPTED.pdf",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "blocked"
+      "type": "web"
     },
     {
       "id": "rbma-detroit-uk",
       "name": "Red Bull Music Academy, “When Detroit Techno Came to the UK”",
       "url": "https://daily.redbullmusicacademy.com/2018/05/when-detroit-techno-came-to-the-uk/",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "ok"
+      "type": "web"
     },
     {
       "id": "redbull-techno",
       "name": "Red Bull, “History and evolution of Techno”",
       "url": "https://www.redbull.com/gb-en/history-and-evolution-of-techno",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "blocked"
+      "type": "web"
     },
     {
       "id": "warp-ai",
       "name": "Warp Records, “Artificial Intelligence”",
       "url": "https://warp.net/us/artificial-intelligence",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "blocked"
+      "type": "web"
     },
     {
       "id": "wikipedia-ai",
       "name": "Wikipedia, “Artificial Intelligence (compilation album)”",
       "url": "https://en.wikipedia.org/wiki/Artificial_Intelligence_(compilation_album)",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "ok",
-      "note": "Added during implementation to check the artist credits and track listing."
+      "type": "web"
     },
     {
       "id": "cambridge-jungle",
       "name": "Popular Music Genres, “Jungle: The Breakbeat’s Revenge”",
       "url": "https://www.cambridge.org/core/books/abs/popular-music-genres/jungle-the-breakbeats-revenge/965A1EC312D4D61AE7337564835EAE59",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "ok"
+      "type": "web"
     },
     {
       "id": "bandcamp-squarepusher",
       "name": "Bandcamp Daily, “Squarepusher’s Iconic Debut Feed Me Weird Things Turns 25”",
       "url": "https://daily.bandcamp.com/features/squarepushers-feed-me-weird-things-interview",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "ok"
+      "type": "web"
     },
     {
       "id": "bandcamp-hab",
       "name": "Aphex Twin’s official Bandcamp, “Hangable Auto Bulb”",
       "url": "https://aphextwin.bandcamp.com/album/hangable-auto-bulb",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "ok",
-      "note": "The date listed there is that of a reissue; the original release was in 1995."
+      "type": "web"
     },
     {
       "id": "sony-ishii",
       "name": "Sony Music, “KEN ISHII discography (as of 1997)”",
       "url": "https://www.sonymusic.co.jp/Music/Info/SonyTechno/catalog/K.html",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "ok"
+      "type": "web"
     },
     {
       "id": "billboard-innerzone",
       "name": "Billboard, July 17, 1999, p. 29, “Free Jazz Meets Techno In The Innerzone”",
       "url": "https://www.worldradiohistory.com/Archive-All-Music/Billboard/90s/1999/BB-1999-07-17.pdf",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "ok"
+      "type": "web"
     },
     {
       "id": "planet-e",
       "name": "Planet E, “About”",
       "url": "https://planet-e.net/about/",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "ok"
+      "type": "web"
     },
     {
       "id": "japanvibe-ishii",
       "name": "Japan Vibe, “A deep dive into techno history – an interview with Ken Ishii”",
       "url": "https://japanvibe.net/a-deep-dive-into-techno-history-an-interview-with-ken-ishii/",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "ok"
+      "type": "web"
     },
     {
       "id": "apple-garnier",
       "name": "Apple Music, “Crispy Bacon EP”",
       "url": "https://music.apple.com/us/album/crispy-bacon-ep/138728083",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "ok"
+      "type": "web"
     },
     {
       "id": "triplevision-beyer",
       "name": "Triple Vision, “Adam Beyer discography”",
       "url": "https://distribution.triplevision.nl/artist/Adam%2BBeyer/",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "ok"
+      "type": "web"
     },
     {
       "id": "beatport-american-madness",
       "name": "Beatport, “American Madness”",
       "url": "https://www.beatport.com/track/american-madness/63185",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "blocked"
+      "type": "web"
     },
     {
       "id": "beatport-untergang",
       "name": "Beatport, “Untergang”",
       "url": "https://www.beatport.com/track/untergang/14976268",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "blocked"
+      "type": "web"
     },
     {
       "id": "sos-surgeon",
       "name": "Sound On Sound, “Generations Part 2: Surgeon”",
       "url": "https://www.soundonsound.com/people/generations-part2-surgeon",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "ok"
+      "type": "web"
     },
     {
       "id": "rbma-berlin-minimal",
       "name": "Red Bull Music Academy, “An Oral History of Berlin Minimal Techno”",
       "url": "https://daily.redbullmusicacademy.com/2018/09/berlin-minimal-techno-oral-history/",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "ok"
+      "type": "web"
     },
     {
       "id": "beatport-melodic",
       "name": "Beatport, “Launch of Melodic House & Techno category, 2018”",
-      "url": "https://about.beatport.com/wp-content/uploads/sites/2/2020/12/Beatport-Launches-New-Melodic-House-Techno-Genre-Category.pdf",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "not-found",
-      "note": "The page returned “not found” on 2026-12-29."
+      "url": null,
+      "type": "web"
     },
     {
       "id": "mixmag-melodic",
       "name": "Mixmag, “Beatport adds melodic house & techno as a new genre category”",
       "url": "https://mixmag.net/read/beatport-adds-melodic-house-techno-as-a-new-genre-catagory-news",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "ok",
-      "note": "Added during implementation to replace the unavailable Beatport page."
+      "type": "web"
     },
     {
       "id": "conversation-streaming",
       "name": "The Conversation, “Clubbing at home: how live streaming made DJ sets more inclusive”",
       "url": "https://theconversation.com/clubbing-at-home-how-live-streaming-made-dj-sets-more-inclusive-149931",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "ok"
+      "type": "web"
     },
     {
       "id": "unesco-berlin",
       "name": "UNESCO, “Techno-Walk in Berlin”",
       "url": "https://ich.unesco.org/en/activities/techno-walk-in-berlin-00560",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "ok"
+      "type": "web"
     },
     {
       "id": "S01",
       "name": "Official Charts, “Inner City, Big Fun”",
       "url": "https://www.officialcharts.com/songs/inner-city-big-fun/",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "ok"
+      "type": "web"
     },
     {
       "id": "S02",
       "name": "Official Charts, “Inner City, Good Life”",
       "url": "https://www.officialcharts.com/songs/inner-city-good-life/",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "ok"
+      "type": "web"
     },
     {
       "id": "S03",
       "name": "Official Charts, “808 State, Pacific State”",
       "url": "https://www.officialcharts.com/songs/808-state-pacific-state/",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "ok"
+      "type": "web"
     },
     {
       "id": "S04",
       "name": "Official Charts, “Orbital, Chime”",
       "url": "https://www.officialcharts.com/songs/orbital-chime/",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "ok"
+      "type": "web"
     },
     {
       "id": "S04b",
       "name": "Loopz, “Chime discography”",
       "url": "https://www.loopzorbital.com/discog/ep/chime.html",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "ok"
+      "type": "web"
     },
     {
       "id": "S05",
       "name": "Official Charts, “Moby, Go”",
       "url": "https://www.officialcharts.com/songs/moby-go/",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "ok"
+      "type": "web"
     },
     {
       "id": "S05b",
       "name": "Universal Music Japan, “Moby biography”",
       "url": "https://www.universal-music.co.jp/moby/biography/",
-      "type": "web",
-      "status": "candidate",
-      "linkCheck": "blocked"
+      "type": "web"
     },
     {
       "id": "S06",
       "name": "Official Charts, “UK singles chart, 6 October 1991, Charly”",
       "url": "https://www.officialcharts.com/charts/uk-top-40-singles-chart/19911006/750140/",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "ok"
+      "type": "web"
     },
     {
       "id": "S07",
       "name": "German chart archive, “U96, Das Boot”",
       "url": "https://germancharts.de/song/u-96/das-boot-2399",
-      "type": "web",
-      "status": "candidate",
-      "linkCheck": "blocked"
+      "type": "web"
     },
     {
       "id": "S08",
       "name": "Official Charts, “2 Unlimited, No Limit”",
       "url": "https://www.officialcharts.com/songs/2-unlimited-no-limit/",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "ok"
+      "type": "web"
     },
     {
       "id": "S09",
       "name": "Official Charts, “Robert Miles, Children”",
       "url": "https://www.officialcharts.com/songs/robert-miles-children/",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "ok"
+      "type": "web"
     },
     {
       "id": "S10",
       "name": "Official Charts, “Darude, Sandstorm”",
       "url": "https://www.officialcharts.com/songs/darude-sandstorm/",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "ok"
+      "type": "web"
     },
     {
       "id": "S11",
       "name": "The Independent, contemporary coverage, “It is Size that counts as Roni wins Mercury prize”",
       "url": "https://www.independent.co.uk/news/it-is-size-that-counts-as-roni-wins-mercury-prize-1247754.html",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "ok"
+      "type": "web"
     },
     {
       "id": "S12",
       "name": "Official Charts, “Aphex Twin, Windowlicker”",
       "url": "https://www.officialcharts.com/songs/aphex-twin-windowlicker/",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "ok"
+      "type": "web"
     },
     {
       "id": "S13",
       "name": "Daft Punk official discography, “Homework”",
       "url": "https://www.daftpunk.com/homework/",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "ok"
+      "type": "web"
     },
     {
       "id": "S14",
       "name": "Soma Records, “Da Funk (SOMA 025)”",
       "url": "https://www.somarecords.com/shop/music/soma_25/",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "ok"
+      "type": "web"
     },
     {
       "id": "S15",
       "name": "Official Charts, “Daft Punk's biggest songs”",
       "url": "https://www.officialcharts.com/chart-news/daft-punks-top-10-biggest-songs-on-the-official-chart__32518/",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "ok"
+      "type": "web"
     },
     {
       "id": "S15b",
       "name": "Apple Music, “Homework album notes”",
       "url": "https://music.apple.com/us/album/homework/696884422",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "ok"
+      "type": "web"
     },
     {
       "id": "S16",
       "name": "Official Charts, “Daft Punk, One More Time”",
       "url": "https://www.officialcharts.com/songs/daft-punk-one-more-time/",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "ok"
+      "type": "web"
     },
     {
       "id": "S17",
       "name": "Official Charts, “Josh Wink, Higher State of Consciousness”",
       "url": "https://www.officialcharts.com/songs/josh-wink-higher-state-of-consciousness/",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "ok"
+      "type": "web"
     },
     {
       "id": "S17b",
       "name": "Beatport, “Higher State of Consciousness”",
       "url": "https://www.beatport.com/release/higher-state-of-consciousness/5826051",
-      "type": "web",
-      "status": "candidate",
-      "linkCheck": "blocked"
+      "type": "web"
     },
     {
       "id": "S18",
       "name": "Official Charts, “Underworld, Born Slippy”",
       "url": "https://www.officialcharts.com/songs/underworld-born-slippy/",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "ok"
+      "type": "web"
     },
     {
       "id": "S18b",
       "name": "Insomniac, “Born Slippy release history”",
       "url": "https://www.insomniac.com/music/from-the-crate-underworld-born-slippy/",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "ok"
+      "type": "web"
     },
     {
       "id": "S19",
       "name": "Official Charts, “UK singles No. 1s, 1996”",
       "url": "https://www.officialcharts.com/chart-news/all-the-number-1-singles__7931/?show=3",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "ok"
+      "type": "web"
     },
     {
       "id": "S20",
       "name": "Official Charts, “The Chemical Brothers, Hey Boy Hey Girl”",
       "url": "https://www.officialcharts.com/songs/chemical-brothers-hey-boy-hey-girl/",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "ok"
+      "type": "web"
     },
     {
       "id": "S21",
       "name": "Official Charts, “UK national singles chart, 1 October 2000”",
       "url": "https://www.officialcharts.com/charts/singles-chart/20001001/7501/",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "ok"
+      "type": "web"
     },
     {
       "id": "S21b",
       "name": "Zombie Nation, “official biography”",
       "url": "https://zombienation.com/about/",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "ok"
+      "type": "web"
     },
     {
       "id": "S22",
       "name": "German chart archive, “Paul & Fritz Kalkbrenner, Sky and Sand”",
       "url": "https://germancharts.de/song/paul-fritz-kalkbrenner/sky-and-sand-549801",
-      "type": "web",
-      "status": "candidate",
-      "linkCheck": "blocked"
+      "type": "web"
     },
     {
       "id": "S23",
       "name": "GfK Entertainment, “30 Jahre Deutsche Einheit”",
       "url": "https://www.gfk-entertainment.com/dokumente/30JahreDeutscheEinheit.pdf",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "ok"
+      "type": "web"
     },
     {
       "id": "S23b",
       "name": "BPitch Control, “Berlin Calling soundtrack”",
       "url": "https://www.bpitch.de/en/release/berlin-calling-soundtrack-paul-kalkbrenner/",
-      "type": "web",
-      "status": "verified",
-      "linkCheck": "ok"
+      "type": "web"
+    },
+    {
+      "id": "vice-forgemasters",
+      "name": "VICE, “We Spoke to Winston Hazel About the Birth of Forgemasters”",
+      "url": "https://www.vice.com/en/article/warp-25-forgemasters/",
+      "type": "web"
+    },
+    {
+      "id": "ra-minimal-nation",
+      "name": "Resident Advisor, “Rewind: Robert Hood, Minimal Nation”",
+      "url": "https://ra.co/reviews/25097",
+      "type": "web"
+    },
+    {
+      "id": "wikipedia-minimal-nation",
+      "name": "Wikipedia, “Minimal Nation”",
+      "url": "https://en.wikipedia.org/wiki/Minimal_Nation",
+      "type": "web"
+    },
+    {
+      "id": "ra-surgeon-ep",
+      "name": "Resident Advisor, “Rewind: Surgeon, Surgeon EP”",
+      "url": "https://ra.co/reviews/23874",
+      "type": "web"
+    },
+    {
+      "id": "ra-dexter",
+      "name": "Resident Advisor, “Ricardo Villalobos, Easy Lee / Dexter”",
+      "url": "https://ra.co/reviews/17709",
+      "type": "web"
+    },
+    {
+      "id": "wikipedia-alcachofa",
+      "name": "Wikipedia, “Alcachofa (album)”",
+      "url": "https://en.wikipedia.org/wiki/Alcachofa_%28album%29",
+      "type": "web"
+    },
+    {
+      "id": "ra-bohla",
+      "name": "Resident Advisor, “Blawan, Bohla”",
+      "url": "https://ra.co/reviews/8822",
+      "type": "web"
+    },
+    {
+      "id": "fact-bohla",
+      "name": "FACT, “Blawan, Bohla EP”",
+      "url": "https://factmag.com/2011/03/08/blawan-bohla-ep",
+      "type": "web"
+    },
+    {
+      "id": "S22b",
+      "name": "Wikipedia (German), “Sky and Sand”",
+      "url": "https://de.wikipedia.org/wiki/Sky_and_Sand",
+      "type": "web"
     }
   ]
 }

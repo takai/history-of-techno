@@ -55,8 +55,8 @@ export interface ChartResult {
   country: string;
   name: string;
   peak: number;
-  /** Year of the peak, which may differ from the release year. Omitted if unconfirmed. */
-  year?: number;
+  /** Year of the peak, which may differ from the release year. */
+  year: number;
   weeksOnChart?: number;
   weeksAtNumberOne?: number;
   note?: string;
@@ -74,7 +74,6 @@ export interface TrackSlide extends SlideBase {
   chart?: ChartResult;
   narration: string[];
   listeningNotes: string[];
-  unverified: string[];
   scriptRefs: string[];
   sourceIds: string[];
 }
@@ -96,11 +95,9 @@ export interface MilestonesSlide extends SlideBase {
   type: 'milestones'; others: { year: number; kind: string; text: string; slideId: string }[]; scriptRefs: string[]; sourceIds: string[];
 }
 export interface ReferencesSlide extends SlideBase { type: 'references'; groups: { heading: string; sourceIds: string[] }[] }
-/** Lists every `unverified` note in the presentation; it has no content of its own. */
-export interface VerificationSlide extends SlideBase { type: 'verification' }
 
 export type Slide =
-  | TitleSlide | ChapterSlide | HistorySlide | TrackSlide | ComparisonSlide | TimelineSlide | MilestonesSlide | ReferencesSlide | VerificationSlide;
+  | TitleSlide | ChapterSlide | HistorySlide | TrackSlide | ComparisonSlide | TimelineSlide | MilestonesSlide | ReferencesSlide;
 
 export interface Presentation { chapters: Chapter[]; places: Record<string, Place>; styles: Style[]; slides: Slide[] }
 
@@ -109,13 +106,8 @@ export interface Source {
   name: string;
   url: string | null;
   type: 'web' | 'book';
-  /** `candidate`: recommended reading whose relevant pages have not been checked. */
-  status: 'verified' | 'candidate';
-  /** `blocked`: the site refused an automated check, so the link needs a manual one. */
-  linkCheck: 'ok' | 'blocked' | 'not-found' | null;
-  note?: string;
 }
-export interface SourceFile { checkedOn: string; sources: Source[] }
+export interface SourceFile { sources: Source[] }
 
 /** Rings are flat lists of alternating longitude and latitude. */
 export interface GeoData { land: number[][]; lakes: number[][] }

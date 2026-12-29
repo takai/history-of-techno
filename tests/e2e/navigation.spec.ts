@@ -96,8 +96,8 @@ test('unloads the player when leaving a slide', async ({ page }) => {
   await expect(page.locator('iframe')).toHaveCount(1);
   await page.keyboard.press('ArrowRight');
   await expect(page.locator('iframe')).toHaveAttribute('title', /Energy Flash/);
-  await page.goto('/?lang=en#robert-hood-minus');
-  await expect(page.locator('h1')).toContainText('Minus');
+  await page.goto('/?lang=en#digital-production');
+  await expect(page.locator('h1')).toContainText('Digital production');
   await expect(page.locator('iframe')).toHaveCount(0);
 });
 

@@ -42,7 +42,7 @@ export function validate(presentation: Presentation, sourceFile: SourceFile): st
       check(date === undefined || (/^\d{4}-(0[1-9]|1[0-2])(-\d{2})?$/.test(date) && Number(date.slice(0, 4)) === slide.track.releaseYear), `${slide.id}: invalid release date "${date}"`);
       if (slide.chart) {
         check(Number.isInteger(slide.chart.peak) && slide.chart.peak > 0, `${slide.id}: invalid chart position ${slide.chart.peak}`);
-        check((slide.chart.year ?? slide.year) >= slide.year, `${slide.id}: the chart year precedes the release`);
+        check(slide.chart.year >= slide.year, `${slide.id}: the chart year precedes the release`);
         slide.chart.sourceIds.forEach((id) => check(slide.sourceIds.includes(id), `${slide.id}: chart source "${id}" is not listed on the slide`));
       }
     } else if (slide.type === 'comparison') {
@@ -82,7 +82,7 @@ export async function loadPresentation(fetcher: Fetcher = (url) => fetch(url)): 
   const errors = validate(presentation, sourceFile);
   if (errors.length > 0) throw new Error(`The presentation data is invalid: ${errors.join('; ')}`);
   const ja = localize(en, japanese, 'ja');
-  const translationErrors = validate(ja.presentation, { ...sourceFile, sources: ja.sources });
+  const translationErrors = validate(ja.presentation, sourceFile);
   if (translationErrors.length > 0) throw new Error(`The Japanese translation is invalid: ${translationErrors.join('; ')}`);
   return { ja, en };
 }

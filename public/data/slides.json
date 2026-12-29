@@ -122,10 +122,10 @@
       "anchor": "above",
       "area": true
     },
-    "bradford": {
-      "name": "Bradford",
-      "lat": 53.79,
-      "lon": -1.75,
+    "sheffield": {
+      "name": "Sheffield",
+      "lat": 53.38,
+      "lon": -1.47,
       "anchor": "start"
     },
     "leeds": {
@@ -311,8 +311,8 @@
       "to": 1993,
       "regions": "Detroit, Windsor",
       "relation": "techno",
-      "example": "Minus / Spastik",
-      "slideId": "robert-hood-minus"
+      "example": "One Touch / Spastik",
+      "slideId": "robert-hood-one-touch"
     },
     {
       "id": "idm",
@@ -399,8 +399,8 @@
       "to": 2009,
       "regions": "Various European regions",
       "relation": "related",
-      "example": "Easy Lee",
-      "slideId": "ricardo-villalobos-easy-lee"
+      "example": "Dexter",
+      "slideId": "ricardo-villalobos-dexter"
     },
     {
       "id": "melodic",
@@ -572,7 +572,7 @@
         }
       ],
       "narration": [
-        "These tracks are not presented as the first techno recordings. They are comparison material for understanding its influences."
+        "These tracks were not the first techno recordings. They were among its influences."
       ],
       "sourceIds": [
         "bentley-detroit",
@@ -650,7 +650,6 @@
       "listeningNotes": [
         "Synth bass and electronic drum rhythms that are not confined to a steady four-on-the-floor beat."
       ],
-      "unverified": [],
       "sourceIds": [
         "dhs-atkins",
         "sicko"
@@ -687,7 +686,6 @@
         "In 1985, Atkins released \"No UFO's\" under the name Model 500 and established his own label, Metroplex. The track is regarded as a representative early techno work. Atkins explored themes of the future and technology, developing a production practice based on electronic instruments."
       ],
       "listeningNotes": [],
-      "unverified": [],
       "sourceIds": [
         "sos-no-ufos",
         "dhs-atkins"
@@ -725,7 +723,6 @@
         "Musicians and DJs in Chicago and Detroit communicated and played one another's records. House and techno were not clearly separated from the outset. Present-day genre classifications cannot simply be projected backward onto this period."
       ],
       "listeningNotes": [],
-      "unverified": [],
       "sourceIds": [
         "wttw-house"
       ]
@@ -761,7 +758,6 @@
         "In Detroit, Derrick May established Transmat and released \"Strings of Life\" in 1987 under the name Rhythim Is Rhythim. The track combined electronic rhythms with piano and string-like sounds and was embraced on dance floors in Detroit and Chicago as well as in the United Kingdom."
       ],
       "listeningNotes": [],
-      "unverified": [],
       "sourceIds": [
         "sicko",
         "rbma-detroit-uk"
@@ -808,7 +804,6 @@
         "Kevin Saunderson, another of the Belleville Three, formed Inner City with singer Paris Grey. Their 1988 singles “Big Fun” and “Good Life” reached numbers eight and four respectively on the UK singles chart, with “Good Life” reaching its peak in January 1989. Techno recordings incorporating vocals began reaching audiences beyond clubs."
       ],
       "listeningNotes": [],
-      "unverified": [],
       "sourceIds": [
         "rbma-detroit-uk",
         "sicko",
@@ -905,45 +900,42 @@
       }
     },
     {
-      "id": "unique-3-the-theme",
+      "id": "forgemasters-track-with-no-name",
       "type": "track",
       "chapter": 2,
-      "heading": "Bleep & Bass",
-      "year": 1988,
+      "heading": "Bleep Techno",
+      "year": 1989,
       "trackNumber": 5,
       "location": {
-        "city": "Bradford",
+        "city": "Sheffield",
         "country": "United Kingdom",
-        "placeId": "bradford"
+        "placeId": "sheffield"
       },
       "scriptRefs": [
         "2-1"
       ],
       "track": {
-        "artist": "Unique 3",
-        "title": "The Theme",
-        "releaseYear": 1988,
-        "label": "Chill / 10 Records",
+        "artist": "Forgemasters",
+        "title": "Track With No Name",
+        "releaseYear": 1989,
+        "label": "Warp",
         "genre": [
-          "Bleep & Bass"
+          "Bleep Techno"
         ],
-        "edition": "Label shown for the 1989 edition; first released in 1988",
-        "youtubeUrl": null,
-        "artwork": null
+        "youtubeUrl": "https://www.youtube.com/watch?v=WmDGTaez6p0",
+        "artwork": null,
+        "linkNote": "Supplied for Warp Records. From the compilation Pioneers of the Hypnotic Groove."
       },
       "narration": [
-        "Unique 3 and other artists were active in Yorkshire. Unique 3 first released \"The Theme\" in 1988, and an edition on Chill and 10 Records followed in 1989. The style of this scene, characterized by short electronic sounds and prominent bass, became known as Bleep Techno or Bleep & Bass."
+        "Unique 3 and other artists were active in Yorkshire. Unique 3, from Bradford, released \"The Theme\" in 1988. In Sheffield, Robert Gordon, Winston Hazel, and Sean Maher recorded \"Track With No Name\" as Forgemasters. In 1989, it became the first release on Warp Records, a label co-founded by Gordon. The style of this scene, characterized by short electronic sounds and prominent bass, became known as Bleep Techno or Bleep & Bass."
       ],
       "listeningNotes": [
         "The distinct structural role played by the bass beneath repeated, simple electronic sounds."
       ],
-      "unverified": [
-        "The label and format of the first 1988 release have not been confirmed.",
-        "YouTube carries an “Original Chill Mix” supplied in 2022, but its relationship to the 1988 and 1989 releases has not been confirmed."
-      ],
       "sourceIds": [
         "reynolds",
-        "snm-techno"
+        "snm-techno",
+        "vice-forgemasters"
       ]
     },
     {
@@ -1022,7 +1014,6 @@
       "listeningNotes": [
         "Listen for the combination of repeated electronic rhythms, an atmospheric arrangement and saxophone timbres."
       ],
-      "unverified": [],
       "sourceIds": [
         "S03"
       ],
@@ -1070,7 +1061,6 @@
         "In December 1989, brothers Phil and Paul Hartnoll released “Chime” as Orbital on the Oh Zone label. FFRR issued it more widely in March 1990, and it reached the British singles chart that month. Its repeated electronic patterns and extended arrangement show how music developed for dance floors could also circulate as a commercial single."
       ],
       "listeningNotes": [],
-      "unverified": [],
       "sourceIds": [
         "S04",
         "S04b"
@@ -1111,7 +1101,6 @@
       "listeningNotes": [
         "The distinct structural role played by the bass beneath repeated, simple electronic sounds."
       ],
-      "unverified": [],
       "sourceIds": [
         "reynolds",
         "snm-techno"
@@ -1149,7 +1138,6 @@
         "In Belgium, electronic dance music styles such as New Beat and EBM had already developed. R&S Records, based in Ghent, released recordings from the United States in Europe. New York producer Joey Beltram's \"Energy Flash,\" released in 1990, is a representative example. It demonstrates how the cross-border circulation of records helped shape European rave music."
       ],
       "listeningNotes": [],
-      "unverified": [],
       "sourceIds": [
         "beatportal-techno",
         "snm-techno"
@@ -1186,7 +1174,6 @@
         "A form of Hardcore Techno also developed in Europe, using faster tempos and distorted kick drums. In Germany, Marc Acardipane and others were active through Planet Core Productions. Mescalinum United's \"We Have Arrived\" was released on that label in 1990."
       ],
       "listeningNotes": [],
-      "unverified": [],
       "sourceIds": [
         "lsbu-gabber",
         "beatportal-techno"
@@ -1243,7 +1230,7 @@
       }
     },
     {
-      "id": "underground-resistance-the-final-frontier",
+      "id": "underground-resistance-entering-quadrant-five",
       "type": "track",
       "chapter": 3,
       "heading": "Second-generation Detroit Techno",
@@ -1259,24 +1246,22 @@
       ],
       "track": {
         "artist": "Underground Resistance",
-        "title": "The Final Frontier",
+        "title": "Entering Quadrant Five",
         "releaseYear": 1991,
         "label": "Underground Resistance",
         "genre": [
           "Second-generation Detroit Techno"
         ],
-        "youtubeUrl": null,
-        "artwork": null
+        "youtubeUrl": "https://www.youtube.com/watch?v=e0FUGbw0iv0",
+        "artwork": null,
+        "edition": "From the EP The Final Frontier",
+        "linkNote": "Uploaded to Underground Resistance's channel."
       },
       "narration": [
-        "Underground Resistance released \"The Final Frontier\" in 1991. The collective's works combined electronic rhythms and repetition with themes of the future, outer space, and society. The music that developed from it included not only intense techno but also recordings influenced by jazz and soul.",
+        "Underground Resistance released the EP *The Final Frontier* in 1991, with \"Entering Quadrant Five\" as its second track. The collective's works combined electronic rhythms and repetition with themes of the future, outer space, and society. The music that developed from it included not only intense techno but also recordings influenced by jazz and soul.",
         "Carl Craig also established Planet E in 1991, taking Detroit Techno in a variety of directions."
       ],
       "listeningNotes": [],
-      "unverified": [
-        "Secondary listings date the release to either 1991 or 1992. The year shown follows the source script.",
-        "No official upload of the original version has been found."
-      ],
       "sourceIds": [
         "dhs-demf",
         "snm-techno",
@@ -1348,7 +1333,6 @@
         "X-101 was a project by Mike Banks, Jeff Mills, and Robert Hood, associated with Underground Resistance. \"Sonic Destroyer,\" released through Tresor in 1991, was one of the early recordings connecting Detroit and Berlin."
       ],
       "listeningNotes": [],
-      "unverified": [],
       "sourceIds": [
         "tresor-past",
         "goethe-timeline"
@@ -1397,7 +1381,6 @@
         "The transatlantic circulation of dance music continued into the 1990s. New York producer Moby released a reworked version of “Go” in March 1991 and achieved a British top-ten hit with it later that year. The recording combined electronic dance rhythms with melodic material associated with the television series Twin Peaks. Its reception provides another example of American club production reaching the British singles market."
       ],
       "listeningNotes": [],
-      "unverified": [],
       "sourceIds": [
         "S05",
         "S05b"
@@ -1445,7 +1428,6 @@
         "In Britain, early rave music also incorporated rapid breakbeats, sampled voices and electronic riffs. The Prodigy's “Charly” was released in August 1991 and reached number three that year. Recordings of this kind demonstrate that the British rave scene encompassed several rhythmic and stylistic approaches. Breakbeat Hardcore subsequently contributed to the development of Jungle, rather than simply constituting another form of four-on-the-floor techno."
       ],
       "listeningNotes": [],
-      "unverified": [],
       "sourceIds": [
         "S06"
       ],
@@ -1493,9 +1475,6 @@
         "In Germany, the project U96 released “Das Boot” in December 1991, adapting the musical theme of the film of the same name into an electronic dance recording. It remained at number one on the German singles chart for thirteen weeks in 1992. This was a commercial use of sounds associated with the developing rave and techno scene."
       ],
       "listeningNotes": [],
-      "unverified": [
-        "The German chart archive refused an automated check. Only secondary sources were found for the thirteen weeks at number one and for the Polydor release."
-      ],
       "sourceIds": [
         "S07"
       ],
@@ -1535,7 +1514,6 @@
       "listeningNotes": [
         "The gradual filter-driven changes in timbre applied to a repeating bassline."
       ],
-      "unverified": [],
       "sourceIds": [
         "beatportal-techno",
         "snm-techno",
@@ -1595,16 +1573,15 @@
         "genre": [
           "The intersection of Techno and Trance"
         ],
-        "youtubeUrl": null,
-        "artwork": null
+        "youtubeUrl": "https://www.youtube.com/watch?v=TwCaohZVlZw",
+        "artwork": null,
+        "edition": "From the EP Tales from a Danceographic Ocean",
+        "linkNote": "Supplied by Zebralution. ℗ 1992 Allstar Music Productions."
       },
       "narration": [
         "In the early 1990s, Trance also emerged, with Germany as a major center. Jam & Spoon released \"Stella\" in 1992. Recordings by Jam & Spoon, Dance 2 Trance, and Energy 52 incorporated extended melodic lines, harmonies, and gradually layered arrangements over the regular rhythms shared by techno and house."
       ],
       "listeningNotes": [],
-      "unverified": [
-        "The rights-holder uploads found on YouTube are later album versions and remixes. No upload of the 1992 R&S edition has been confirmed."
-      ],
       "sourceIds": [
         "beatportal-trance"
       ]
@@ -1638,10 +1615,9 @@
       },
       "narration": [
         "In the early 1990s, a hardcore scene known as Gabber formed in Rotterdam in the Netherlands. It was characterized by rapid tempos and heavily distorted kick drums. The 1992 recording \"Poing\" by Rotterdam Termination Source demonstrates how Dutch hardcore also achieved commercial popularity at the time.",
-        "Hardcore subsequently developed its own music scene and event industry. Although it shares certain characteristics with contemporary Hard Techno, the two should not be treated as the same genre."
+        "Hardcore subsequently developed its own music scene and event industry. Although it shares certain characteristics with contemporary Hard Techno, the two are distinct genres."
       ],
       "listeningNotes": [],
-      "unverified": [],
       "sourceIds": [
         "lsbu-gabber"
       ]
@@ -1669,17 +1645,15 @@
         "genre": [
           "The intersection of Techno, Jazz, and Breakbeat"
         ],
-        "youtubeUrl": null,
-        "artwork": null
+        "youtubeUrl": "https://www.youtube.com/watch?v=TOVLE2sn7Nk",
+        "artwork": null,
+        "linkNote": "Original mix, supplied by !K7. From Planet E's 20th-anniversary compilation, ℗ 2011 Planet E Communications."
       },
       "narration": [
         "In Britain, another musical style developed out of rave culture. Breakbeat Hardcore, reggae and dub sound system culture, hip-hop, and other elements combined to form Jungle in the early 1990s.",
         "Detroit's Carl Craig released \"Bug in the Bassbin\" under the name Innerzone Orchestra in 1992. It illustrates the interaction between techno and British Jungle. British DJs played the record at a faster speed, and it was also released by the British label Mo' Wax in 1996. Techno and Drum and Bass did not simply develop in isolation: their music circulated directly between scenes."
       ],
       "listeningNotes": [],
-      "unverified": [
-        "The rights-holder upload found on YouTube is “Bug in a Bassbin” from the 1999 album Programmed. No upload of the 1992 version has been confirmed."
-      ],
       "sourceIds": [
         "billboard-innerzone",
         "planet-e",
@@ -1720,7 +1694,6 @@
         "In November 1992, Aphex Twin released *Selected Ambient Works 85–92*. Also in 1992, Warp Records released a compilation titled *Artificial Intelligence*. The series featured works from the contemporary electronic music scene, including Aphex Twin and Autechre, and drew attention to electronic music intended for listening at home."
       ],
       "listeningNotes": [],
-      "unverified": [],
       "sourceIds": [
         "warp-ai",
         "wikipedia-ai",
@@ -1799,7 +1772,6 @@
         "Belgian producers and Dutch performers working as 2 Unlimited combined electronic dance rhythms with rap, vocal refrains and short synthesizer patterns. “No Limit” was released in January 1993 and reached number one in Britain in February. Alongside the independent Hardcore and Techno scenes, a commercial European dance-pop market had developed. Eurodance shared techniques and audiences with rave music but was not identical to Detroit Techno."
       ],
       "listeningNotes": [],
-      "unverified": [],
       "sourceIds": [
         "S08"
       ],
@@ -1828,16 +1800,15 @@
         "genre": [
           "Trance"
         ],
-        "youtubeUrl": null,
-        "artwork": null
+        "youtubeUrl": "https://www.youtube.com/watch?v=YjbMolCKCYg",
+        "artwork": null,
+        "edition": "DJ Kid Paul Mix",
+        "linkNote": "Official video on Energy 52's channel. 30th-anniversary remaster."
       },
       "narration": [
-        "Energy 52 released \"Café del Mar\" through Eye Q in 1993. Trance subsequently became an international genre during the second half of the 1990s. Goa Trance and related styles also emerged from the international party culture centered on Goa, India. This presentation covers these developments only as far as their divergence from techno."
+        "Energy 52 released \"Café del Mar\" through Eye Q in 1993. Trance subsequently became an international genre during the second half of the 1990s. Goa Trance and related styles also emerged from the international party culture centered on Goa, India. Trance diverged from techno through these developments."
       ],
       "listeningNotes": [],
-      "unverified": [
-        "Many mixes of this work exist. The mix that corresponds to the 1993 original release has not been confirmed on an official page."
-      ],
       "sourceIds": [
         "beatportal-trance"
       ]
@@ -1873,7 +1844,6 @@
         "In Galaxy 2 Galaxy's \"Hi-Tech Jazz,\" released in 1993, techno rhythms are combined with the musical language of jazz. It demonstrates that the development of techno cannot be explained solely in terms of speed or sonic hardness."
       ],
       "listeningNotes": [],
-      "unverified": [],
       "sourceIds": [
         "dhs-demf"
       ]
@@ -1910,7 +1880,6 @@
         "In Dub Techno, the decay and reverberation of sounds are themselves elements of musical structure. Chain Reaction, which followed Basic Channel, released works by Porter Ricks, Monolake, Vladislav Delay, and others. The style had connections to both dance music and experimental electronic music."
       ],
       "listeningNotes": [],
-      "unverified": [],
       "sourceIds": [
         "goethe-timeline",
         "beatportal-techno"
@@ -1950,7 +1919,6 @@
       "listeningNotes": [
         "Rather than building intensity by adding more sounds, the arrangement and variation of a small number of rhythmic elements give the music its structure."
       ],
-      "unverified": [],
       "sourceIds": [
         "beatportal-techno"
       ]
@@ -1987,7 +1955,6 @@
         "From the early 1990s onward, a body of work associated with the term IDM (Intelligent Dance Music) gained recognition. This was a label applied to a diverse range of musicians, however, not an indicator of a uniform musical style or of superiority over other music. Early IDM developed through interactions with Ambient Techno, Electro, and other genres."
       ],
       "listeningNotes": [],
-      "unverified": [],
       "sourceIds": [
         "warp-ai"
       ]
@@ -2040,7 +2007,7 @@
       ]
     },
     {
-      "id": "robert-hood-minus",
+      "id": "robert-hood-one-touch",
       "type": "track",
       "chapter": 4,
       "heading": "Minimal Techno",
@@ -2056,26 +2023,26 @@
       ],
       "track": {
         "artist": "Robert Hood",
-        "title": "Minus",
+        "title": "One Touch",
         "releaseYear": 1994,
-        "label": "Tresor",
-        "labelNote": "Label based in Berlin, Germany",
+        "label": "Axis",
         "genre": [
           "Minimal Techno"
         ],
-        "youtubeUrl": null,
-        "artwork": null
+        "youtubeUrl": "https://www.youtube.com/watch?v=JowfwNQPal4",
+        "artwork": null,
+        "edition": "From Minimal Nation",
+        "linkNote": "Supplied by EPM. From the 2009 reissue, ℗ M-Plant Music."
       },
       "narration": [
-        "In 1994, Robert Hood released *Minimal Nation* and *Internal Empire*. These are representative works of Minimal Techno, a style that reduces its sound material to essential elements and relies on rhythm and subtle variation for its structure. The contemporaneous work of Daniel Bell and others also contributed to the emergence of this style."
+        "In 1994, Robert Hood released *Minimal Nation*, which opens with \"One Touch,\" and *Internal Empire*. These are representative works of Minimal Techno, a style that reduces its sound material to essential elements and relies on rhythm and subtle variation for its structure. The contemporaneous work of Daniel Bell and others also contributed to the emergence of this style."
       ],
       "listeningNotes": [
         "Rather than building intensity by adding more sounds, the arrangement and variation of a small number of rhythmic elements give the music its structure."
       ],
-      "unverified": [
-        "No official YouTube page for this individual track has been found."
-      ],
       "sourceIds": [
+        "ra-minimal-nation",
+        "wikipedia-minimal-nation",
         "beatportal-techno",
         "tresor-past"
       ]
@@ -2102,7 +2069,7 @@
           "characteristic": "A limited number of sounds and repetitive rhythms"
         },
         {
-          "slideId": "robert-hood-minus",
+          "slideId": "robert-hood-one-touch",
           "role": "Minimal Techno",
           "characteristic": "Sound material reduced to essential elements, with structure from rhythm and subtle variation"
         }
@@ -2116,12 +2083,49 @@
       ]
     },
     {
+      "id": "surgeon-magneze",
+      "type": "track",
+      "chapter": 4,
+      "heading": "Birmingham Techno",
+      "year": 1994,
+      "trackNumber": 28,
+      "location": {
+        "city": "Birmingham",
+        "country": "United Kingdom",
+        "placeId": "birmingham"
+      },
+      "scriptRefs": [
+        "4-4"
+      ],
+      "track": {
+        "artist": "Surgeon",
+        "title": "Magneze",
+        "releaseYear": 1994,
+        "label": "Downwards",
+        "genre": [
+          "Birmingham Techno"
+        ],
+        "youtubeUrl": "https://www.youtube.com/watch?v=fZ1xP6WXPLY",
+        "linkNote": "Supplied by IDOL. 2014 remaster, ℗ Dynamic Tension Recordings.",
+        "artwork": null,
+        "edition": "From the Surgeon EP"
+      },
+      "narration": [
+        "In the mid-1990s, Regis, Female, Surgeon, and others were active in Birmingham, United Kingdom, releasing music through labels such as Downwards. Techno distinguished by hard-edged timbres, repetitive percussion, and industrial textures possessed characteristics that would continue into later Industrial Techno. \"Magneze\" appeared on Surgeon's self-titled debut EP, released by Downwards in 1994."
+      ],
+      "listeningNotes": [],
+      "sourceIds": [
+        "ra-surgeon-ep",
+        "sos-surgeon"
+      ]
+    },
+    {
       "id": "goldie-inner-city-life",
       "type": "track",
       "chapter": 4,
       "heading": "Jungle and Drum and Bass",
       "year": 1994,
-      "trackNumber": 28,
+      "trackNumber": 29,
       "location": {
         "city": null,
         "country": "United Kingdom",
@@ -2145,10 +2149,9 @@
       },
       "narration": [
         "Unlike the evenly spaced kick drums commonly used in techno, Jungle centered on complex breakbeats and bass. By the mid-1990s, a scene known as Drum and Bass had developed, with artists including Goldie, LTJ Bukem, and Roni Size. Goldie's \"Inner City Life,\" released in November 1994, combined fast rhythms, vocals, and extended musical and atmospheric development.",
-        "The labels Jungle and Drum and Bass overlap. Their relationship should not be described as a simple change of name or a one-directional split."
+        "The labels Jungle and Drum and Bass overlap. Their relationship was neither a simple change of name nor a one-directional split."
       ],
       "listeningNotes": [],
-      "unverified": [],
       "sourceIds": [
         "cambridge-jungle"
       ]
@@ -2196,12 +2199,11 @@
         "American producers continued to contribute to the international dance market. Josh Wink's “Higher State of Consciousness” combined the changing timbres associated with Acid House and Acid Techno with breakbeat rhythms. The single was released in March 1995 and reached number eight in Britain in October. Acid techniques, already established in underground clubs, were now also present in commercially successful recordings."
       ],
       "listeningNotes": [],
-      "unverified": [],
       "sourceIds": [
         "S17",
         "S17b"
       ],
-      "trackNumber": 29
+      "trackNumber": 30
     },
     {
       "id": "underworld-born-slippy-nuxx",
@@ -2245,12 +2247,11 @@
         "Underworld combined electronic dance production with vocal performance. “Born Slippy .NUXX,” originally released in May 1995, was used in the 1996 film Trainspotting and reached number two in Britain in July 1996. Cinema and soundtrack releases became another means through which club music reached audiences beyond dance venues."
       ],
       "listeningNotes": [],
-      "unverified": [],
       "sourceIds": [
         "S18",
         "S18b"
       ],
-      "trackNumber": 30
+      "trackNumber": 31
     },
     {
       "id": "daft-punk-da-funk",
@@ -2298,7 +2299,6 @@
         "The recording's prominent electronic bass sounds and repeated instrumental patterns connect it to the club music of the period. Daft Punk's early work illustrates the close relationship between techno and house, even though the duo became primarily associated with French House."
       ],
       "listeningNotes": [],
-      "unverified": [],
       "sourceIds": [
         "S15",
         "S13",
@@ -2306,45 +2306,7 @@
         "S15b",
         "apple-garnier"
       ],
-      "trackNumber": 31
-    },
-    {
-      "id": "surgeon-magneze",
-      "type": "track",
-      "chapter": 4,
-      "heading": "Birmingham Techno",
-      "year": 1995,
-      "trackNumber": 32,
-      "location": {
-        "city": "Birmingham",
-        "country": "United Kingdom",
-        "placeId": "birmingham"
-      },
-      "scriptRefs": [
-        "4-7"
-      ],
-      "track": {
-        "artist": "Surgeon",
-        "title": "Magneze",
-        "releaseYear": 1995,
-        "label": "Downwards",
-        "genre": [
-          "Birmingham Techno"
-        ],
-        "youtubeUrl": "https://www.youtube.com/watch?v=fZ1xP6WXPLY",
-        "linkNote": "Supplied by IDOL. 2014 remaster, ℗ Dynamic Tension Recordings.",
-        "artwork": null
-      },
-      "narration": [
-        "In the mid-1990s, Regis, Female, Surgeon, and others were active in Birmingham, United Kingdom, releasing music through labels such as Downwards. Techno distinguished by hard-edged timbres, repetitive percussion, and industrial textures possessed characteristics that would continue into later Industrial Techno."
-      ],
-      "listeningNotes": [],
-      "unverified": [
-        "The release year of the original Downwards edition has not been checked against a primary discography."
-      ],
-      "sourceIds": [
-        "sos-surgeon"
-      ]
+      "trackNumber": 32
     },
     {
       "id": "afx-hangable-auto-bulb",
@@ -2359,7 +2321,7 @@
         "placeId": "uk"
       },
       "scriptRefs": [
-        "4-8"
+        "4-7"
       ],
       "track": {
         "artist": "AFX",
@@ -2370,18 +2332,15 @@
         "genre": [
           "Drill 'n' Bass"
         ],
-        "edition": "Original release 1995; the date on the official Bandcamp page is that of a reissue",
-        "youtubeUrl": null,
-        "artwork": null
+        "youtubeUrl": "https://www.youtube.com/watch?v=S8FdFOrvVLw",
+        "artwork": null,
+        "linkNote": "Supplied for Warp Records. From the 2005 reissue."
       },
       "narration": [
         "As Jungle and Drum and Bass developed, IDM musicians began incorporating their rhythms. In October 1995, Aphex Twin released *Hangable Auto Bulb* under the name AFX. Around the same time, Luke Vibert released music as Plug."
       ],
       "listeningNotes": [
         "The original breakbeats are cut into fine fragments, with rhythms changing over very short intervals."
-      ],
-      "unverified": [
-        "Official uploads of other tracks from the 2005 reissue exist, but none has been found for the title track."
       ],
       "sourceIds": [
         "bandcamp-hab"
@@ -2400,7 +2359,7 @@
         "placeId": "tokyo"
       },
       "scriptRefs": [
-        "4-9"
+        "4-8"
       ],
       "track": {
         "artist": "Ken Ishii",
@@ -2419,7 +2378,6 @@
         "During the 1990s, a Japanese techno scene also developed through import record shops, clubs, labels, and music magazines. In 1993, Ken Ishii released *Garden on the Palm* through R&S. In 1994, he released *Reference to Difference* through Japan's Sublime Records. His 1995 album *Jelly Tones* and its track \"Extra\" illustrate the period in which Japanese techno entered the international music market."
       ],
       "listeningNotes": [],
-      "unverified": [],
       "sourceIds": [
         "sony-ishii",
         "japanvibe-ishii"
@@ -2495,7 +2453,6 @@
         "By the second half of the 1990s, The Prodigy had moved from the early Breakbeat Hardcore sound heard in “Charly” toward recordings incorporating rock-oriented vocals and distorted electronic sounds. “Firestarter” was released in March 1996 and reached number one in Britain that month. This development demonstrates how British rave artists expanded into the mainstream rock and pop markets."
       ],
       "listeningNotes": [],
-      "unverified": [],
       "sourceIds": [
         "S19"
       ],
@@ -2531,12 +2488,11 @@
       },
       "narration": [
         "In June 1996, Tom Jenkinson released *Feed Me Weird Things* under the name Squarepusher. It was originally released through Rephlex Records, co-founded by Aphex Twin. The album combined complex rhythms derived from Jungle with jazz, fusion, and Jenkinson's own bass playing. In 1997, he released *Hard Normal Daddy* through Warp.",
-        "Such music is sometimes described as Drill 'n' Bass. The development of Jungle and Drum and Bass themselves must be distinguished from the application of their production techniques by IDM artists."
+        "Such music is sometimes described as Drill 'n' Bass. The development of Jungle and Drum and Bass themselves is distinct from the application of their production techniques by IDM artists."
       ],
       "listeningNotes": [
         "The original breakbeats are cut into fine fragments, with rhythms changing over very short intervals."
       ],
-      "unverified": [],
       "sourceIds": [
         "bandcamp-squarepusher"
       ]
@@ -2574,7 +2530,7 @@
         }
       ],
       "narration": [
-        "The development of Jungle and Drum and Bass themselves must be distinguished from the application of their production techniques by IDM artists."
+        "The development of Jungle and Drum and Bass themselves is distinct from the application of their production techniques by IDM artists."
       ],
       "sourceIds": [
         "cambridge-jungle",
@@ -2611,10 +2567,9 @@
         "artwork": null
       },
       "narration": [
-        "In Sweden, Adam Beyer, Cari Lekebusch, Joel Mull, and others were active. Drumcode, established by Beyer in 1996, became a major label for percussion-driven techno. The regional developments in the United Kingdom, Germany, and Sweden should not be presented as a single style with only one birthplace."
+        "In Sweden, Adam Beyer, Cari Lekebusch, Joel Mull, and others were active. Drumcode, established by Beyer in 1996, became a major label for percussion-driven techno. The regional developments in the United Kingdom, Germany, and Sweden did not form a single style with only one birthplace."
       ],
       "listeningNotes": [],
-      "unverified": [],
       "sourceIds": [
         "triplevision-beyer"
       ]
@@ -2649,10 +2604,9 @@
       },
       "narration": [
         "The activities of Takkyu Ishino and Denki Groove, along with Fumiya Tanaka's DJ work and label activities, also contributed to the development of domestic club culture. By the 1990s, Japan was not merely a source of electronic instruments and electronic pop, but also a region producing and internationally distributing techno recordings.",
-        "Denki Groove incorporated club music techniques into Japanese popular music. \"Shangri-La,\" released in March 1997, illustrates the commercial spread of those techniques. The recording itself, however, is not presented as a representative work of narrowly defined Detroit-derived techno."
+        "Denki Groove incorporated club music techniques into Japanese popular music. \"Shangri-La,\" released in March 1997, illustrates the commercial spread of those techniques. The recording itself, however, is not Detroit-derived techno in the narrow sense."
       ],
       "listeningNotes": [],
-      "unverified": [],
       "sourceIds": [
         "sony-ishii",
         "japanvibe-ishii"
@@ -2697,13 +2651,12 @@
       },
       "narration": [
         "Daft Punk released their debut album Homework in January 1997. It reached album charts in fourteen countries and sold more than two million copies internationally within four years, according to the duo's official discography. “Around the World” was released as a single in April 1997 and reached number five in Britain.",
-        "The album brought house and techno production techniques to an international album-buying audience. French House, often associated with the term French Touch, also developed through producers and groups including Motorbass, Stardust and Cassius. Its use of disco and funk elements distinguished many of these recordings from the more rhythm-centered styles of techno discussed elsewhere in this presentation.",
-        "The history of French House should be understood as a related development, rather than as a later stage of Detroit Techno itself."
+        "The album brought house and techno production techniques to an international album-buying audience. French House, often associated with the term French Touch, also developed through producers and groups including Motorbass, Stardust and Cassius. Its use of disco and funk elements distinguished many of these recordings from the more rhythm-centered styles of techno.",
+        "The history of French House is a related development, rather than a later stage of Detroit Techno itself."
       ],
       "listeningNotes": [
         "Compare the repeated electronic bass and percussion of Da Funk with the disco-oriented bass, vocal repetition and layered arrangement of Around the World."
       ],
-      "unverified": [],
       "sourceIds": [
         "S15",
         "S13"
@@ -2741,7 +2694,6 @@
         "Laurent Garnier's 1997 recording \"Crispy Bacon,\" released through F Communications, illustrates how independent labels and producers were active across Europe. Internationally touring DJs who played records from different regions also played an important role in the circulation of music."
       ],
       "listeningNotes": [],
-      "unverified": [],
       "sourceIds": [
         "apple-garnier"
       ]
@@ -2778,7 +2730,6 @@
         "Minimal, Dub, and percussion-driven techno are not completely separate categories. Music passed from Detroit to Berlin and developed into multiple styles through the exchange between those cities."
       ],
       "listeningNotes": [],
-      "unverified": [],
       "sourceIds": [
         "beatportal-techno",
         "butler"
@@ -2845,7 +2796,6 @@
       "listeningNotes": [
         "The contrast between recurring rhythmic patterns and rapidly changing electronic textures."
       ],
-      "unverified": [],
       "sourceIds": [
         "S12"
       ],
@@ -2890,10 +2840,9 @@
       },
       "narration": [
         "The Chemical Brothers developed within the British club scene of the 1990s, combining electronic dance production with elements of hip-hop, psychedelic music and rock. Their single “Hey Boy Hey Girl” was released in May 1999 and reached number three in Britain in June. Its electronic rhythms and repeated synthesizer patterns illustrate the exchange between techno, house and the British electronic music associated with Big Beat.",
-        "These artists are included to explain the wider cultural and commercial circulation of club music. Their entire repertoires should not be classified as techno."
+        "These artists illustrate the wider cultural and commercial circulation of club music. Not all of their work is techno."
       ],
       "listeningNotes": [],
-      "unverified": [],
       "sourceIds": [
         "S20"
       ],
@@ -2940,9 +2889,6 @@
         "At the end of the 1990s, electronic club recordings from Germany continued to circulate internationally. Zombie Nation's “Kernkraft 400” was released in 1999 and reached number two in Britain in 2000. Its recognizable repeated synthesizer motif also became associated with spectator sports, demonstrating a further context in which club music could circulate outside dance venues."
       ],
       "listeningNotes": [],
-      "unverified": [
-        "Secondary sources associate the hit single of 2000 with the DJ Gius mix, which differs from the linked version. The mix behind the chart position has not been confirmed."
-      ],
       "sourceIds": [
         "S21",
         "S21b"
@@ -2992,23 +2938,22 @@
         "genre": [
           "Associated with early 2000s Hard Techno"
         ],
-        "youtubeUrl": null,
-        "artwork": null
+        "youtubeUrl": "https://www.youtube.com/watch?v=nGRpaeBX1fw",
+        "artwork": null,
+        "edition": "From Evolution",
+        "linkNote": "Supplied by WAS Word and Sound. ℗ 2003 CL-Recordings."
       },
       "narration": [
         "By the early 2000s, a style known as Schranz, associated with Chris Liebing and others, had become popular in Germany. It was characterized by dense percussion and hard-edged sounds. Hard Techno and Schranz developed scenes distinct from the Gabber scene described earlier, although there were overlapping characteristics in tempo and timbre.",
-        "Chris Liebing established CLR in 1999 and released the album *Evolution* in 2003. \"American Madness\" is presented as an example of hard-edged club techno of this period, rather than as the definitive representative work of Schranz itself."
+        "Chris Liebing established CLR in 1999 and released the album *Evolution* in 2003. \"American Madness\" is an example of the hard-edged club techno of this period, not of Schranz alone."
       ],
       "listeningNotes": [],
-      "unverified": [
-        "The only rights-holder upload found on YouTube is a remix by Alex Bau. No upload of the original version has been confirmed."
-      ],
       "sourceIds": [
         "beatport-american-madness"
       ]
     },
     {
-      "id": "ricardo-villalobos-easy-lee",
+      "id": "ricardo-villalobos-dexter",
       "type": "track",
       "chapter": 5,
       "heading": "Intersection of Minimal and Microhouse",
@@ -3024,25 +2969,26 @@
       ],
       "track": {
         "artist": "Ricardo Villalobos",
-        "title": "Easy Lee",
+        "title": "Dexter",
         "releaseYear": 2003,
         "label": "Playhouse",
         "genre": [
           "Intersection of Minimal and Microhouse"
         ],
-        "youtubeUrl": null,
-        "artwork": null
+        "youtubeUrl": "https://www.youtube.com/watch?v=04BohQTuHRI",
+        "artwork": null,
+        "edition": "From Alcachofa",
+        "linkNote": "Supplied by EAMS. ℗ 2016 Metrophon Music Spain."
       },
       "narration": [
-        "From the late 1990s into the 2000s, stripped-down styles were once again widely played in techno and house. Minimal Techno, Microhouse, and related styles developed through the work of labels such as Perlon, M_nus, and Kompakt.",
-        "The Minimal Techno formed in Detroit in the 1990s and the European Minimal movement of the 2000s, which included house and click-oriented electronic music, are related but should be distinguished."
+        "From the late 1990s into the 2000s, stripped-down styles were once again widely played in techno and house. Minimal Techno, Microhouse, and related styles developed through the work of labels such as Perlon, M_nus, and Kompakt. Ricardo Villalobos's \"Dexter\" appeared on *Alcachofa*, his debut album, released by Playhouse in 2003.",
+        "The Minimal Techno formed in Detroit in the 1990s and the European Minimal movement of the 2000s, which included house and click-oriented electronic music, are related but distinct."
       ],
       "listeningNotes": [],
-      "unverified": [
-        "No official YouTube page for this track has been found."
-      ],
       "sourceIds": [
-        "rbma-berlin-minimal"
+        "rbma-berlin-minimal",
+        "ra-dexter",
+        "wikipedia-alcachofa"
       ]
     },
     {
@@ -3149,10 +3095,12 @@
         "country": "Germany",
         "name": "National singles chart",
         "peak": 29,
+        "year": 2011,
         "weeksOnChart": 129,
         "sourceIds": [
           "S22",
-          "S23"
+          "S23",
+          "S22b"
         ]
       },
       "narration": [
@@ -3160,13 +3108,11 @@
         "This long chart presence represents a different form of commercial success from reaching number one. The club-oriented recordings associated with Berlin and the melodic, vocal-oriented music that reached wider audiences coexisted during the same period."
       ],
       "listeningNotes": [],
-      "unverified": [
-        "The German chart archive refused an automated check. Only a secondary source was found for the peak of No. 29, and the year of the peak has not been confirmed."
-      ],
       "sourceIds": [
         "S22",
         "S23",
-        "S23b"
+        "S23b",
+        "S22b"
       ],
       "trackNumber": 47
     },
@@ -3201,18 +3147,17 @@
         "Ostgut Ton, the record label associated with Berghain, released works by Ben Klock, Marcel Dettmann, Len Faki, and others. Klock's \"Subzero\" was released on the label in 2009."
       ],
       "listeningNotes": [],
-      "unverified": [],
       "sourceIds": [
         "rbma-berlin-minimal",
         "goethe-timeline"
       ]
     },
     {
-      "id": "blawan-why-they-hide",
+      "id": "blawan-bohla",
       "type": "track",
       "chapter": 6,
       "heading": "New British Techno (connections with bass music)",
-      "year": 2012,
+      "year": 2011,
       "trackNumber": 49,
       "location": {
         "city": null,
@@ -3224,26 +3169,29 @@
       ],
       "track": {
         "artist": "Blawan",
-        "title": "Why They Hide Their Bodies Under My Garage?",
-        "releaseYear": 2012,
-        "label": "Hinge Finger",
+        "title": "Bohla",
+        "releaseYear": 2011,
+        "label": "R&S",
         "genre": [
           "New British Techno (connections with bass music)"
         ],
-        "youtubeUrl": null,
-        "artwork": null
+        "youtubeUrl": "https://www.youtube.com/watch?v=1EVqmSU0xR0",
+        "artwork": null,
+        "releaseDate": "2011-03",
+        "linkNote": "Uploaded to R&S Records' channel."
       },
       "narration": [
-        "During the 2010s, artists associated with British Dubstep and bass music scenes also began producing techno. The work of Blawan, Joy Orbison, Boddika, and others illustrates how Britain's longstanding interest in bass and rhythm, dating back to the 1990s, once again intersected with techno.",
-        "Hard-edged, industrial techno was also produced during the same period. This should not be described as a style first invented in the 2010s. There were precedents in 1990s Birmingham and elsewhere."
+        "During the 2010s, artists associated with British Dubstep and bass music scenes also began producing techno. The work of Blawan, Joy Orbison, Boddika, and others illustrates how Britain's longstanding interest in bass and rhythm, dating back to the 1990s, once again intersected with techno. Blawan's \"Bohla,\" released by R&S in March 2011, sets an acid line from the TB-303 against a heavy kick drum.",
+        "Hard-edged, industrial techno was also produced during the same period. The style was not new to the 2010s. There were precedents in 1990s Birmingham and elsewhere."
       ],
-      "listeningNotes": [],
-      "unverified": [
-        "No official YouTube page for this track has been found."
+      "listeningNotes": [
+        "The slow, low acid line as a counterpoint to the weight of the kick drum."
       ],
       "sourceIds": [
         "beatportal-techno",
-        "sos-surgeon"
+        "sos-surgeon",
+        "ra-bohla",
+        "fact-bohla"
       ]
     },
     {
@@ -3279,7 +3227,6 @@
         "In 2018, the electronic dance music retailer Beatport introduced a separate sales category called Melodic House & Techno. This was not the year the style was invented, but a documented event showing that the classification had gained recognition in the music market."
       ],
       "listeningNotes": [],
-      "unverified": [],
       "sourceIds": [
         "mixmag-melodic",
         "beatport-melodic"
@@ -3334,7 +3281,6 @@
         "The historical assessment of this period is not yet settled. There is not yet sufficient evidence to declare a definitive founding year for any particular musical style or to identify the most popular style worldwide."
       ],
       "listeningNotes": [],
-      "unverified": [],
       "sourceIds": [
         "beatport-untergang"
       ]
@@ -3550,7 +3496,8 @@
             "dhs-demf",
             "beatportal-techno",
             "lsbu-gabber",
-            "redbull-techno"
+            "redbull-techno",
+            "vice-forgemasters"
           ]
         },
         {
@@ -3580,7 +3527,10 @@
             "sony-ishii",
             "japanvibe-ishii",
             "apple-garnier",
-            "sos-surgeon"
+            "sos-surgeon",
+            "ra-minimal-nation",
+            "wikipedia-minimal-nation",
+            "ra-surgeon-ep"
           ]
         }
       ]
@@ -3597,7 +3547,9 @@
             "bandcamp-squarepusher",
             "triplevision-beyer",
             "beatport-american-madness",
-            "rbma-berlin-minimal"
+            "rbma-berlin-minimal",
+            "ra-dexter",
+            "wikipedia-alcachofa"
           ]
         },
         {
@@ -3607,7 +3559,9 @@
             "beatport-melodic",
             "mixmag-melodic",
             "conversation-streaming",
-            "unesco-berlin"
+            "unesco-berlin",
+            "ra-bohla",
+            "fact-bohla"
           ]
         }
       ]
@@ -3640,7 +3594,8 @@
             "S20",
             "S21",
             "S22",
-            "S23"
+            "S23",
+            "S22b"
           ]
         },
         {
@@ -3659,12 +3614,6 @@
           ]
         }
       ]
-    },
-    {
-      "id": "verification-status",
-      "type": "verification",
-      "chapter": 7,
-      "heading": "Unverified links and release information"
     }
   ]
 }

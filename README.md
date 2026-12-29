@@ -25,9 +25,10 @@ Navigate with the on-screen buttons, Left / Right, PageUp / PageDown, Home / End
 | `docs/techno-history-video-script.en.md` | Source script |
 | `docs/script-mapping.md` | Generated map from script paragraphs, and from examples C01–C15, to slides |
 | `docs/commercial-expansion-verification.md` | What was checked for each claim about examples C01–C15 |
+| `docs/research-status.md` | Internal record of link checks, resolved points, and open questions |
 | `public/data/slides.json` | Chapters, map places, the style timeline, and all slides |
-| `public/data/ja.json` | Japanese text for the entries in both files |
-| `public/data/sources.json` | References and their verification status |
+| `public/data/ja.json` | Japanese text for `slides.json` |
+| `public/data/sources.json` | References |
 | `public/data/geo.json` | Coastlines and lakes from Natural Earth (public domain) |
 | `src/types.ts` | The data model for these files |
 
@@ -39,7 +40,7 @@ Edit `public/data/slides.json`. Paragraphs are plain text; `*asterisks*` mark it
 
 ### Languages
 
-`slides.json` and `sources.json` hold the facts and the English text. `public/data/ja.json` replaces only text, by entry ID and in the same shape, so years, links, and chart results exist once. `terms` translates place and chart names, which recur throughout. Text without a translation appears in English. Interface wording is in `src/i18n.ts`.
+`slides.json` holds the facts and the English text. `public/data/ja.json` replaces only text, by entry ID and in the same shape, so years, links, and chart results exist once. `terms` translates place and chart names, which recur throughout. Text without a translation appears in English. Interface wording is in `src/i18n.ts`.
 
 If you change or add English text, update `ja.json` as well. `npm test` fails if a text has no Japanese entry, or if a translated paragraph differs from the English one in its years or quoted titles.
 
@@ -53,13 +54,13 @@ The language comes from `?lang=ja` or `?lang=en` in the address, then from the r
 
 ### Track links
 
-Set `track.youtubeUrl` to a URL of the form `https://www.youtube.com/watch?v=…`, and `track.linkNote` to its supplier and edition. Use only uploads from the artist, label, or rights holder, and check that the work and edition match. For YouTube's auto-generated "Topic" uploads, the description names the supplier and the ℗ owner. If nothing suitable exists, use `null` and give the reason in `unverified`; the button then reads "Track link unverified".
+Set `track.youtubeUrl` to a URL of the form `https://www.youtube.com/watch?v=…`, and `track.linkNote` to its supplier and edition. Use only uploads from the artist, label, or rights holder, and check that the work and edition match. For YouTube's auto-generated "Topic" uploads, the description names the supplier and the ℗ owner. A reissue, remaster, or compilation is acceptable if it contains the same recording; name a different mix in `track.edition`. Check that it plays in Japan, because an indexed page may be blocked or reserved for Premium members. A track with `null` shows a map and no link.
 
 Each linked track also has an embedded YouTube player, built from the same URL. Check that the owner allows embedding. The player loads from YouTube (`youtube-nocookie.com`) when its slide opens, never autoplays, and is removed when you leave the slide. Some videos are blocked in some countries.
 
 ### Chart results
 
-A track's optional `chart` object holds its result on one national singles chart. `chart.year` is the year of the peak, not of the release; leave it out if it is unconfirmed. Each ID in `chart.sourceIds` must also be in the slide's `sourceIds`. The `commercial-milestones` slide collects these results automatically. Its `others` list is for awards and album sales. To mark peaks on a style timeline, list the slide IDs in `chartPeaks`.
+A track's optional `chart` object holds its result on one national singles chart. `chart.year` is the year of the peak, not of the release; it is required. Each ID in `chart.sourceIds` must also be in the slide's `sourceIds`. The `commercial-milestones` slide collects these results automatically. Its `others` list is for awards and album sales. To mark peaks on a style timeline, list the slide IDs in `chartPeaks`.
 
 ### Illustrations
 
@@ -67,7 +68,9 @@ Track slides without a player show a locator map in place of record artwork. To 
 
 ### Sources and rights
 
-In `sources.json`, `status` is `verified` for online sources used to check the script's statements, and `candidate` for books and pages whose content has not been checked. `linkCheck` records whether the page responded on the `checkedOn` date; `blocked` means that the site refused an automated request or the connection could not be verified.
+`sources.json` holds citations only. A source with a `null` URL is cited without a link.
+
+The presentation shows no verification status, warnings, or editorial notes, and the tests check this in both languages. Record research findings and open questions in `docs/research-status.md`. If a nonessential detail cannot be supported, leave it out.
 
 No audio files are included; music plays only through YouTube's player. You are responsible for confirming usage rights before publishing audio, artwork, or photographs.
 
@@ -82,11 +85,6 @@ npm run test:coverage
 npm run test:e2e                  # navigation and layout at 1920×1080, 1280×720, and 390×844
 ```
 
-## Remaining verification
+## Open research questions
 
-The last slide of the presentation lists every open point about track links and releases. In addition:
-
-- The relevant pages of the core reading have not been checked.
-- Sources marked `blocked` need to be opened by hand. They include both German chart pages, for U96 and for Paul & Fritz Kalkbrenner.
-- Beatport's 2018 announcement of Melodic House & Techno is no longer online. A Mixmag report was added in its place.
-- Slides cite sources by subject. Except for the claims in `docs/commercial-expansion-verification.md`, individual statements have not been checked again against each source.
+See `docs/research-status.md`.

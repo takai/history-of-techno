@@ -16,7 +16,7 @@ describe('source script coverage', () => {
   const sections = parseScript(script);
 
   it('finds the opening, closing and all numbered sections', () => {
-    expect(sections).toHaveLength(37);
+    expect(sections).toHaveLength(36);
     expect(sections.every((s) => s.paragraphs.length > 0)).toBe(true);
   });
 
@@ -63,7 +63,7 @@ describe('works', () => {
     for (const t of main.filter((x) => x.exampleId)) {
       expect(t.chart, t.id).toBeDefined();
       expect(t.track.releaseYear, t.id).toBe(t.year);
-      if (t.chart!.year) expect(t.chart!.year, t.id).toBeGreaterThanOrEqual(t.year);
+      expect(t.chart!.year, t.id).toBeGreaterThanOrEqual(t.year);
     }
     expect(main.filter((t) => t.chart && !t.exampleId).map((t) => t.id)).toEqual(['inner-city-big-fun']);
   });
@@ -76,9 +76,7 @@ describe('works', () => {
     expect(names).toEqual(['Parliament', 'Kraftwerk', 'Yellow Magic Orchestra', 'Phuture']);
   });
 
-  it('states why a track has no link', () => {
-    for (const t of tracks.filter((x) => !x.track.youtubeUrl)) expect(t.unverified.length, t.id).toBeGreaterThan(0);
-  });
+  it('links every track', () => expect(tracks.filter((t) => !t.track.youtubeUrl).map((t) => t.id)).toEqual([]));
 
   it('gives every track link a valid URL and a provenance note', () => {
     const links = [...tracks.map((t) => t.track), ...comparisons.flatMap((c) => c.items).flatMap((i) => ('artist' in i ? [i] : []))].filter((l) => l.youtubeUrl);
@@ -151,6 +149,11 @@ describe('timelines', () => {
 });
 
 describe('sources', () => {
+  it('publishes citations only, without research status', () => {
+    expect(Object.keys(sourceFile)).toEqual(['sources']);
+    expect([...new Set(sourceFile.sources.flatMap((s) => Object.keys(s)))].sort()).toEqual(['id', 'name', 'type', 'url']);
+  });
+
   it('carries every URL listed in the script', () => {
     const urls = new Set(sourceFile.sources.map((s) => s.url));
     const listed = [...script.matchAll(/\]\((https?:\/\/[^)]+)\)/g)].map((m) => m[1]!);

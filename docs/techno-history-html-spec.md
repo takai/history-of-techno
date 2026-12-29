@@ -19,7 +19,7 @@ The script contains:
 - Full narration
 - Visual directions and listening notes
 - A timeline of the emergence of subgenres
-- References, sources, and outstanding verification items
+- References and sources
 
 If this file cannot be found, ask the user to provide it rather than inventing content and proceeding with the implementation.
 
@@ -29,7 +29,7 @@ Do not replace the narration with captions or short introductions. **Include the
 
 Long paragraphs may be divided across multiple slides, provided that their historical content is preserved. Explanations common to several tracks may appear on comparison slides or adjacent explanatory slides. Do not present production directions or outstanding verification items as historical facts in the main text.
 
-Treat outstanding verification items in the source as research tasks. Mark them as unverified if they cannot be resolved. Specify the relevant edition whenever it is necessary to distinguish an original release, reissue, or remix.
+Treat outstanding verification items in the source as research tasks. Record them in `docs/research-status.md`; never show verification status, warnings, or editorial notes in the presentation. Omit a nonessential detail that cannot be supported, and do not present an unsupported claim as fact. Reliable secondary sources are acceptable. Specify the relevant edition whenever it is necessary to distinguish an original release, reissue, or remix.
 
 ### 2.2 Editorial principles
 
@@ -142,7 +142,7 @@ Keep the timeline of style formation separate from commercial milestones. The mi
 
 ### 5.7 References
 
-Organize references and sources from the script by chapter. Link to online sources. For books, include author, title, and publication year. Distinguish verified materials from candidates for further verification.
+Organize references and sources from the script by chapter. Link to online sources. For books, include author, title, and publication year. Do not display verification status.
 
 ## 6. Screen specifications
 
@@ -193,7 +193,7 @@ Use YouTube as the reference destination for recorded music.
 - Store the URL of an official public page from the artist, record label, or rights holder for each track.
 - Provide a button that opens the external track page. Also embed the page's YouTube player, without autoplay, when the owner allows embedding. Do not download, extract, cache, convert, or redistribute the music.
 - Register an official page URL only when the correct work and edition have been verified. Do not invent URLs or video IDs.
-- If a URL cannot be verified, disable the button and display "Track link unverified." The explanatory text must remain accessible.
+- Official reissues, remasters, and compilations are acceptable if they contain the relevant recording. Distinguish different recordings and remixes. A track without a link shows a map and no link control.
 - Verify official links using page metadata such as the work's title, provider, and publisher.
 - Offer optional local audio playback only if the user separately provides audio that they are authorized to use. Initially, there are no audio files.
 - The user is responsible for confirming usage rights and publication conditions. Do not assume that a short playback duration eliminates licensing requirements.
@@ -281,7 +281,7 @@ The following is an example and may be extended as needed.
 }
 ```
 
-Charted tracks have an optional `chart` object. `year` is the year of the peak and is omitted if unconfirmed. `weeksOnChart` and `weeksAtNumberOne` are separate optional fields.
+Charted tracks have an optional `chart` object. `year` is the year of the peak. `weeksOnChart` and `weeksAtNumberOne` are separate optional fields.
 
 ```json
 {
@@ -295,7 +295,7 @@ Charted tracks have an optional `chart` object. `year` is the year of the peak a
 }
 ```
 
-This JSON illustrates the structure. The actual narration must preserve the full relevant passage from the source script. Record each source's ID, name, URL, type, and verification status in sources.json.
+This JSON illustrates the structure. The actual narration must preserve the full relevant passage from the source script. Record each source's ID, name, URL, and type in sources.json.
 
 Validate that displayed URLs use permitted HTTP(S) schemes. Use safe attributes when opening external links in new tabs. Do not interpret arbitrary content as HTML or executable scripts when inserting it into the DOM.
 
@@ -353,7 +353,7 @@ Include the following in README:
 - How to replace official track-page links and illustrations
 - How to verify sources and usage rights
 - How to run tests
-- Remaining verification items
+- Where the open research questions are recorded
 
 The final deliverable must be a complete, runnable HTML presentation. Do not stop after implementing a few sample screens. Populate every chapter and track, and verify the presentation as a whole.
 

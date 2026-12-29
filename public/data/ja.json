@@ -2,7 +2,7 @@
   "terms": {
     "United States": "アメリカ", "United Kingdom": "英国", "Germany": "ドイツ", "France": "フランス", "Belgium": "ベルギー", "Netherlands": "オランダ", "Sweden": "スウェーデン", "Canada": "カナダ", "Japan": "日本",
     "Belgium and Netherlands": "ベルギー・オランダ", "Detroit": "デトロイト", "Belleville": "ベルヴィル", "Windsor": "ウィンザー", "Chicago": "シカゴ", "New York": "ニューヨーク", "Philadelphia": "フィラデルフィア",
-    "Yorkshire": "ヨークシャー", "Bradford": "ブラッドフォード", "Leeds": "リーズ", "Manchester": "マンチェスター", "Birmingham": "バーミンガム", "London": "ロンドン", "Essex": "エセックス", "Ghent": "ゲント",
+    "Yorkshire": "ヨークシャー", "Sheffield": "シェフィールド", "Leeds": "リーズ", "Manchester": "マンチェスター", "Birmingham": "バーミンガム", "London": "ロンドン", "Essex": "エセックス", "Ghent": "ゲント",
     "Rotterdam": "ロッテルダム", "Frankfurt": "フランクフルト", "Berlin": "ベルリン", "Munich": "ミュンヘン", "Paris": "パリ", "Paris area": "パリ周辺", "Ibiza": "イビサ島", "Tokyo": "東京",
     "International scene centered on Europe": "欧州を中心とする国際的シーン",
     "Official Singles Chart": "Official Singles Chart", "National singles chart": "全国シングルチャート"
@@ -38,14 +38,6 @@
     "melodic": { "name": "Melodic House & Techno", "period": "2000年代末〜2010年代", "regions": "欧州中心" },
     "recent-hard": { "name": "Hard Technoの近年の展開", "period": "2010年代末〜2020年代", "regions": "国際的" }
   },
-  "sources": {
-    "reynolds": { "note": "版によって題名や本文が異なる。" },
-    "shuker": { "note": "元の台本に版と出版年の記載がない。" },
-    "wikipedia-ai": { "note": "アーティスト名義と収録曲を確認するため、制作時に追加した。" },
-    "bandcamp-hab": { "note": "掲載されている日付は再発盤のもの。初出は1995年。" },
-    "beatport-melodic": { "note": "2026-12-29の確認時、ページは「見つからない」と応答した。" },
-    "mixmag-melodic": { "note": "閲覧できないBeatportのページに代わるものとして、制作時に追加した。" }
-  },
   "slides": {
     "title": { "heading": "テクノの世界史", "subtitle": "デトロイトから世界へ", "period": "1980年代から2020年代まで" },
     "what-is-techno": { "heading": "テクノの定義と範囲", "narration": [
@@ -63,7 +55,7 @@
       { "role": "電子音楽", "characteristic": "規則的な電子音と機械的な美学", "linkNote": "Parlophone UK提供。『The Man-Machine』の2009年リマスター。" },
       { "role": "電子ポップ", "characteristic": "日本の電子ポップ。1978年の日本盤アルバムに収録", "linkNote": "ソニー・ミュージックダイレクト提供。℗ 1978 Alfa Music。Bob Ludwigによる2018年リマスター。日本では再生できない。" },
       { "role": "Detroit Techno", "characteristic": "電子楽器による制作と、未来や技術という題材" } ],
-      "narration": [ "これらをテクノの最初の曲とはしない。影響を理解するための比較である。" ] },
+      "narration": [ "これらはテクノの最初の曲ではなく、テクノに影響を与えた音楽である。" ] },
     "electronic-instruments": { "heading": "電子楽器の普及", "place": "日本", "figure": { "items": [ { "label": "1980年", "value": "Roland TR-808", "note": "ドラムマシン" }, { "label": "1981年", "value": "Roland TB-303", "note": "ベースライン用シンセサイザー" }, { "label": "1983年", "value": "Roland TR-909", "note": "ドラムマシン" } ] }, "narration": [
       "1980年代前半には日本製の電子楽器が普及しつつあった。ローランドのTR-808は1980年、TB-303は1981年、TR-909は1983年に発売された。ドラムの反復やベースラインを機械に記憶させることができ、演奏者を多数必要とせずに楽曲を構成できた。これらの楽器はテクノだけでなく、エレクトロやハウスなどでも広く用いられた。" ] },
     "cybotron-clear": { "heading": "Electro（テクノの形成期）", "track": { "linkNote": "Universal Music Group提供。℗ 1983 Fantasy Records。" }, "narration": [
@@ -84,10 +76,9 @@
     "british-rave-culture": { "heading": "英国のレイヴ文化", "place": "英国", "narration": [
       "1980年代末、英国ではシカゴのハウスやデトロイトのテクノがクラブや大規模なダンスパーティーで演奏された。マンチェスターのHaçienda、ロンドンのクラブや野外レイヴはその流通の場となった。イビサ島で発展した国際的なクラブ文化も英国のアシッドハウスの展開に関わった。",
       "英国のプロデューサーは輸入された音楽に、自国のサウンドシステム文化やヒップホップ、レゲエの低音表現を組み合わせた。" ] },
-    "unique-3-the-theme": { "heading": "Bleep & Bass", "track": { "edition": "レーベルは1989年盤のもの。初出は1988年" }, "narration": [
-      "ヨークシャーではUnique 3らが活動した。Unique 3は1988年に「The Theme」を発表し、1989年にはChill／10 Records盤も発売された。短い電子音と重低音を特徴とするこのシーンの様式は、ブリープテクノ、あるいはBleep & Bassと呼ばれるようになった。" ],
-      "listeningNotes": [ "単純な電子音の反復に対し、独立した低音が大きな役割を果たすこと。" ],
-      "unverified": [ "1988年の初出盤のレーベルと形態は確認できていない。", "YouTubeには2022年に提供された「Original Chill Mix」があるが、1988年盤や1989年盤との関係は確認できていない。" ] },
+    "forgemasters-track-with-no-name": { "heading": "Bleep Techno", "track": { "linkNote": "Warp Records向けに提供。コンピレーション『Pioneers of the Hypnotic Groove』収録。" }, "narration": [
+      "ヨークシャーではUnique 3らが活動した。ブラッドフォードのUnique 3は1988年に「The Theme」を発表した。シェフィールドではRobert Gordon、Winston Hazel、Sean MaherがForgemasters名義で「Track With No Name」を制作し、この曲は1989年、Gordonが共同で設立したWarp Recordsの最初の作品として発売された。短い電子音と重低音を特徴とするこのシーンの様式は、ブリープテクノ、あるいはBleep & Bassと呼ばれるようになった。" ],
+      "listeningNotes": [ "単純な電子音の反復に対し、独立した低音が大きな役割を果たすこと。" ] },
     "berlin-wall-and-tresor": { "heading": "ベルリンの壁の開放", "place": "ドイツ・ベルリン", "figure": { "items": [ { "label": "1989年", "value": "ベルリンの壁が開放", "note": "同年に第1回Love Parade" }, { "label": "1990年", "value": "東西ドイツの統一" } ] }, "narration": [
       "1989年11月、ベルリンの壁が開放された。後にテクノ文化の重要な拠点となるLove Paradeも同じ年に始まっていた。1990年に東西ドイツが統一される過程で、ベルリンでは使われなくなった建物などにクラブや文化活動の場が設けられた。" ] },
     "808-state-pacific-state": { "heading": "Acid House、初期の英国電子ダンスミュージック", "track": { "edition": "英国のヒットシングル盤", "linkNote": "12インチ版、Universal Music Group提供。℗ ZTT Records。" }, "narration": [
@@ -106,10 +97,9 @@
       "テクノがヨーロッパへ広まった頃、デトロイトでも新しい世代の活動が始まった。Carl Craig、Kenny Larkin、Stacey Pullenらはそれぞれ独自の作品を発表した。Mike BanksとJeff Millsを中心とするUnderground ResistanceにはRobert Hoodらが加わった。既存の音楽産業に依存しない独立した制作・流通も、このシーンの重要な特徴だった。",
       "デトロイトの対岸にあるカナダのウィンザーでは、Richie HawtinとJohn Acquavivaが1990年にPlus 8を設立した。" ] },
     "chapter-3": { "heading": "デトロイトとベルリン、レイヴの拡大", "period": "1991–1992年" },
-    "underground-resistance-the-final-frontier": { "heading": "Detroit Techno第二世代", "narration": [
-      "Underground Resistanceは1991年に「The Final Frontier」を発表した。その作品には電子的なリズムと反復に加え、未来、宇宙、社会的な主題が取り入れられた。この集団から発展した作品には、激しいテクノだけでなく、ジャズやソウルの影響を持つ音楽もある。",
-      "Carl Craigも1991年にPlanet Eを設立し、デトロイトのテクノを多様な方向へ発展させた。" ],
-      "unverified": [ "二次資料では発売年が1991年または1992年とされている。表示の年は元の台本に従った。", "オリジナル版の公式アップロードは見つかっていない。" ] },
+    "underground-resistance-entering-quadrant-five": { "heading": "Detroit Techno第二世代", "track": { "edition": "EP『The Final Frontier』収録", "linkNote": "Underground Resistanceのチャンネルによるアップロード。" }, "narration": [
+      "Underground Resistanceは1991年にEP『The Final Frontier』を発表し、「Entering Quadrant Five」はその2曲目に収録された。この集団の作品には電子的なリズムと反復に加え、未来、宇宙、社会的な主題が取り入れられた。そこから発展した作品には、激しいテクノだけでなく、ジャズやソウルの影響を持つ音楽もある。",
+      "Carl Craigも1991年にPlanet Eを設立し、デトロイトのテクノを多様な方向へ発展させた。" ] },
     "tresor-1991": { "heading": "Tresor", "place": "ドイツ・ベルリン", "figure": { "caption": "ベルリンのTresorから発売されたデトロイトの作品" }, "narration": [
       "Tresorは1991年にベルリンで開業し、Love Paradeと同じくテクノ文化の重要な拠点となった。クラブに加えてレコードレーベルを運営し、デトロイトのアーティストを欧州に紹介した。米国のプロデューサーとドイツのDJやレーベルの交流は、以後も続いた。" ] },
     "x-101-sonic-destroyer": { "heading": "デトロイトとベルリンの結びつき", "track": { "labelNote": "ドイツ・ベルリンを拠点とするレーベル", "linkNote": "WAS Word and Sound提供。『SubBerlin』収録、℗ 2012 Tresor Records。" }, "narration": [
@@ -119,8 +109,7 @@
     "the-prodigy-charly": { "heading": "Breakbeat Hardcoreと英国レイヴ", "track": { "linkNote": "The Prodigyのチャンネルの公式ビデオ。" }, "narration": [
       "英国の初期レイヴの音楽には、速いブレイクビーツ、サンプリングされた声、電子的なリフも取り入れられた。The Prodigyの「Charly」は1991年8月に発売され、同年に3位に達した。こうした作品は、英国のレイヴシーンが複数のリズムと様式を含んでいたことを示している。Breakbeat Hardcoreは四つ打ちのテクノの一種にとどまるものではなく、後にジャングルの発展に寄与した。" ] },
     "u96-das-boot": { "heading": "商業的なテクノと初期ユーロダンスの交差", "track": { "linkNote": "Kontor New Media提供。Universal Musicのライセンスによる2015年デジタル版。" }, "narration": [
-      "ドイツではプロジェクトU96が1991年12月に「Das Boot」を発表し、同名映画の主題を電子ダンスミュージックに編曲した。この作品は1992年、ドイツのシングルチャートで13週にわたり1位を維持した。発展しつつあったレイヴやテクノのシーンに結びつく音が、商業的に用いられた例である。" ],
-      "unverified": [ "ドイツのチャートのアーカイブは自動確認を拒否した。13週間の1位とPolydorからの発売については、二次資料しか見つかっていない。" ] },
+      "ドイツではプロジェクトU96が1991年12月に「Das Boot」を発表し、同名映画の主題を電子ダンスミュージックに編曲した。この作品は1992年、ドイツのシングルチャートで13週にわたり1位を維持した。発展しつつあったレイヴやテクノのシーンに結びつく音が、商業的に用いられた例である。" ] },
     "hardfloor-acperience-1": { "heading": "Acid Techno", "track": { "linkNote": "Daredo提供。Hardtrance Acperience EP収録、℗ 1992 Harthouse。" }, "narration": [
       "フランクフルトではSven VäthらがEye QやHarthouseを設立した。",
       "シカゴのアシッドハウスが欧州で受容され、テクノの反復構造と結びつくことでアシッドテクノが発展した。ドイツのHardfloorは複数のTB-303を使用した作品で知られ、1992年にHarthouseから「Acperience 1」を発表した。英国では1990年代にChris Liberatorらが別のアシッドテクノのシーンを形成した。" ],
@@ -129,25 +118,22 @@
       { "role": "Acid House、シカゴ", "characteristic": "TB-303による変化する音色" },
       { "role": "Acid Techno、ドイツ", "characteristic": "複数のTB-303とテクノの反復構造の組み合わせ" } ],
       "narration": [ "シカゴのアシッドハウスが欧州で受容され、テクノの反復構造と結びつくことでアシッドテクノが発展した。" ] },
-    "jam-and-spoon-stella": { "heading": "TechnoとTranceの交差", "track": { "labelNote": "ベルギー・ゲントを拠点とするレーベル" }, "narration": [
-      "1990年代初頭、ドイツを中心にトランスも形成された。Jam & Spoonは1992年に「Stella」を発表した。Jam & SpoonやDance 2 Trance、Energy 52の作品には、テクノやハウスに共通する規則的なリズムに、長い旋律や和音、段階的に音を重ねる構成が取り入れられている。" ],
-      "unverified": [ "YouTubeで見つかった権利者のアップロードは、後のアルバム版やリミックスである。1992年のR&S盤のアップロードは確認できていない。" ] },
+    "jam-and-spoon-stella": { "heading": "TechnoとTranceの交差", "track": { "edition": "EP『Tales from a Danceographic Ocean』収録", "linkNote": "Zebralution提供。℗ 1992 Allstar Music Productions。", "labelNote": "ベルギー・ゲントを拠点とするレーベル" }, "narration": [
+      "1990年代初頭、ドイツを中心にトランスも形成された。Jam & Spoonは1992年に「Stella」を発表した。Jam & SpoonやDance 2 Trance、Energy 52の作品には、テクノやハウスに共通する規則的なリズムに、長い旋律や和音、段階的に音を重ねる構成が取り入れられている。" ] },
     "rotterdam-termination-source-poing": { "heading": "Gabber", "track": { "linkNote": "Armada Music提供。℗ 1992。" }, "narration": [
       "1990年代初頭、オランダのロッテルダムではガバと呼ばれるハードコアのシーンが形成された。速いテンポと強く歪ませたキックドラムを特徴とする。Rotterdam Termination Sourceの1992年の作品「Poing」は、当時のオランダのハードコアが商業的にも広がったことを示している。",
-      "ハードコアは、その後に独自の音楽シーンとイベント産業を形成した。現在のハードテクノとは重なる要素があるが、同じジャンルとして扱わない。" ] },
-    "innerzone-orchestra-bug-in-the-bassbin": { "heading": "Techno、Jazz、Breakbeatの交差", "narration": [
+      "ハードコアは、その後に独自の音楽シーンとイベント産業を形成した。現在のハードテクノとは重なる要素があるが、両者は別のジャンルである。" ] },
+    "innerzone-orchestra-bug-in-the-bassbin": { "heading": "Techno、Jazz、Breakbeatの交差", "track": { "linkNote": "オリジナル・ミックス、!K7提供。Planet Eの20周年コンピレーション収録、℗ 2011 Planet E Communications。" }, "narration": [
       "英国のレイヴからは別の音楽様式が発展した。ブレイクビーツを用いるハードコア、レゲエやダブのサウンドシステム文化、ヒップホップなどの要素が組み合わされ、1990年代前半にジャングルが形成された。",
-      "デトロイトのCarl CraigがInnerzone Orchestra名義で1992年に発表した「Bug in the Bassbin」は、テクノと英国のジャングルの交流を示す作品である。英国のDJたちはこのレコードを速い回転で演奏し、1996年には英国のMo' Waxからも発売された。テクノとDrum and Bassが別々に発展しただけではなく、直接的な音楽の流通と交流があったことを示している。" ],
-      "unverified": [ "YouTubeで見つかった権利者のアップロードは、1999年のアルバム『Programmed』の「Bug in a Bassbin」である。1992年版のアップロードは確認できていない。" ] },
+      "デトロイトのCarl CraigがInnerzone Orchestra名義で1992年に発表した「Bug in the Bassbin」は、テクノと英国のジャングルの交流を示す作品である。英国のDJたちはこのレコードを速い回転で演奏し、1996年には英国のMo' Waxからも発売された。テクノとDrum and Bassが別々に発展しただけではなく、直接的な音楽の流通と交流があったことを示している。" ] },
     "aphex-twin-xtal": { "heading": "Ambient Techno", "track": { "edition": "『Artificial Intelligence』の原盤では、Aphex TwinはThe Dice Man名義で参加している", "linkNote": "R&S Records提供。『Selected Ambient Works 85–92』収録。" }, "narration": [
       "1990年代初頭、テクノやハウスの制作技法は、クラブで踊ることだけを目的としない電子音楽にも用いられるようになった。英国ではThe Orb、Aphex Twin、B12、The Black Dogらが活動し、アンビエントの音響と電子的なリズムを組み合わせた。",
       "1992年11月、Aphex Twinは『Selected Ambient Works 85–92』を発表した。同じ1992年、Warp Recordsは『Artificial Intelligence』というコンピレーションを発売した。このシリーズにはAphex TwinやAutechreら、当時の電子音楽シーンの作品が収録され、家庭で聴くための電子音楽の存在を印象づけた。" ] },
     "chapter-4": { "heading": "新しいジャンルと各地のシーン", "period": "1993–1995年" },
     "2-unlimited-no-limit": { "heading": "ユーロダンス、関連する商業的ダンスミュージック", "track": { "linkNote": "2 Unlimitedのチャンネルの公式ビデオ。Byte Recordsのクレジットあり。" }, "narration": [
       "ベルギーのプロデューサーとオランダの出演者による2 Unlimitedは、電子的なダンスのリズムに、ラップ、歌のリフレイン、短いシンセサイザーの音型を組み合わせた。「No Limit」は1993年1月に発売され、2月に英国で1位となった。独立したハードコアやテクノのシーンと並行して、欧州では商業的なダンスポップの市場が発展していた。ユーロダンスはレイヴの音楽と技法や聴衆を共有したが、デトロイト・テクノと同じものではない。" ] },
-    "energy-52-cafe-del-mar": { "heading": "Trance", "narration": [
-      "Energy 52は1993年にEye Qから「Café del Mar」を発表した。トランスは1990年代後半に国際的なジャンルへと発展した。また、インドのゴアを中心とする国際的なパーティー文化からGoa Tranceなども形成された。本作ではテクノとの分岐までを扱う。" ],
-      "unverified": [ "この作品には多数のミックスが存在する。1993年の初出盤に対応するミックスは、公式ページで確認できていない。" ] },
+    "energy-52-cafe-del-mar": { "heading": "Trance", "track": { "edition": "DJ Kid Paul Mix", "linkNote": "Energy 52のチャンネルの公式ビデオ。30周年リマスター。" }, "narration": [
+      "Energy 52は1993年にEye Qから「Café del Mar」を発表した。トランスは1990年代後半に国際的なジャンルへと発展した。また、インドのゴアを中心とする国際的なパーティー文化からGoa Tranceなども形成された。こうした展開を通じて、トランスはテクノから分岐した。" ] },
     "galaxy-2-galaxy-hi-tech-jazz": { "heading": "ジャズの影響を受けたDetroit Techno", "track": { "linkNote": "The Orchard提供。『A High Tech Jazz Compilation』収録、℗ 2005–2007 Underground Resistance。" }, "narration": [
       "1993年に発表されたGalaxy 2 Galaxyの「Hi-Tech Jazz」では、テクノのリズムとジャズの語法が結びついている。テクノの発展が速度や音色の硬さだけで説明できないことを示す例である。" ] },
     "basic-channel-phylyps-trak": { "heading": "Dub Techno", "track": { "linkNote": "The Orchard提供。℗ 1993 Basic Channel。" }, "narration": [
@@ -159,10 +145,9 @@
     "autechre-bike": { "heading": "IDM・Ambient Techno", "track": { "linkNote": "Warp Recordsによるアップロード。『Incunabula』収録。" }, "narration": [
       "1990年代前半から、IDM（Intelligent Dance Music）と呼ばれる作品群が認知されるようになった。ただしこれは多様な音楽家に付された名称であり、同一の音楽様式や、音楽としての優劣を示す名称ではない。初期のIDMはアンビエントテクノ、エレクトロなどと交わりながら発展した。" ] },
     "styles-1988-1994": { "heading": "同時期の展開、1988〜1993年" },
-    "robert-hood-minus": { "heading": "Minimal Techno", "track": { "labelNote": "ドイツ・ベルリンを拠点とするレーベル" }, "narration": [
-      "1994年、Robert Hoodは『Minimal Nation』や『Internal Empire』を発表した。必要な音の数を絞り、微細な変化とリズムによって構成するミニマルテクノの代表的な作品である。Daniel Bellらの同時期の活動もこの様式の成立に関わった。" ],
-      "listeningNotes": [ "音を増やして盛り上げることより、少ないリズム要素の配置や変化が構成上の役割を果たすこと。" ],
-      "unverified": [ "この曲の公式YouTubeページは見つかっていない。" ] },
+    "robert-hood-one-touch": { "heading": "Minimal Techno", "track": { "edition": "『Minimal Nation』収録", "linkNote": "EPM提供。2009年の再発盤、℗ M-Plant Music。" }, "narration": [
+      "1994年、Robert Hoodは、「One Touch」で始まる『Minimal Nation』と、『Internal Empire』を発表した。必要な音の数を絞り、微細な変化とリズムによって構成するミニマルテクノの代表的な作品である。Daniel Bellらの同時期の活動もこの様式の成立に関わった。" ],
+      "listeningNotes": [ "音を増やして盛り上げることより、少ないリズム要素の配置や変化が構成上の役割を果たすこと。" ] },
     "comparison-detroit-minimal": { "heading": "デトロイト・テクノとミニマルテクノ", "items": [
       { "role": "Detroit Techno", "characteristic": "電子的なリズムと、ピアノや弦楽器風の音の組み合わせ" },
       { "role": "Minimal Technoの形成期", "characteristic": "少数の音と反復するリズム" },
@@ -170,7 +155,7 @@
       "narration": [ "必要な音の数を絞り、微細な変化とリズムによって構成するミニマルテクノの代表的な作品である。" ] },
     "goldie-inner-city-life": { "heading": "Jungle・Drum and Bass", "track": { "linkNote": "London Recordsがアップロードした公式ビデオ。" }, "narration": [
       "従来のテクノで多用された等間隔のキックドラムとは異なり、ジャングルでは複雑なブレイクビーツと低音が中心となる。1990年代中盤にはDrum and Bassと呼ばれるシーンが発展し、Goldie、LTJ Bukem、Roni Sizeらが活躍した。1994年11月に発売されたGoldieの「Inner City Life」は、高速のリズムと歌唱、長い音響的な展開を組み合わせた作品である。",
-      "ジャングルとDrum and Bassの呼称には重なりがあり、単純な改名や一方向の分岐として説明しない。" ] },
+      "ジャングルとDrum and Bassの呼称には重なりがあり、両者の関係は単純な改名でも一方向の分岐でもない。" ] },
     "josh-wink-higher-state-of-consciousness": { "heading": "アシッドとブレイクビーツの交差", "track": { "edition": "Tweekin' Acid Funk mix", "linkNote": "Tweekin Acid Funk mix、Strictly Rhythm提供。℗ 1995。" }, "chart": { "note": "順位はシングル全体のもので、特定のミックスのものではない。" }, "narration": [
       "アメリカのプロデューサーは国際的なダンスミュージック市場に貢献し続けた。Josh Winkの「Higher State of Consciousness」は、アシッドハウスやアシッドテクノに結びつく変化する音色を、ブレイクビーツのリズムと組み合わせた。シングルは1995年3月に発売され、10月に英国で8位に達した。地下のクラブですでに定着していたアシッドの手法は、商業的に成功した作品にも現れるようになった。" ] },
     "underworld-born-slippy-nuxx": { "heading": "テクノとプログレッシブな電子ダンスミュージック", "track": { "edition": ".NUXXの音源。「Born Slippy」という別のインストゥルメンタル曲ではない", "linkNote": "Underworldのチャンネルの公式ビデオ。" }, "narration": [
@@ -179,13 +164,11 @@
       "1990年代中盤にはテクノの制作拠点はさらに拡大した。フランスではLaurent GarnierとÉric MorandがF Communicationsを設立し、フランス内外の電子音楽を紹介した。",
       "Laurent Garnierに代表されるフランスのテクノシーンと並行して、フランスのプロデューサーは、アメリカのハウス、デトロイト・テクノ、ディスコ、ファンクを取り入れたハウスを発展させた。パリではThomas BangalterとGuy-Manuel de Homem-ChristoがDaft Punkを結成した。その作品「Da Funk」は1995年5月にスコットランドのレーベルSomaから発売され、1997年に英国でトップ10に入った。",
       "前面に出た電子的な低音と、反復する器楽の音型は、この作品を当時のクラブミュージックに結びつけている。二人は主にFrench Houseと結びつけられるようになるが、Daft Punkの初期作品はテクノとハウスの密接な関係を示している。" ] },
-    "surgeon-magneze": { "heading": "Birmingham Techno", "track": { "linkNote": "IDOL提供。2014年リマスター、℗ Dynamic Tension Recordings。" }, "narration": [
-      "1990年代中盤、英国のバーミンガムではRegis、Female、Surgeonらが活動し、Downwardsなどのレーベルから作品を発表した。硬質な音色、反復する打楽器、工業的な音響を持つテクノは、後のインダストリアルテクノと連続する要素を持っていた。" ],
-      "unverified": [ "Downwardsの初出盤の発売年は、一次資料のディスコグラフィーと照合していない。" ] },
-    "afx-hangable-auto-bulb": { "heading": "Drill 'n' Bass", "track": { "edition": "初出は1995年。公式Bandcampページの日付は再発盤のもの" }, "narration": [
+    "surgeon-magneze": { "heading": "Birmingham Techno", "track": { "edition": "Surgeon EP収録", "linkNote": "IDOL提供。2014年リマスター、℗ Dynamic Tension Recordings。" }, "narration": [
+      "1990年代中盤、英国のバーミンガムではRegis、Female、Surgeonらが活動し、Downwardsなどのレーベルから作品を発表した。硬質な音色、反復する打楽器、工業的な音響を持つテクノは、後のインダストリアルテクノと連続する要素を持っていた。「Magneze」は、1994年にDownwardsから発売されたSurgeonのデビュー作、Surgeon EPに収録された。" ] },
+    "afx-hangable-auto-bulb": { "heading": "Drill 'n' Bass", "track": { "linkNote": "Warp Records向けに提供。2005年の再発盤収録。" }, "narration": [
       "ジャングルとDrum and Bassが発展する一方で、IDMの音楽家もそのリズムを取り入れ始めた。1995年10月、Aphex TwinはAFX名義で『Hangable Auto Bulb』を発表した。同じ頃、Luke VibertはPlug名義で作品を発表した。" ],
-      "listeningNotes": [ "元のブレイクビーツが細かく切り刻まれ、リズムが短い時間単位で変化すること。" ],
-      "unverified": [ "2005年の再発盤の他の曲には公式アップロードがあるが、表題曲のものは見つかっていない。" ] },
+      "listeningNotes": [ "元のブレイクビーツが細かく切り刻まれ、リズムが短い時間単位で変化すること。" ] },
     "ken-ishii-extra": { "heading": "日本のテクノ", "track": { "labelNote": "ベルギー・ゲントを拠点とするレーベル", "linkNote": "R&S Records提供。" }, "narration": [
       "日本でも1990年代には輸入レコード店、クラブ、レーベル、音楽雑誌を通じてテクノのシーンが発展した。ケン・イシイは1993年にR&Sから『Garden on the Palm』を発表し、1994年には日本のSublime Recordsから『Reference to Difference』を発売した。1995年の『Jelly Tones』とその収録曲「Extra」は、日本のテクノが国際的な音楽市場に参加した時期を示す作品である。" ] },
     "chapter-5": { "heading": "商業的な広がり、硬質なテクノ、ミニマル", "period": "1996–2003年" },
@@ -193,23 +176,23 @@
       "1990年代後半までに、The Prodigyは「Charly」に聴かれる初期のBreakbeat Hardcoreから、ロック的な歌唱や歪んだ電子音を取り入れた作品へと移行していた。「Firestarter」は1996年3月に発売され、同月に英国で1位となった。英国のレイヴ出身のアーティストが、主流のロックやポップの市場へ進出したことを示している。" ] },
     "squarepusher-theme-from-ernest-borgnine": { "heading": "Drill 'n' Bass・IDM", "track": { "linkNote": "Warp Records向けに提供。2021年再発盤。" }, "narration": [
       "1996年6月、Tom JenkinsonはSquarepusher名義で『Feed Me Weird Things』を発表した。初出はAphex Twinが共同で設立したRephlex Recordsである。ジャングル由来の複雑なリズムに、ジャズやフュージョン、本人のベース演奏が組み合わされた。翌1997年にはWarpから『Hard Normal Daddy』を発表した。",
-      "これらの音楽はDrill 'n' Bassと呼ばれることがある。ジャングルやDrum and Bass自体の発展と、IDMによるその制作技法の応用は区別する必要がある。" ],
+      "これらの音楽はDrill 'n' Bassと呼ばれることがある。ジャングルやDrum and Bass自体の発展と、IDMによるその制作技法の応用は、別の流れである。" ],
       "listeningNotes": [ "元のブレイクビーツが細かく切り刻まれ、リズムが短い時間単位で変化すること。" ] },
     "comparison-ambient-jungle-drill": { "heading": "Ambient Techno、Jungle / Drum and Bass、Drill 'n' Bass", "items": [
       { "role": "Ambient Techno", "characteristic": "アンビエントの音響と電子的なリズムの組み合わせ" },
       { "role": "Techno、Jazz、Breakbeat", "characteristic": "英国のDJが速い回転で演奏したデトロイトのレコード" },
       { "role": "Jungle・Drum and Bass", "characteristic": "高速のリズム、歌唱、長い音響的な展開" },
       { "role": "Drill 'n' Bass・IDM", "characteristic": "ジャングル由来の複雑なリズムと、ジャズ、フュージョン、ベース演奏" } ],
-      "narration": [ "ジャングルやDrum and Bass自体の発展と、IDMによるその制作技法の応用は区別する必要がある。" ] },
+      "narration": [ "ジャングルやDrum and Bass自体の発展と、IDMによるその制作技法の応用は、別の流れである。" ] },
     "adam-beyer-compressed": { "heading": "打楽器を中心とするテクノ", "track": { "edition": "EPのA1。原盤には曲名の記載なし", "linkNote": "Base79提供。『Selected Drumcode Works 96–00』収録、℗ Drumcode。" }, "narration": [
-      "スウェーデンではAdam Beyer、Cari Lekebusch、Joel Mullらが活動し、Beyerが1996年に設立したDrumcodeは打楽器を中心とするテクノの主要なレーベルとなった。英国、ドイツ、スウェーデンの地域的な流れを、単一の発祥地から生じた様式とは説明しない。" ] },
+      "スウェーデンではAdam Beyer、Cari Lekebusch、Joel Mullらが活動し、Beyerが1996年に設立したDrumcodeは打楽器を中心とするテクノの主要なレーベルとなった。英国、ドイツ、スウェーデンの地域的な流れは、単一の発祥地から生じた一つの様式ではない。" ] },
     "denki-groove-shangri-la": { "heading": "ポピュラー音楽とクラブミュージックの交差", "track": { "artist": "電気グルーヴ", "linkNote": "電気グルーヴ公式チャンネルのミュージックビデオ。" }, "narration": [
       "石野卓球や電気グルーヴの活動、Fumiya TanakaのDJ活動とレーベルなども国内のクラブカルチャーの展開に関わった。1990年代の日本は電子楽器や電子ポップの供給地であるだけでなく、テクノの作品を制作し、国際的に流通させる地域となった。",
-      "電気グルーヴはクラブミュージックの手法を日本のポピュラー音楽に取り入れた。1997年3月に発売された「Shangri-La」はその商業的な普及を示す例である。ただし、曲そのものを狭義のデトロイト系テクノの代表曲として扱うわけではない。" ] },
+      "電気グルーヴはクラブミュージックの手法を日本のポピュラー音楽に取り入れた。1997年3月に発売された「Shangri-La」はその商業的な普及を示す例である。ただし、曲そのものは狭義のデトロイト系テクノではない。" ] },
     "daft-punk-around-the-world": { "heading": "French House", "track": { "linkNote": "Daft Punkのチャンネルの公式音源。『Homework』収録版。" }, "narration": [
       "Daft Punkは1997年1月にデビューアルバム『Homework』を発表した。二人の公式ディスコグラフィーによれば、このアルバムは14か国でアルバムチャートに入り、4年以内に世界で200万枚以上を売り上げた。「Around the World」は1997年4月にシングルとして発売され、英国で5位に達した。",
-      "このアルバムは、ハウスとテクノの制作技法を世界のアルバム購買層に届けた。French Touchという呼称とも結びつくFrench Houseは、Motorbass、Stardust、Cassiusなどのプロデューサーやグループによっても発展した。その多くの作品は、ディスコやファンクの要素を用いる点で、本作の他の箇所で扱う、よりリズムを中心としたテクノの様式とは異なる。",
-      "French Houseの歴史は、デトロイト・テクノそのものの後の段階としてではなく、関連する展開として理解すべきである。" ],
+      "このアルバムは、ハウスとテクノの制作技法を世界のアルバム購買層に届けた。French Touchという呼称とも結びつくFrench Houseは、Motorbass、Stardust、Cassiusなどのプロデューサーやグループによっても発展した。その多くの作品は、ディスコやファンクの要素を用いる点で、よりリズムを中心としたテクノの様式とは異なる。",
+      "French Houseの歴史は、デトロイト・テクノそのものの後の段階としてではなく、関連する展開として位置づけられる。" ],
       "listeningNotes": [ "「Da Funk」の反復する電子的な低音と打楽器を、「Around the World」のディスコ的なベース、声の反復、音を重ねる編曲と比べること。" ] },
     "laurent-garnier-crispy-bacon": { "heading": "欧州のテクノ", "track": { "linkNote": "1997年のオリジナル版。F Communicationsによるアップロード。" }, "narration": [
       "Laurent Garnierが1997年にF Communicationsから発表した「Crispy Bacon」は、欧州で独自のレーベルやプロデューサーが活動していたことを示す作品である。国際的に活動するDJが各地のレコードを演奏することも、音楽の流通に重要な役割を果たした。" ] },
@@ -223,21 +206,18 @@
       "listeningNotes": [ "繰り返されるリズムの型と、急速に変化する電子的な質感との対比。" ] },
     "the-chemical-brothers-hey-boy-hey-girl": { "heading": "ビッグ・ビートと電子クラブミュージックの交差", "track": { "linkNote": "The Chemical BrothersのVevoチャンネルの公式ビデオ。" }, "narration": [
       "The Chemical Brothersは1990年代の英国のクラブシーンで活動を広げ、電子ダンスミュージックの制作に、ヒップホップ、サイケデリック音楽、ロックの要素を組み合わせた。シングル「Hey Boy Hey Girl」は1999年5月に発売され、6月に英国で3位に達した。その電子的なリズムと反復するシンセサイザーの音型は、テクノ、ハウス、そしてビッグ・ビートと結びつく英国の電子音楽の交流を示している。",
-      "これらのアーティストは、クラブミュージックのより広い文化的・商業的な流通を説明するために取り上げている。その作品すべてをテクノに分類すべきではない。" ] },
+      "これらのアーティストは、クラブミュージックのより広い文化的・商業的な流通を示している。その作品のすべてがテクノに属するわけではない。" ] },
     "zombie-nation-kernkraft-400": { "heading": "エレクトロとテクノの交差", "track": { "edition": "1999年のオリジナル版。後のシングルには他のミックスも収録", "linkNote": "アルバム『Leichenschmaus』収録の1999年版、IDOL提供。" }, "narration": [
-      "1990年代末にも、ドイツの電子的なクラブミュージックは国際的に流通し続けた。Zombie Nationの「Kernkraft 400」は1999年に発売され、2000年に英国で2位に達した。反復するシンセサイザーの印象的なモチーフはスポーツ観戦とも結びつき、クラブミュージックがダンスの場の外で流通し得るもう一つの文脈を示した。" ],
-      "unverified": [ "二次資料は、2000年のヒットシングルを、リンク先の版とは異なるDJ Giusのミックスと結びつけている。チャート順位がどのミックスによるものかは確認できていない。" ] },
+      "1990年代末にも、ドイツの電子的なクラブミュージックは国際的に流通し続けた。Zombie Nationの「Kernkraft 400」は1999年に発売され、2000年に英国で2位に達した。反復するシンセサイザーの印象的なモチーフはスポーツ観戦とも結びつき、クラブミュージックがダンスの場の外で流通し得るもう一つの文脈を示した。" ] },
     "trance-and-house-in-the-charts-2000": { "heading": "チャートに入ったトランスとFrench House", "place": "英国", "narration": [
       "1990年代後半には、トランスや関連する旋律的なダンスミュージックも一般のシングルチャートに入った。Robert Milesの「Children」は1996年に英国で2位に達した。1999年に発表されたDarudeの「Sandstorm」は、2000年に同国で3位に達した。これらの作品は、トランスと関連する様式が、電子ダンスミュージックの独立した分野として商業的に発展したことを示している。",
       "Daft Punkは「One More Time」でポップ市場への進出を続け、この曲は2000年に英国で2位に達した。" ] },
-    "chris-liebing-american-madness": { "heading": "2000年代初頭のHard Technoの周辺", "narration": [
+    "chris-liebing-american-madness": { "heading": "2000年代初頭のHard Technoの周辺", "track": { "edition": "『Evolution』収録", "linkNote": "WAS Word and Sound提供。℗ 2003 CL-Recordings。" }, "narration": [
       "2000年代初頭にかけてドイツではChris Liebingらと結びついたSchranzと呼ばれる音楽が普及した。密度の高い打楽器と硬い音を特徴とする。ハードテクノやSchranzは、先に紹介したガバとは異なるシーンを形成したが、速度や音色の面では重なる部分もあった。",
-      "Chris Liebingは1999年にCLRを設立し、2003年にはアルバム『Evolution』を発表した。「American Madness」はこの時期の硬質なクラブテクノを紹介する例とし、Schranzそのものの唯一の代表作と位置づけない。" ],
-      "unverified": [ "YouTubeで見つかった権利者のアップロードはAlex Bauによるリミックスのみである。オリジナル版のアップロードは確認できていない。" ] },
-    "ricardo-villalobos-easy-lee": { "heading": "Minimal・Microhouseとの交差", "narration": [
-      "1990年代末から2000年代にかけ、テクノやハウスでは再び音数を抑えたスタイルが広く演奏された。Perlon、M_nus、Kompaktなどのレーベルの活動を通じ、ミニマルテクノ、ミクロハウスなどが発展した。",
-      "1990年代にデトロイトで形成されたミニマルテクノと、2000年代のハウスやクリック系電子音楽を含む欧州のミニマルの流行は、関連するが区別して説明する。" ],
-      "unverified": [ "この曲の公式YouTubeページは見つかっていない。" ] },
+      "Chris Liebingは1999年にCLRを設立し、2003年にはアルバム『Evolution』を発表した。「American Madness」はこの時期の硬質なクラブテクノの一例であり、Schranzだけを代表する曲ではない。" ] },
+    "ricardo-villalobos-dexter": { "heading": "Minimal・Microhouseとの交差", "track": { "edition": "『Alcachofa』収録", "linkNote": "EAMS提供。℗ 2016 Metrophon Music Spain。" }, "narration": [
+      "1990年代末から2000年代にかけ、テクノやハウスでは再び音数を抑えたスタイルが広く演奏された。Perlon、M_nus、Kompaktなどのレーベルの活動を通じ、ミニマルテクノ、ミクロハウスなどが発展した。Ricardo Villalobosの「Dexter」は、2003年にPlayhouseから発売されたデビューアルバム『Alcachofa』に収録された。",
+      "1990年代にデトロイトで形成されたミニマルテクノと、2000年代のハウスやクリック系電子音楽を含む欧州のミニマルの流行は、関連するが区別して説明する。" ] },
     "digital-production": { "heading": "制作と流通のデジタル化", "place": "国際的", "narration": [
       "制作と流通のデジタル化も進んだ。音声編集、シーケンス、ミックスの作業をコンピューターで実行する制作環境が普及し、デジタルファイルによるDJプレイや楽曲配信も広がった。これらはテクノだけに起きた変化ではないが、反復や短い音の加工を用いる電子ダンスミュージックでも広く利用された。" ] },
     "chapter-6": { "heading": "ベルリンのクラブと現代のテクノ", "period": "2004–2024年" },
@@ -245,14 +225,12 @@
       "ベルリンでは1998年にOstgutが開業し、2004年にはBerghainが開業した。これらのクラブと、関連するレーベルOstgut Tonの活動を通じて、ベルリンは再び国際的なテクノの拠点となった。特定のジャンルだけを扱ったわけではなく、同時代にはミニマル、ハウス、実験的な音楽なども演奏されていた。" ] },
     "paul-and-fritz-kalkbrenner-sky-and-sand": { "heading": "メロディックな電子ダンスミュージック、ハウスとテクノの交差", "track": { "edition": "2008年の『Berlin Calling』サウンドトラック収録。チャート入りは後のシングル発売以降", "linkNote": "Paul Kalkbrennerのチャンネルの公式ビデオ。" }, "narration": [
       "ベルリンの電子音楽文化は、映画やポピュラー音楽の市場にも届いた。Paul Kalkbrennerは2008年公開の映画『Berlin Calling』に主演し、サウンドトラックを制作した。きょうだいのFritz Kalkbrennerが参加した「Sky and Sand」はこのサウンドトラックに収録され、その後ドイツのシングルチャートに129週にわたってとどまった。",
-      "この長期のチャートインは、1位の獲得とは異なる形の商業的成功である。ベルリンと結びつくクラブ向けの作品と、より広い聴衆に届いた、旋律と歌を中心とする音楽は、同じ時期に並存していた。" ],
-      "unverified": [ "ドイツのチャートのアーカイブは自動確認を拒否した。最高29位については二次資料しか見つかっておらず、最高位を記録した年は確認できていない。" ] },
+      "この長期のチャートインは、1位の獲得とは異なる形の商業的成功である。ベルリンと結びつくクラブ向けの作品と、より広い聴衆に届いた、旋律と歌を中心とする音楽は、同じ時期に並存していた。" ] },
     "ben-klock-subzero": { "heading": "Hypnotic・Club Techno", "track": { "linkNote": "Kontor New Media提供。Before One EP収録、℗ Ostgut。" }, "narration": [
       "Berghainと関連するレーベルOstgut TonからはBen Klock、Marcel Dettmann、Len Fakiらの作品が発売された。Klockの「Subzero」は2009年に同レーベルから発売された。" ] },
-    "blawan-why-they-hide": { "heading": "英国の新しいTechno（ベースミュージックとの接点）", "narration": [
-      "2010年代の英国では、ダブステップやベースミュージックのシーンに関わったアーティストもテクノを制作するようになった。Blawan、Joy Orbison、Boddikaらの活動は、1990年代以来の英国の低音とリズムに対する関心が、再びテクノと交わった例である。",
-      "同時期には硬質でインダストリアルなテクノも制作された。これを2010年代に初めて発明された音楽とは説明しない。1990年代のバーミンガムなどの作品に先行例がある。" ],
-      "unverified": [ "この曲の公式YouTubeページは見つかっていない。" ] },
+    "blawan-bohla": { "heading": "英国の新しいTechno（ベースミュージックとの接点）", "track": { "linkNote": "R&S Recordsのチャンネルによるアップロード。" }, "listeningNotes": [ "低くゆっくりとしたアシッドの音型が、重いキックドラムと対置されること。" ], "narration": [
+      "2010年代の英国では、ダブステップやベースミュージックのシーンに関わったアーティストもテクノを制作するようになった。Blawan、Joy Orbison、Boddikaらの活動は、1990年代以来の英国の低音とリズムに対する関心が、再びテクノと交わった例である。2011年3月にR&Sから発売されたBlawanの「Bohla」は、TB-303によるアシッドの音型を重いキックドラムと対置している。",
+      "同時期には硬質でインダストリアルなテクノも制作された。この様式は2010年代に初めて生まれたものではない。1990年代のバーミンガムなどの作品に先行例がある。" ] },
     "stephan-bodzin-singularity": { "heading": "Melodic Techno", "track": { "edition": "アルバム『Powers of Ten』収録版。2015年にはLife and Deathからシングルも発売", "linkNote": "Kontor New Media提供。℗ Herzblut Recordings。" }, "narration": [
       "2010年代には旋律や和音を強調するハウスとテクノの潮流が国際的に広がった。Stephan Bodzin、Tale Of Us、Âmeなどの活動や、Afterlife、Innervisionsなどのレーベルが関連する。",
       "2018年、電子ダンスミュージックの販売サイトBeatportはMelodic House & Technoという独立した販売カテゴリーを設けた。これは様式の発明年ではなく、音楽市場で一つの分類が定着していたことを示す具体的な出来事である。" ] },
@@ -281,7 +259,6 @@
     "references-chapters-2-3": { "heading": "参考資料：第2章・第3章", "groups": [ { "heading": "第2章" }, { "heading": "第3章" } ] },
     "references-chapter-4": { "heading": "参考資料：第4章", "groups": [ { "heading": "第4章" } ] },
     "references-chapters-5-6": { "heading": "参考資料：第5章・第6章", "groups": [ { "heading": "第5章" }, { "heading": "第6章" } ] },
-    "references-commercial-expansion": { "heading": "参考資料：商業的な流通", "groups": [ { "heading": "各国のチャート成績" }, { "heading": "発売、受賞、売上" } ] },
-    "verification-status": { "heading": "未確認のリンクと発売情報" }
+    "references-commercial-expansion": { "heading": "参考資料：商業的な流通", "groups": [ { "heading": "各国のチャート成績" }, { "heading": "発売、受賞、売上" } ] }
   }
 }

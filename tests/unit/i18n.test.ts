@@ -40,16 +40,16 @@ describe('localize', () => {
 });
 
 describe('Japanese translation', () => {
-  it('leaves the content valid', () => expect(validate(ja, { ...sourceFile, sources: contents.ja.sources })).toEqual([]));
+  it('leaves the content valid', () => expect(validate(ja, sourceFile)).toEqual([]));
 
   it('refers only to existing entries', () => {
-    const ids = { chapters: presentation.chapters.map((c) => String(c.id)), styles: presentation.styles.map((s) => s.id), slides: presentation.slides.map((s) => s.id), sources: sourceFile.sources.map((s) => s.id) };
+    const ids = { chapters: presentation.chapters.map((c) => String(c.id)), styles: presentation.styles.map((s) => s.id), slides: presentation.slides.map((s) => s.id) };
     for (const [group, known] of Object.entries(ids)) expect(Object.keys(japanese[group as keyof typeof ids]!).filter((id) => !known.includes(id))).toEqual([]);
   });
 
   it('covers every text, entry by entry', () => {
     // Text that is identical in both languages by design: identifiers, names, and data formatted elsewhere.
-    const shared = new Set(['id', 'type', 'kind', 'slideId', 'sourceIds', 'scriptRefs', 'styles', 'chartPeaks', 'exampleId', 'places', 'connections', 'placeId', 'youtubeUrl', 'artwork', 'releaseDate', 'genre', 'artist', 'title', 'label', 'example', 'relation', 'url', 'status', 'linkCheck', 'name']);
+    const shared = new Set(['id', 'type', 'kind', 'slideId', 'sourceIds', 'scriptRefs', 'styles', 'chartPeaks', 'exampleId', 'places', 'connections', 'placeId', 'youtubeUrl', 'artwork', 'releaseDate', 'genre', 'artist', 'title', 'label', 'example', 'relation', 'url', 'name']);
     const viaTerms = new Set(['regions', 'location', 'country']);
     const missing: string[] = [];
     const walk = (base: unknown, patch: any, path: string) => {
@@ -66,7 +66,6 @@ describe('Japanese translation', () => {
     for (const slide of presentation.slides) walk(slide, japanese.slides![slide.id], slide.id);
     // Award kinds and fact labels share a key with identifiers, so they are checked by script instead.
     for (const slide of ja.slides) if (slide.type === 'milestones') for (const o of slide.others) expect(o.kind).toMatch(JAPANESE);
-    for (const source of sourceFile.sources) if (source.note) walk(source.note, (japanese.sources![source.id] as { note?: string } | undefined)?.note, source.id);
     for (const style of ja.styles) expect(style.period + style.regions).toMatch(JAPANESE);
     for (const chapter of ja.chapters) expect(chapter.label && chapter.title).toMatch(JAPANESE);
     expect(missing).toEqual([]);

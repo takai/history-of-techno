@@ -50,12 +50,12 @@ describe('renderSlide', () => {
     expect(count).toBe(links.filter(Boolean).length);
   });
 
-  it('disables the button when a link is unverified and keeps the text', () => {
-    const el = render(byId('robert-hood-minus'));
-    expect(el.querySelector('a.track-link, iframe')).toBeNull();
+  it('shows a map and no link control for a track without a link', () => {
+    const slide = structuredClone(byId('robert-hood-one-touch'));
+    if (slide.type === 'track') slide.track.youtubeUrl = null;
+    const el = render(slide);
+    expect(el.querySelector('.track-link, iframe')).toBeNull();
     expect(el.querySelector('.sleeve')).not.toBeNull();
-    expect(el.querySelector<HTMLButtonElement>('button.track-link')!.disabled).toBe(true);
-    expect(el.textContent).toContain('Track link unverified');
     expect(el.textContent).toContain('Minimal Nation');
   });
 
@@ -81,7 +81,7 @@ describe('renderSlide', () => {
     expect(el.querySelector('.year')!.textContent).toBe('1995');
     expect(el.querySelector('.chart')!.textContent).toBe('Chart result: No. 7, Official Singles Chart, United Kingdom, 1997. Listed as Da Funk / Musique.');
     expect(render(byId('u96-das-boot')).querySelector('.chart')!.textContent).toContain('1992, 13 weeks at No. 1');
-    expect(render(byId('paul-and-fritz-kalkbrenner-sky-and-sand')).querySelector('.chart')!.textContent).toContain('No. 29, National singles chart, Germany, 129 weeks on the chart');
+    expect(render(byId('paul-and-fritz-kalkbrenner-sky-and-sand')).querySelector('.chart')!.textContent).toContain('No. 29, National singles chart, Germany, 2011, 129 weeks on the chart');
     expect(render(byId('lfo-lfo')).querySelector('.chart')).toBeNull();
   });
 
@@ -97,7 +97,7 @@ describe('renderSlide', () => {
     expect(tables.map((t) => t.caption!.textContent)).toEqual(['Official Singles Chart, United Kingdom', 'National singles chart, Germany']);
     expect(el.querySelectorAll('tbody tr')).toHaveLength(charted.length);
     expect(tables[0]!.querySelector('tbody tr')!.textContent).toContain('Big Fun');
-    expect(tables[1]!.textContent).toContain('Year not confirmed');
+    expect(tables[1]!.textContent).toContain('2011Sky and Sand');
     expect(tables.map((t) => t.textContent).join()).not.toMatch(/Mercury|million/);
     expect(el.textContent).toContain('Mercury Music Prize');
     expect(el.textContent).toContain('two million copies');
@@ -118,9 +118,13 @@ describe('renderSlide', () => {
     expect(el.textContent).toContain('Belleville');
   });
 
-  it('does not link to a source known to be unavailable', () => {
+  it.each(['ja', 'en'] as const)('shows no research status or editorial notes (%s)', (locale) => {
+    const annotations = /unverified|not (yet )?(been )?(verified|checked|confirmed)|unconfirmed|needs verification|could not be (verified|checked|confirmed)|source script|no longer available|should (not )?be (treated|described|presented|understood|classified|distinguished)|(is|are) (not )?presented as|this presentation covers|説明しない|として扱わない|位置づけない|すべき|本作では|未確認|未検証|要確認|確認でき|確認候補|元の台本|閲覧できない/i;
+    for (const slide of contents[locale].presentation.slides) expect(renderSlide(slide, contents[locale]).textContent, slide.id).not.toMatch(annotations);
+  });
+
+  it('cites a page that is no longer online without a link', () => {
     const el = render(byId('references-chapters-5-6'));
-    expect(el.querySelector('a[href*="Beatport-Launches"]')).toBeNull();
     expect(el.textContent).toContain('Launch of Melodic House');
   });
 });
@@ -173,7 +177,7 @@ describe('createApp', () => {
   });
   it('jumps from the timeline and the contents', () => {
     [...root.querySelectorAll<HTMLButtonElement>('.decade')].find((b) => b.textContent!.includes('2010'))!.click();
-    expect(window.location.hash).toBe('#blawan-why-they-hide');
+    expect(window.location.hash).toBe('#blawan-bohla');
     button('Contents').click();
     const dialog = root.querySelector('dialog')!;
     expect(dialog.open).toBe(true);

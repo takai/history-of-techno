@@ -19,35 +19,25 @@ function spread(className: string, aside: Node[], main: Node[]): HTMLElement {
   return h('article', { class: `slide spread ${className}` }, h('div', { class: 'aside' }, ...aside), h('div', { class: 'main' }, ...main));
 }
 
-function trackLink({ youtubeUrl, linkNote }: TrackLink, name: string, m: Messages): HTMLElement {
-  const control = youtubeUrl
-    ? h('a', { class: 'track-link', href: youtubeUrl, target: '_blank', rel: 'noopener noreferrer', 'aria-label': m.openTrackLabel(name) }, m.openTrack)
-    : h('button', { class: 'track-link', type: 'button', disabled: true }, m.linkUnverified);
-  const player = youtubeUrl && h('iframe', {
-    class: 'player', src: embedUrl(youtubeUrl), title: m.player(name),
-    allow: 'encrypted-media; fullscreen; picture-in-picture', allowfullscreen: true, referrerpolicy: 'strict-origin-when-cross-origin',
-  });
-  return h('div', { class: 'track-access' }, player, control, youtubeUrl && linkNote && h('p', { class: 'note' }, linkNote));
+function trackLink({ youtubeUrl, linkNote }: TrackLink, name: string, m: Messages): HTMLElement | null {
+  if (!youtubeUrl) return null;
+  return h('div', { class: 'track-access' },
+    h('iframe', {
+      class: 'player', src: embedUrl(youtubeUrl), title: m.player(name),
+      allow: 'encrypted-media; fullscreen; picture-in-picture', allowfullscreen: true, referrerpolicy: 'strict-origin-when-cross-origin',
+    }),
+    h('a', { class: 'track-link', href: youtubeUrl, target: '_blank', rel: 'noopener noreferrer', 'aria-label': m.openTrackLabel(name) }, m.openTrack),
+    linkNote && h('p', { class: 'note' }, linkNote));
 }
 
-function notes(heading: string, texts: readonly string[], className = ''): HTMLElement | null {
+function notes(heading: string, texts: readonly string[]): HTMLElement | null {
   if (texts.length === 0) return null;
-  return h('section', { class: `notes ${className}` }, h('h2', {}, heading), ...paragraphs(texts));
+  return h('section', { class: 'notes' }, h('h2', {}, heading), ...paragraphs(texts));
 }
 
-function sourceEntry(id: string, context: RenderContext, detailed = false): HTMLElement {
-  const m = messagesOf(context);
-  const source = context.sources.find((entry) => entry.id === id)!;
-  const linked = source.url && source.linkCheck !== 'not-found';
-  const remarks = m.joinRemarks([
-    source.status === 'candidate' && (detailed ? m.candidate : m.notChecked),
-    source.linkCheck === 'not-found' && m.pageGone,
-    detailed && source.linkCheck === 'blocked' && m.linkBlocked,
-    detailed && source.note,
-  ]);
-  return h('li', {},
-    linked ? h('a', { href: source.url!, target: '_blank', rel: 'noopener noreferrer' }, source.name) : h('span', {}, source.name),
-    remarks && h('span', { class: 'note' }, detailed ? ` ${remarks}` : m.aside(remarks)));
+function sourceEntry(id: string, { sources }: RenderContext): HTMLElement {
+  const { name, url } = sources.find((entry) => entry.id === id)!;
+  return h('li', {}, url ? h('a', { href: url, target: '_blank', rel: 'noopener noreferrer' }, name) : h('span', {}, name));
 }
 
 function sourceList(ids: readonly string[], context: RenderContext): HTMLElement {
@@ -120,7 +110,7 @@ function trackSlide(slide: TrackSlide, context: RenderContext): HTMLElement {
         h('p', { class: 'genre' }, slide.comparison && m.comparisonTrack, slide.heading),
         slide.chart && chartLine(slide.chart, m)),
       narration(slide.narration),
-      ...[notes(m.listenFor, slide.listeningNotes), notes(m.unverified, slide.unverified, 'unverified')].filter((x) => x !== null),
+      ...[notes(m.listenFor, slide.listeningNotes)].filter((x) => x !== null),
       sourceList(slide.sourceIds, context),
     ]);
 }
@@ -128,7 +118,7 @@ function trackSlide(slide: TrackSlide, context: RenderContext): HTMLElement {
 function comparisonCard(item: ComparisonSlide['items'][number], context: RenderContext): HTMLElement {
   const m = messagesOf(context);
   let work: Pick<ComparisonWork, 'artist' | 'title' | 'year'> & Partial<TrackLink>;
-  let action: HTMLElement;
+  let action: HTMLElement | null;
   if ('slideId' in item) {
     const target = context.presentation.slides.find((s): s is TrackSlide => s.id === item.slideId && s.type === 'track')!;
     work = { artist: target.track.artist, title: target.track.title, year: target.year };
@@ -154,7 +144,7 @@ function timelineSlide(slide: TimelineSlide, context: RenderContext): HTMLElemen
   const m = messagesOf(context);
   const styles = slide.styles.map((id) => context.presentation.styles.find((style) => style.id === id)!);
   const peaks = (slide.chartPeaks ?? []).map((id) => context.presentation.slides.find((s) => s.id === id)!).filter(isCharted);
-  const peakYears = peaks.flatMap(({ chart }) => chart.year ?? []);
+  const peakYears = peaks.map(({ chart }) => chart.year);
   const start = Math.floor(Math.min(...styles.map((s) => s.from), ...peakYears) / 5) * 5;
   const end = Math.ceil(Math.max(...styles.map((s) => s.to), ...peakYears) / 5) * 5;
   const percent = (year: number) => ((year - start) / (end - start)) * 100;
@@ -180,7 +170,7 @@ function timelineSlide(slide: TimelineSlide, context: RenderContext): HTMLElemen
       ...peaks.map(({ id, chart, location, track }) => h('tr', {},
         h('th', { scope: 'row' }, track.artist),
         h('td', { class: 'period' }, m.peakYear(chart.peak, chart.year), h('span', { class: 'note' }, m.chartName(chart))),
-        h('td', { class: 'axis', 'aria-hidden': 'true' }, h('span', { class: 'track' }, chart.year !== undefined && h('span', { class: 'peak', style: `left:${percent(chart.year)}%` }))),
+        h('td', { class: 'axis', 'aria-hidden': 'true' }, h('span', { class: 'track' }, h('span', { class: 'peak', style: `left:${percent(chart.year)}%` }))),
         h('td', { class: 'regions' }, location.city ?? location.country),
         h('td', { class: 'example' }, h('a', { href: `#${id}` }, track.title))))));
   return h('article', { class: `slide timeline-slide${slide.figure ? ' with-figure' : ''}` },
@@ -199,8 +189,8 @@ function milestonesSlide(slide: MilestonesSlide, context: RenderContext): HTMLEl
   const table = ([name, entries]: [string, ChartedSlide[]]) => h('table', { class: 'milestones' },
     h('caption', {}, name),
     h('thead', {}, h('tr', {}, ...m.milestoneColumns.map((label) => h('th', { scope: 'col' }, label)))),
-    h('tbody', {}, ...entries.sort((a, b) => (a.chart.year ?? Infinity) - (b.chart.year ?? Infinity)).map(({ id, chart, track, heading }) => h('tr', {},
-      h('td', {}, chart.year ? String(chart.year) : m.yearUnconfirmed),
+    h('tbody', {}, ...entries.sort((a, b) => a.chart.year - b.chart.year).map(({ id, chart, track, heading }) => h('tr', {},
+      h('td', {}, String(chart.year)),
       h('th', { scope: 'row' }, h('a', { href: `#${id}`, 'aria-label': `${track.title}, ${track.artist}` }, track.title), h('span', { class: 'note' }, m.sentences([track.artist, heading]))),
       h('td', {}, String(track.releaseYear)),
       h('td', {}, m.peak(chart.peak), m.weeks(chart) && h('span', { class: 'note' }, m.weeks(chart)))))));
@@ -222,16 +212,7 @@ function milestonesSlide(slide: MilestonesSlide, context: RenderContext): HTMLEl
 function referencesSlide(slide: ReferencesSlide, context: RenderContext): HTMLElement {
   return h('article', { class: 'slide references-slide' }, h('h1', {}, slide.heading),
     h('div', { class: 'reference-groups' }, ...slide.groups.map((group) =>
-      h('section', {}, h('h2', {}, group.heading), h('ul', {}, ...group.sourceIds.map((id) => sourceEntry(id, context, true)))))));
-}
-
-function verificationSlide(slide: Slide, context: RenderContext): HTMLElement {
-  const m = messagesOf(context);
-  const open = context.presentation.slides.filter((s): s is TrackSlide => s.type === 'track' && s.unverified.length > 0);
-  return h('article', { class: 'slide references-slide' }, h('h1', {}, slide.heading),
-    h('p', { class: 'caption' }, m.verificationCaption),
-    h('dl', { class: 'open-items' }, ...open.map((s) => h('div', {},
-      h('dt', {}, h('a', { href: `#${s.id}` }, m.workEntry(s.track.artist, s.track.title))), ...s.unverified.map((text) => h('dd', {}, text))))));
+      h('section', {}, h('h2', {}, group.heading), h('ul', {}, ...group.sourceIds.map((id) => sourceEntry(id, context)))))));
 }
 
 export function renderSlide(slide: Slide, context: RenderContext): HTMLElement {
@@ -244,6 +225,5 @@ export function renderSlide(slide: Slide, context: RenderContext): HTMLElement {
     case 'timeline': return timelineSlide(slide, context);
     case 'milestones': return milestonesSlide(slide, context);
     case 'references': return referencesSlide(slide, context);
-    case 'verification': return verificationSlide(slide, context);
   }
 }
