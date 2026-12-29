@@ -1,0 +1,145 @@
+import { beforeEach, describe, expect, it, vi } from 'vitest';
+import { createApp } from '../../src/app.ts';
+import { loadPresentation } from '../../src/content.ts';
+import { renderSlide, type RenderContext } from '../../src/render.ts';
+import type { Slide } from '../../src/types.ts';
+import { geoFixture, presentation, sourceFile } from './fixtures.ts';
+
+const { slides } = presentation;
+const ctx: RenderContext = { presentation, sources: sourceFile.sources, geo: geoFixture };
+const byId = (id: string) => slides.find((s) => s.id === id)!;
+const render = (slide: Slide) => renderSlide(slide, ctx);
+const plain = (text: string) => text.replaceAll('*', '');
+
+describe('renderSlide', () => {
+  it.each(slides.map((s) => [s.id, s] as const))('renders %s with its heading and full narration', (_id, slide) => {
+    const text = render(slide).textContent!;
+    expect(render(slide).querySelectorAll('h1')).toHaveLength(1);
+    if ('narration' in slide) for (const p of slide.narration) expect(text).toContain(plain(p));
+  });
+
+  it('opens track pages in a new tab with safe attributes', () => {
+    const link = render(byId('lfo-lfo')).querySelector<HTMLAnchorElement>('a.track-link')!;
+    expect(link.target).toBe('_blank');
+    expect(link.rel).toBe('noopener noreferrer');
+  });
+
+  it('starts each link name with its visible text', () => {
+    for (const slide of slides) for (const link of render(slide).querySelectorAll('a[aria-label]'))
+      expect(link.getAttribute('aria-label')!.startsWith(link.textContent!)).toBe(true);
+  });
+
+  it('disables the button when a link is unverified and keeps the text', () => {
+    const el = render(byId('robert-hood-minus'));
+    expect(el.querySelector('a.track-link')).toBeNull();
+    expect(el.querySelector<HTMLButtonElement>('button.track-link')!.disabled).toBe(true);
+    expect(el.textContent).toContain('Track link unverified');
+    expect(el.textContent).toContain('Minimal Nation');
+  });
+
+  it('never turns content into markup', () => {
+    const slide = structuredClone(byId('digital-production'));
+    if (slide.type === 'history') slide.narration = ['<img src=x onerror=alert(1)>'];
+    const el = render(slide);
+    expect(el.querySelector('img')).toBeNull();
+    expect(el.textContent).toContain('<img src=x');
+  });
+
+  it('shows artwork when supplied and falls back when it fails', () => {
+    const slide = structuredClone(byId('lfo-lfo'));
+    if (slide.type === 'track') slide.track.artwork = 'assets/images/lfo.jpg';
+    const el = render(slide);
+    el.querySelector('img')!.dispatchEvent(new Event('error'));
+    expect(el.querySelector('img')).toBeNull();
+    expect(el.querySelector('.sleeve')).not.toBeNull();
+  });
+
+  it('works without map data', () => {
+    const el = renderSlide(byId('chapter-1'), { ...ctx, geo: null });
+    expect(el.textContent).toContain('Belleville');
+  });
+
+  it('does not link to a source known to be unavailable', () => {
+    const el = render(byId('references-chapters-5-6'));
+    expect(el.querySelector('a[href*="Beatport-Launches"]')).toBeNull();
+    expect(el.textContent).toContain('Launch of Melodic House');
+  });
+});
+
+describe('createApp', () => {
+  let root: HTMLElement;
+  const press = (key: string, target: EventTarget = document.body) => target.dispatchEvent(new KeyboardEvent('keydown', { key, bubbles: true, cancelable: true }));
+  const position = () => root.querySelector('.position')!.textContent;
+  const button = (name: string) => [...root.querySelectorAll('button')].find((b) => b.textContent!.trim() === name)!;
+
+  beforeEach(() => {
+    document.body.innerHTML = '<div id="app"></div>';
+    root = document.querySelector('#app')!;
+    window.location.hash = '';
+    return createApp(root, ctx);
+  });
+
+  it('starts on the title with Previous disabled', () => {
+    expect(position()).toContain(`1 / ${slides.length}`);
+    expect(button('Previous').disabled).toBe(true);
+  });
+  it('moves with buttons and keys, and stops at the ends', () => {
+    button('Start').click();
+    expect(window.location.hash).toBe('#what-is-techno');
+    press('ArrowRight');
+    expect(position()).toContain('Chapter 1');
+    press('End');
+    expect(position()).toContain(`${slides.length} / ${slides.length}`);
+    expect(button('Next').disabled).toBe(true);
+    press('ArrowRight');
+    expect(position()).toContain(`${slides.length} / ${slides.length}`);
+    press('Home');
+    expect(position()).toContain(`1 / ${slides.length}`);
+  });
+  it('keeps focus on a usable button at both ends', () => {
+    press('End');
+    button('Previous').focus();
+    press('Home');
+    expect(document.activeElement).toBe(button('Next'));
+    press('End');
+    expect(document.activeElement).toBe(button('Previous'));
+  });
+  it('announces the slide heading with the position', () => {
+    press('ArrowRight');
+    expect(position()).toContain('Definition and scope');
+  });
+  it('ignores modified keys', () => {
+    document.body.dispatchEvent(new KeyboardEvent('keydown', { key: 'ArrowRight', altKey: true, bubbles: true }));
+    expect(position()).toContain(`1 / ${slides.length}`);
+  });
+  it('jumps from the timeline and the contents', () => {
+    [...root.querySelectorAll<HTMLButtonElement>('.decade')].find((b) => b.textContent!.includes('2010'))!.click();
+    expect(window.location.hash).toBe('#chapter-6');
+    button('Contents').click();
+    const dialog = root.querySelector('dialog')!;
+    expect(dialog.open).toBe(true);
+    expect(dialog.querySelectorAll('li button')).toHaveLength(slides.length);
+    [...dialog.querySelectorAll<HTMLButtonElement>('li button')][3]!.click();
+    expect(dialog.open).toBe(false);
+    expect(window.location.hash).toBe(`#${slides[3]!.id}`);
+  });
+});
+
+describe('loadPresentation', () => {
+  const respond = (body: unknown, ok = true) => ({ ok, status: ok ? 200 : 404, json: async () => body }) as Response;
+  const fetcher = (files: Record<string, Response>) => vi.fn(async (url: string) => files[url.split('/').pop()!]!);
+  const good = { 'slides.json': respond(presentation), 'sources.json': respond(sourceFile), 'geo.json': respond(geoFixture) };
+
+  it('returns validated content', async () => {
+    expect((await loadPresentation(fetcher(good))).presentation.slides).toHaveLength(slides.length);
+  });
+  it('continues without the map file', async () => {
+    expect((await loadPresentation(fetcher({ ...good, 'geo.json': respond(null, false) }))).geo).toBeNull();
+  });
+  it('fails clearly on missing or invalid content', async () => {
+    await expect(loadPresentation(fetcher({ ...good, 'slides.json': respond(null, false) }))).rejects.toThrow(/slides\.json/);
+    const bad = structuredClone(presentation);
+    bad.slides[1]!.chapter = 42;
+    await expect(loadPresentation(fetcher({ ...good, 'slides.json': respond(bad) }))).rejects.toThrow(/unknown chapter/i);
+  });
+});
