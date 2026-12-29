@@ -43,7 +43,7 @@ test('restores deep links on reload, follows history, and sends unknown hashes t
   await page.reload();
   await expect(page.locator('h1')).toContainText('Phylyps Trak');
   await page.keyboard.press('ArrowRight');
-  await expect(page.locator('h1')).toContainText('The Bells');
+  await expect(page.locator('h1')).toContainText('Spastik');
   await page.goBack();
   await expect(page.locator('h1')).toContainText('Phylyps Trak');
   await page.goto('/#does-not-exist');
@@ -56,7 +56,7 @@ test('jumps from the contents and the historical timeline', async ({ page }) => 
   await page.getByRole('dialog').getByRole('button', { name: 'Goldie, Inner City Life' }).click();
   await expect(page.locator('.position')).toContainText('Chapter 4');
   await page.getByRole('button', { name: /^2000s/ }).click();
-  await expect(page).toHaveURL(/#chris-liebing-american-madness$/);
+  await expect(page).toHaveURL(/#trance-and-house-in-the-charts-2000$/);
 });
 
 test('keeps the original deep links and opens the added examples', async ({ page }) => {
@@ -86,16 +86,16 @@ test('swipes between slides on touch screens', async ({ page }, info) => {
   };
   await expect(page.locator('h1')).toBeVisible();
   await swipe([[320, 400], [200, 402], [90, 405]]);
-  await expect(page).toHaveURL(/#808-state-pacific-state$/);
+  await expect(page).toHaveURL(/#joey-beltram-energy-flash$/);
   await swipe([[200, 600], [203, 450], [205, 250]]);
-  await expect(page).toHaveURL(/#808-state-pacific-state$/);
+  await expect(page).toHaveURL(/#joey-beltram-energy-flash$/);
 });
 
 test('unloads the player when leaving a slide', async ({ page }) => {
   await page.goto('/#lfo-lfo');
   await expect(page.locator('iframe')).toHaveCount(1);
   await page.keyboard.press('ArrowRight');
-  await expect(page.locator('iframe')).toHaveAttribute('title', /Pacific State/);
+  await expect(page.locator('iframe')).toHaveAttribute('title', /Energy Flash/);
   await page.goto('/#robert-hood-minus');
   await expect(page.locator('h1')).toContainText('Minus');
   await expect(page.locator('iframe')).toHaveCount(0);

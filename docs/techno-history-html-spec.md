@@ -15,7 +15,7 @@ Use `techno-history-video-script.en.md` in the same directory as the authoritati
 The script contains:
 
 - Opening, six main chapters, and closing
-- 51 main tracks and four comparison tracks. Tracks 01–36 are the original selection; C01–C15 cover commercial circulation.
+- 51 main tracks and four comparison tracks. They are numbered in the order of their original release. The additional numbers C01–C15 mark the examples of commercial circulation.
 - Full narration
 - Visual directions and listening notes
 - A timeline of the emergence of subgenres
@@ -52,15 +52,21 @@ Treat outstanding verification items in the source as research tasks. Mark them 
 | Chapter | Period | Main topics |
 |---|---|---|
 | Prologue | — | Definition and historical scope of techno |
-| 1 | 1980–1988 | Emergence in Detroit, musical roots, the Belleville Three, exchanges with Chicago House |
-| 2 | 1988–1994 | Spread to Europe, rave culture, Bleep, first rave chart hits, Acid, Hardcore, Gabber, Eurodance crossover, Trance |
-| 3 | 1989–1997 | Detroit's second generation, Berlin, Underground Resistance, Minimal, Dub Techno |
-| 4 | 1992–2000 | Ambient, IDM, Jungle, Drum and Bass, Drill 'n' Bass and their wider recognition, Japanese techno |
-| 5 | 1995–2010 | International expansion, French House, international crossover of club music, Hard Techno, Industrial, Schranz, 2000s Minimal, digitization |
-| 6 | 2010–2024 | Exchanges with bass music, Melodic, recent Hard Techno developments, institutional recognition |
+| 1 | 1980–1988 | Emergence in Detroit, musical roots, electronic instruments, exchanges with Chicago House, the Belleville Three |
+| 2 | 1988–1990 | British rave culture, Bleep, first rave chart hits, opening of the Berlin Wall, early Hardcore, Detroit's second generation |
+| 3 | 1991–1992 | Underground Resistance, Tresor, rave in the charts, Acid, Trance, Gabber, Jungle, Ambient Techno |
+| 4 | 1993–1995 | Eurodance crossover, Dub and Minimal Techno, IDM, Drum and Bass, crossover of club music, Industrial, Drill 'n' Bass, Japanese techno |
+| 5 | 1996–2003 | Big Beat, percussion-driven techno, French House, club music in the charts, Schranz, 2000s Minimal, digitization |
+| 6 | 2004–2024 | Berlin clubs, exchanges with bass music, Melodic, recent Hard Techno developments, institutional recognition |
 | Epilogue | — | Comprehensive timeline, historical summary, references |
 
-Overlapping dates between chapters are intentional. Do not mechanically sort all slides by year. Preserve the narrative order of the script when explaining developments that occurred simultaneously in different regions.
+The presentation is one chronological narrative:
+
+- Main tracks appear in ascending order of original release year. Within a year, documented release months decide the order. Tracks known only by year are placed by context; do not invent dates for them.
+- Dated history slides follow the same sequence. When a passage covers events years apart, divide it between slides.
+- Chapters cover consecutive periods and may share only a boundary year. Explain parallel developments in different regions side by side within a period.
+- Introduce each genre, artist, label, and scene when it first becomes relevant. Mention later reissues, chart results, and awards as later events.
+- The introductory comparison tracks that show influences on Detroit are exempt. Comparison slides follow the latest work they compare.
 
 ## 4. User experience
 
@@ -207,7 +213,7 @@ Use YouTube as the reference destination for recorded music.
 - Do not navigate beyond the first or last slide
 - Do not interfere with normal keyboard interaction when links or inputs are focused
 
-Account for slides that cover events out of chronological order within a chapter. Distinguish historical timeline markers from the slide progress indicator.
+Distinguish historical timeline markers from the slide progress indicator.
 
 ## 9. Implementation
 
@@ -302,7 +308,7 @@ Verify the following:
 - Every narration paragraph, from the prologue to the epilogue, is represented on one or more slides.
 - Dividing the text across slides preserves its historical context.
 - Explanations associated with individual tracks are not incorrectly assigned to other tracks.
-- Chapter 4 specifically explains interactions between Jungle / Drum and Bass and IDM through Innerzone Orchestra's Bug in the Bassbin, Goldie, AFX, and Squarepusher. Do not incorrectly label Drum and Bass itself a subgenre of techno.
+- Chapters 3 to 5 explain interactions between Jungle / Drum and Bass and IDM through Innerzone Orchestra's Bug in the Bassbin, Goldie, AFX, and Squarepusher. Do not incorrectly label Drum and Bass itself a subgenre of techno.
 - References exist and are associated with the relevant content.
 - Production notes are not mixed into factual historical explanations.
 - Unverified release information and URLs are not fabricated.
@@ -315,6 +321,7 @@ Verify the completed implementation in a browser.
 
 ### Content
 
+- The release years of the main tracks never decrease from the first slide to the last, and automated tests verify this.
 - All six chapters, opening, closing, genre timeline, and references are accessible.
 - Track information or comparison slides exist for all 55 musical works.
 - The complete narration is readable in the UI. It has not been replaced with short summaries.

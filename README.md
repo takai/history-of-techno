@@ -30,11 +30,15 @@ Navigate with the on-screen buttons, Left / Right, PageUp / PageDown, Home / End
 | `public/data/geo.json` | Coastlines and lakes from Natural Earth (public domain) |
 | `src/types.ts` | The data model for these files |
 
-The slides follow the script's order: prologue, six chapters, epilogue. They present 51 main tracks and four comparison tracks. The script numbers the original main tracks 01–36, and those added to show commercial circulation C01–C15. The narration is verbatim apart from two sentences addressed to the video's producers, which are listed in the mapping. Where two tracks share a passage in the script, it is divided between their slides.
+The slides follow the script's order: prologue, six chapters, epilogue. The chapters are one chronological narrative of 51 main tracks, ordered by original release, plus four comparison tracks. The script numbers the main tracks 01–51; the additional numbers C01–C15 mark the examples of commercial circulation. The narration is verbatim apart from two sentences addressed to the video's producers, which are listed in the mapping. Where two tracks share a passage in the script, it is divided between their slides.
 
 ### Editing slides
 
 Edit `public/data/slides.json`. Paragraphs are plain text; `*asterisks*` mark italic titles, and HTML is never interpreted. If you change the narration, change the script as well, then run `npm run mapping` and `npm test`. The app and the tests both reject broken references and unsafe URLs.
+
+### Keeping the chronology
+
+`npm test` fails if a main track's release year is earlier than that of a track before it, if a dated slide goes back in time, or if a slide falls outside its chapter's period. Set `track.releaseDate` (`YYYY-MM` or `YYYY-MM-DD`) only if the date is documented; it orders tracks within a year and appears on the slide as month and year. `docs/commercial-expansion-verification.md` lists where the dates come from. If you insert a main track, renumber `trackNumber` and the script headings.
 
 ### Track links
 

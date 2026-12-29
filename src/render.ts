@@ -3,7 +3,7 @@ import { h, inline } from './dom.ts';
 import { renderMap } from './map.ts';
 import { embedUrl } from './url.ts';
 import type {
-  ChapterSlide, ChartResult, ComparisonSlide, ComparisonWork, Figure, HistorySlide, MilestonesSlide, ReferencesSlide, Slide, Style, TimelineSlide, TitleSlide, TrackLink, TrackSlide,
+  ChapterSlide, ChartResult, ComparisonSlide, ComparisonWork, Figure, HistorySlide, MilestonesSlide, ReferencesSlide, Slide, Style, TimelineSlide, TitleSlide, Track, TrackLink, TrackSlide,
 } from './types.ts';
 
 export type RenderContext = Content;
@@ -107,10 +107,13 @@ function chartLine(chart: ChartResult): HTMLElement {
   return h('p', { class: 'chart note' }, [`Chart result: ${result}.`, chart.note].filter(Boolean).join(' '));
 }
 
+const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+const released = ({ releaseDate, releaseYear }: Track) => [releaseDate && MONTHS[Number(releaseDate.slice(5, 7)) - 1], releaseYear].filter(Boolean).join(' ');
+
 function trackSlide(slide: TrackSlide, context: RenderContext): HTMLElement {
   const { track, location } = slide;
   const place = [location.city, location.country].filter(Boolean).join(', ');
-  const label = [`${track.label}, ${track.releaseYear}`, track.labelNote].filter(Boolean).join('. ');
+  const label = [`${track.label}, ${released(track)}`, track.labelNote].filter(Boolean).join('. ');
   return spread('track-slide',
     [trackVisual(slide, context), trackLink(track, `${track.title} by ${track.artist}`)].filter((x) => x !== null),
     [
@@ -202,9 +205,9 @@ function milestonesSlide(slide: MilestonesSlide, context: RenderContext): HTMLEl
       h('th', { scope: 'row' }, h('a', { href: `#${id}`, 'aria-label': `${track.title} by ${track.artist}` }, track.title), h('span', { class: 'note' }, `${track.artist}. ${heading}`)),
       h('td', {}, String(track.releaseYear)),
       h('td', {}, `No. ${chart.peak}`, weeks(chart) && h('span', { class: 'note' }, weeks(chart)))))));
-  const trackName = (id: string) => {
-    const { track } = context.presentation.slides.find((s): s is TrackSlide => s.id === id && s.type === 'track')!;
-    return `${track.title} by ${track.artist}`;
+  const slideName = (id: string) => {
+    const target = context.presentation.slides.find((s) => s.id === id)!;
+    return target.type === 'track' ? `${target.track.title} by ${target.track.artist}` : target.heading;
   };
   const [first, ...rest] = [...charts].map(table);
   return h('article', { class: 'slide milestones-slide' },
@@ -213,7 +216,7 @@ function milestonesSlide(slide: MilestonesSlide, context: RenderContext): HTMLEl
     h('div', { class: 'milestone-groups' }, h('div', {}, first), h('div', {}, ...rest,
       h('section', { class: 'notes' }, h('h2', {}, 'Awards and album sales'), h('p', { class: 'note' }, 'These are not chart results.'),
         h('dl', {}, ...slide.others.map((item) => h('div', {}, h('dt', {}, `${item.kind}, ${item.year}`),
-          h('dd', {}, ...inline(item.text), ' ', h('a', { href: `#${item.slideId}`, 'aria-label': `Go to slide: ${trackName(item.slideId)}` }, 'Go to slide')))))),
+          h('dd', {}, ...inline(item.text), ' ', h('a', { href: `#${item.slideId}`, 'aria-label': `Go to slide: ${slideName(item.slideId)}` }, 'Go to slide')))))),
       sourceList(slide.sourceIds, context))));
 }
 

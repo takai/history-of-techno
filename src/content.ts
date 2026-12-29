@@ -37,6 +37,8 @@ export function validate(presentation: Presentation, sourceFile: SourceFile): st
       checkPlace(slide.id, slide.location.placeId);
       checkLink(slide.id, slide.track.youtubeUrl);
       check(slide.track.artwork === null || isImageUrl(slide.track.artwork), `${slide.id}: invalid artwork URL "${slide.track.artwork}"`);
+      const date = slide.track.releaseDate;
+      check(date === undefined || (/^\d{4}-(0[1-9]|1[0-2])(-\d{2})?$/.test(date) && Number(date.slice(0, 4)) === slide.track.releaseYear), `${slide.id}: invalid release date "${date}"`);
       if (slide.chart) {
         check(Number.isInteger(slide.chart.peak) && slide.chart.peak > 0, `${slide.id}: invalid chart position ${slide.chart.peak}`);
         check((slide.chart.year ?? slide.year) >= slide.year, `${slide.id}: the chart year precedes the release`);
@@ -51,7 +53,7 @@ export function validate(presentation: Presentation, sourceFile: SourceFile): st
       slide.styles.forEach((id) => check(styleIds.has(id), `${slide.id}: unknown style "${id}"`));
       slide.chartPeaks?.forEach((id) => check(chartedIds.has(id), `${slide.id}: no chart result for "${id}"`));
     } else if (slide.type === 'milestones') {
-      slide.others.forEach((item) => checkTrack(slide.id, item.slideId));
+      slide.others.forEach((item) => check(slides.some((s) => s.id === item.slideId), `${slide.id}: unknown slide "${item.slideId}"`));
     } else if (slide.type === 'references') {
       slide.groups.forEach((group) => checkSources(slide.id, group.sourceIds));
     }

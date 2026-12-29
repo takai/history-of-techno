@@ -26,6 +26,35 @@ Checked on 2026-12-29. Source IDs refer to `public/data/sources.json`. Each kind
 | C14 Kernkraft 400 | Confirmed: No. 2, 2000 (S21) | Confirmed: International Deejay Gigolo, 1999 (S21b). A secondary source credits the October 1999 single to Drehscheibe | Confirmed: 1999 album version. Open: the mix behind the chart position |
 | C15 Sky and Sand | Confirmed: 129 weeks (S23). Secondary: peak No. 29. Open: year of the peak. S22 refused automated checks | Confirmed: soundtrack on BPitch Control, 2008 (S23b). Secondary: single, February 2009 | Confirmed: official video |
 
+## Release dates used for the order
+
+Tracks of the same year are ordered by these dates. All other tracks are known only by year here, and their place within the year follows the narrative.
+
+| Track | Date | Status |
+|---|---|---|
+| Pacific State | November 1989 | Confirmed: distributor metadata and first chart week (S03) |
+| Chime | December 1989 | Confirmed (S04b) |
+| Go | March 1991 | Confirmed: distributor metadata |
+| Charly | August 1991 | Confirmed: label metadata |
+| Das Boot | December 1991 | Secondary |
+| Xtal (Selected Ambient Works 85–92) | November 1992 | Secondary |
+| No Limit | January 1993 | Secondary; first chart week 30 January (S08) |
+| Spastik | October 1993 | Secondary |
+| Bike (Incunabula) | November 1993 | Secondary |
+| Inner City Life | November 1994 | Secondary |
+| Higher State of Consciousness | March 1995 | Secondary |
+| Born Slippy .NUXX | 1 May 1995 | Secondary; first chart week 13 May (S18) |
+| Da Funk | May 1995 | Confirmed: 15 May (S14). A secondary source gives 8 May |
+| Hangable Auto Bulb | October 1995 | Secondary (first EP) |
+| Firestarter | March 1996 | Secondary; No. 1 on 30 March (S19) |
+| Theme from Ernest Borgnine (Feed Me Weird Things) | June 1996 | Secondary |
+| Shangri-La | March 1997 | Secondary |
+| Around the World | April 1997 | Secondary |
+| Windowlicker | March 1999 | Confirmed: distributor metadata |
+| Hey Boy Hey Girl | May 1999 | Secondary (MusicBrainz) |
+
+Open: some listings date The Final Frontier to 1992 instead of 1991.
+
 ## Other claims
 
 | Claim | Status |

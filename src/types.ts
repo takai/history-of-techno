@@ -42,6 +42,8 @@ export interface Track extends TrackLink {
   artist: string;
   title: string;
   releaseYear: number;
+  /** Documented original release date, `YYYY-MM` or `YYYY-MM-DD`. Orders tracks within a year; omitted if only the year is known. */
+  releaseDate?: string;
   label: string;
   labelNote?: string;
   genre: string[];

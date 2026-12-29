@@ -55,7 +55,7 @@ describe('historical timeline', () => {
   it('targets the first slide in presentation order for each decade', () => {
     const ids = decadeTargets(slides).map((d) => [d.decade, slides[d.index!]!.id]);
     expect(ids).toEqual([
-      [1970, 'influences'], [1980, 'chapter-1'], [1990, 'lfo-lfo'], [2000, 'chris-liebing-american-madness'], [2010, 'chapter-6'], [2020, 'klangkuenstler-untergang'],
+      [1970, 'influences'], [1980, 'chapter-1'], [1990, 'lfo-lfo'], [2000, 'trance-and-house-in-the-charts-2000'], [2010, 'blawan-why-they-hide'], [2020, 'pandemic-and-recognition'],
     ]);
   });
   it('places years on the axis', () => expect([axisPercent(1970), axisPercent(2000), axisPercent(2030)]).toEqual([0, 50, 100]));

@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { displayedSentence, parseScript, splitSentences } from '../../tools/script-parser.ts';
 import { buildMapping } from '../../tools/mapping.ts';
 import { validate } from '../../src/content.ts';
+import { slideYears } from '../../src/timeline.ts';
 import { isYouTubeUrl } from '../../src/url.ts';
 import type { ComparisonSlide, TrackSlide } from '../../src/types.ts';
 import { mapping, presentation, script, sourceFile } from './fixtures.ts';
@@ -14,8 +15,8 @@ const narrationOf = (s: (typeof slides)[number]) => ('narration' in s ? s.narrat
 describe('source script coverage', () => {
   const sections = parseScript(script);
 
-  it('finds the opening, closing and all 26 numbered sections', () => {
-    expect(sections).toHaveLength(28);
+  it('finds the opening, closing and all numbered sections', () => {
+    expect(sections).toHaveLength(37);
     expect(sections.every((s) => s.paragraphs.length > 0)).toBe(true);
   });
 
@@ -44,20 +45,18 @@ describe('source script coverage', () => {
 });
 
 describe('works', () => {
-  const headings = [...script.matchAll(/^\*\*Track (C?\d+) \| (\d{4}) — (.+)\*\*$/gm)].map((m) => `${m[1]} ${m[2]} ${m[3]}`);
   const main = tracks.filter((t) => !t.comparison);
+  const headings = [...script.matchAll(/^\*\*Track (\d+)(?: \((C\d+)\))? \| (\d{4}) — (.+)\*\*$/gm)]
+    .map(([, number, example, year, name]) => `${Number(number)} ${example ?? '-'} ${year} ${name}`);
 
   it('matches the 51 main tracks in the script, in order', () => {
-    const number = (t: TrackSlide) => t.exampleId ?? String(t.trackNumber).padStart(2, '0');
     expect(headings).toHaveLength(51);
-    expect(main.map((t) => `${number(t)} ${t.year} ${t.track.artist} — ${t.track.title}`)).toEqual(headings);
+    expect(main.map((t) => `${t.trackNumber} ${t.exampleId ?? '-'} ${t.year} ${t.track.artist} — ${t.track.title}`)).toEqual(headings);
   });
 
-  it('keeps the original numbering and adds C01 to C15', () => {
-    const range = (n: number) => Array.from({ length: n }, (_, i) => i + 1);
-    expect(main.flatMap((t) => t.trackNumber ?? [])).toEqual(range(36));
-    expect(main.flatMap((t) => t.exampleId ?? [])).toEqual(range(15).map((n) => `C${String(n).padStart(2, '0')}`));
-    for (const t of main) expect(Boolean(t.trackNumber), t.id).toBe(!t.exampleId);
+  it('numbers the tracks by position and keeps the examples C01 to C15', () => {
+    expect(main.map((t) => t.trackNumber)).toEqual(main.map((_, i) => i + 1));
+    expect(main.flatMap((t) => t.exampleId ?? []).sort()).toEqual(Array.from({ length: 15 }, (_, i) => `C${String(i + 1).padStart(2, '0')}`));
   });
 
   it('gives each added example a chart result, a listed source and its original release year', () => {
@@ -88,6 +87,52 @@ describe('works', () => {
       expect(l.linkNote, l.title).toBeTruthy();
     }
     expect(new Set(links.map((l) => l.youtubeUrl)).size).toBe(links.length);
+  });
+});
+
+describe('chronology', () => {
+  const main = tracks.filter((t) => !t.comparison);
+  /** Compares dates at the precision both have, so a year alone never contradicts a month. */
+  const precedes = (a: string, b: string) => {
+    const length = Math.min(a.length, b.length);
+    return a.slice(0, length) < b.slice(0, length);
+  };
+
+  it('orders all main tracks by original release year', () => {
+    const years = main.map((t) => t.track.releaseYear);
+    expect(years).toEqual([...years].sort((a, b) => a - b));
+    for (const t of main) expect(t.year, t.id).toBe(t.track.releaseYear);
+  });
+
+  it('orders tracks of the same year by release date where it is known', () => {
+    for (const year of new Set(main.map((t) => t.year))) {
+      const dated = main.filter((t) => t.year === year && t.track.releaseDate);
+      dated.slice(1).forEach((t, i) => expect(precedes(t.track.releaseDate!, dated[i]!.track.releaseDate!), `${t.id} after ${dated[i]!.id}`).toBe(false));
+    }
+  });
+
+  it('never goes back in time between dated slides, apart from the influences on Detroit', () => {
+    const dated = slides.filter((s) => s.id !== 'influences').flatMap((s) => (slideYears(s) ? [{ id: s.id, year: slideYears(s)![0] }] : []));
+    dated.slice(1).forEach((s, i) => expect(s.year, `${s.id} after ${dated[i]!.id}`).toBeGreaterThanOrEqual(dated[i]!.year));
+  });
+
+  it('gives the chapters consecutive periods that contain their slides', () => {
+    const chapters = slides.filter((s) => s.type === 'chapter');
+    expect(chapters).toHaveLength(6);
+    chapters.slice(1).forEach((c, i) => expect(c.years[0], c.id).toBeGreaterThanOrEqual(chapters[i]!.years[1]));
+    for (const c of chapters) {
+      expect(c.period).toBe(c.years.join('–'));
+      expect(presentation.chapters.find((x) => x.id === c.chapter)).toMatchObject({ title: c.heading, period: c.period });
+      for (const s of slides.filter((x) => x.chapter === c.chapter && x.id !== 'influences')) {
+        const years = slideYears(s);
+        if (years) expect(years[0] >= c.years[0] && years[1] <= c.years[1], s.id).toBe(true);
+      }
+    }
+  });
+
+  it('orders the sections of the script like the slides', () => {
+    const order = [...new Set(slides.flatMap((s) => (s.type === 'track' || s.type === 'history' ? s.scriptRefs : [])))];
+    expect(order).toEqual(parseScript(script).map((s) => s.id));
   });
 });
 
@@ -135,6 +180,8 @@ describe('validate', () => {
     ['chart results without a listed source', (d) => { (d.presentation.slides.find((s) => s.id === 'moby-go') as TrackSlide).chart!.sourceIds = ['sicko']; }, /chart source/i],
     ['impossible chart positions', (d) => { (d.presentation.slides.find((s) => s.id === 'moby-go') as TrackSlide).chart!.peak = 0; }, /chart position/i],
     ['chart results that precede the release', (d) => { (d.presentation.slides.find((s) => s.id === 'moby-go') as TrackSlide).chart!.year = 1990; }, /chart year/i],
+    ['release dates outside the release year', (d) => { (d.presentation.slides.find((s) => s.id === 'moby-go') as TrackSlide).track.releaseDate = '1992-03'; }, /release date/i],
+    ['milestones without a slide', (d) => { for (const s of d.presentation.slides) if (s.type === 'milestones') s.others[0]!.slideId = 'nope'; }, /unknown slide/i],
     ['chart peaks of uncharted tracks', (d) => { for (const s of d.presentation.slides) if (s.type === 'timeline') s.chartPeaks = ['lfo-lfo']; }, /no chart result/i],
     ['unknown styles', (d) => { for (const s of d.presentation.slides) if (s.type === 'timeline') s.styles = ['nope']; }, /unknown style/i],
     ['broken style references', (d) => { d.presentation.styles[0]!.slideId = 'nope'; }, /unknown track slide/i],

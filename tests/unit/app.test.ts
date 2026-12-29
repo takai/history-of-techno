@@ -85,6 +85,11 @@ describe('renderSlide', () => {
     expect(render(byId('lfo-lfo')).querySelector('.chart')).toBeNull();
   });
 
+  it('shows the release month where it is known', () => {
+    expect(render(byId('moby-go')).querySelector('.label')!.textContent).toContain('Instinct, March 1991');
+    expect(render(byId('model-500-no-ufos')).querySelector('.label')!.textContent).toContain('Metroplex, 1985');
+  });
+
   it('separates chart results by national chart and from awards and sales', () => {
     const el = render(byId('commercial-milestones'));
     const charted = slides.filter((s) => s.type === 'track' && s.chart);
@@ -97,7 +102,7 @@ describe('renderSlide', () => {
     expect(el.textContent).toContain('Mercury Music Prize');
     expect(el.textContent).toContain('two million copies');
     const names = [...el.querySelectorAll('.notes dl a')].map((a) => a.getAttribute('aria-label'));
-    expect(names).toEqual(['Go to slide: Inner City Life by Goldie', 'Go to slide: Around the World by Daft Punk']);
+    expect(names).toEqual(['Go to slide: The Mercury Music Prize for Drum and Bass', 'Go to slide: Around the World by Daft Punk']);
   });
 
   it('marks chart peaks on the timeline without presenting them as styles', () => {
@@ -168,7 +173,7 @@ describe('createApp', () => {
   });
   it('jumps from the timeline and the contents', () => {
     [...root.querySelectorAll<HTMLButtonElement>('.decade')].find((b) => b.textContent!.includes('2010'))!.click();
-    expect(window.location.hash).toBe('#chapter-6');
+    expect(window.location.hash).toBe('#blawan-why-they-hide');
     button('Contents').click();
     const dialog = root.querySelector('dialog')!;
     expect(dialog.open).toBe(true);

@@ -312,6 +312,14 @@
       "note": "Added during implementation to replace the unavailable Beatport page."
     },
     {
+      "id": "conversation-streaming",
+      "name": "The Conversation, “Clubbing at home: how live streaming made DJ sets more inclusive”",
+      "url": "https://theconversation.com/clubbing-at-home-how-live-streaming-made-dj-sets-more-inclusive-149931",
+      "type": "web",
+      "status": "verified",
+      "linkCheck": "ok"
+    },
+    {
       "id": "unesco-berlin",
       "name": "UNESCO, “Techno-Walk in Berlin”",
       "url": "https://ich.unesco.org/en/activities/techno-walk-in-berlin-00560",
